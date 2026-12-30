@@ -30,7 +30,7 @@ A public dataset. Everything here is read by people and machines we do not know.
 ## Traps
 
 - `www.sec.gov` can refuse scripts. `data.sec.gov` serves the figures.
-- The investor sites of TSMC, ASML, CoreWeave and Micron refuse scripts. Annual reports as PDF on a company host work.
+- The investor sites of TSMC, ASML, CoreWeave, Micron and Broadcom refuse scripts. Annual reports as PDF on a company host work.
 - Epoch uses one record id for more than one date, so claim ids hold the date.
 - Arena changes the spelling of model labels. The newest spelling wins and the series id stays.
 - OpenRouter serves at most 366 days per request.

@@ -17,6 +17,7 @@
 {"id":"cambricon","kind":"company","name":"Cambricon","names":["Cambricon Technologies","寒武纪"],"country":"CN","layer":"chips","ids":{"wikidata":"Q48890160"},"status":"active"}
 {"id":"cerebras","kind":"company","name":"Cerebras","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
 {"id":"chatgpt","kind":"product","name":"ChatGPT","names":[],"country":null,"layer":"products","ids":{"wikidata":"Q115564437"},"status":"active"}
+{"id":"chip-google-tpu","kind":"chip","name":"Google TPU (generation not named)","names":["Tensor Processing Unit"],"country":"US","layer":"chips","ids":{},"status":"active"}
 {"id":"claude","kind":"product","name":"Claude","names":[],"country":null,"layer":"products","ids":{"wikidata":"Q118876059"},"status":"active"}
 {"id":"cn-genai-measures","kind":"rule","name":"Interim Measures for the Management of Generative AI Services","names":["生成式人工智能服务管理暂行办法"],"country":"CN","layer":"rules","ids":{},"status":"active"}
 {"id":"coatue","kind":"investor","name":"Coatue Management","names":["Coatue"],"country":"US","layer":"capital","ids":{"wikidata":"Q25245629"},"status":"active"}

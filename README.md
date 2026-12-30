@@ -70,7 +70,7 @@ The data is licensed under [CC BY 4.0](LICENSE-DATA). Credit "Envisioning, envis
 pnpm trace chatgpt asml
 ```
 
-Some links hold for only part of an entity, such as the business plans of a product. Their `scope` says which part. A chain shows who supplies whom. It does not show which chip answered a given question. We have found no public source for that.
+The same works for `claude`, `gemini`, `grok`, `mistral` and `model-deepseek-v4-1-flash`. Some links hold for only part of an entity, such as the business plans of a product. Their `scope` says which part. A chain shows who supplies whom. It does not show which chip answered a given question. We have found no public source for that.
 
 ## Correct it
 
