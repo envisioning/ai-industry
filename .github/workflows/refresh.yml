@@ -1,8 +1,7 @@
 name: Refresh
 on:
   schedule:
-    - cron: "17 4 * * *" # Every day: OpenRouter, Arena
-    - cron: "17 5 * * 1" # Monday: Epoch, SEC, Wikidata
+    - cron: "17 5 * * 1" # Monday: OpenRouter, Arena, Epoch, SEC, Wikidata
     - cron: "17 6 16 * *" # The 16th: Taiwan, terms, hand-made claims
   workflow_dispatch:
     inputs:
@@ -29,7 +28,7 @@ jobs:
         id: run
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          JOBS: ${{ inputs.jobs || (github.event.schedule == '17 5 * * 1' && 'import:epoch import:sec import:wikidata') || (github.event.schedule == '17 6 16 * *' && 'import:twse terms quotes') || 'import:openrouter import:arena' }}
+          JOBS: ${{ inputs.jobs || (github.event.schedule == '17 6 16 * *' && 'import:twse terms quotes') || 'import:openrouter import:arena import:epoch import:sec import:wikidata' }}
         run: |
           failed=""
           for job in $JOBS; do

@@ -10,8 +10,8 @@ const Body = z.object({ data: z.array(z.object({
 })) });
 
 const back = (n: number) => new Date(Date.now() - n * 86_400_000).toISOString().slice(0, 10);
-// A year on the first run, then the last ten days, so a missed run heals itself.
-const start = readPart("claims", "openrouter").length ? back(10) : back(364);
+// A year on the first run, then the last thirty days, so a missed run heals itself.
+const start = readPart("claims", "openrouter").length ? back(30) : back(364);
 const res = await get(`https://openrouter.ai/api/v1/datasets/rankings-daily?start_date=${start}&end_date=${back(1)}`, {
   headers: { Authorization: `Bearer ${key}` },
 });
