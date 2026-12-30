@@ -40,6 +40,8 @@ export const Entity = z.strictObject({
 export const Link = z.strictObject({
   id, from: id, kind: z.enum(LINK_KINDS), to: id,
   valid_from: day.nullable(), valid_to: day.nullable(),
+  // What the source says the link covers, when that is narrower than the two entities.
+  scope: z.string().min(1).optional(),
   amount: z.strictObject({
     value: z.number(), unit: z.string(), says: z.enum(["paid", "committed", "up_to", "share"]),
   }).nullable().default(null),
@@ -87,6 +89,8 @@ export const Source = z.strictObject({
   terms_quote: z.string().nullable(),
   // Set by the terms job. While it is set, imports from this source stop.
   terms_changed_at: day.nullable().default(null),
+  // Some terms forbid scripts to read the pages. Then a person or an agent checks the quote by hand.
+  quotes_by: z.enum(["script", "hand"]).default("script"),
 });
 
 export const Metric = z.strictObject({ id: z.string(), name: z.string(), means: z.string() });

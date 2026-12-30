@@ -1,3 +1,43 @@
+{"id":"amazon.invests_in.openai.2026-02","from":"amazon","kind":"invests_in","to":"openai","valid_from":"2026-02-27","valid_to":null,"amount":{"value":50000000000,"unit":"USD","says":"up_to"},"claim_ids":["openai-round-2026-02","amazon-openai-conditions"]}
+{"id":"andreessen-horowitz.invests_in.openai.2026-03","from":"andreessen-horowitz","kind":"invests_in","to":"openai","valid_from":"2026-03-31","valid_to":null,"amount":null,"claim_ids":["openai-round-2026-03-leads"]}
+{"id":"asml.partners_with.tsmc","from":"asml","kind":"partners_with","to":"tsmc","valid_from":"2026-09-07","valid_to":null,"amount":null,"claim_ids":["asml-tsmc-mask-initiative"]}
+{"id":"asml.supplies.intel","from":"asml","kind":"supplies","to":"intel","valid_from":null,"valid_to":null,"scope":"In 2012","amount":null,"claim_ids":["asml-key-customers"]}
+{"id":"asml.supplies.samsung-electronics","from":"asml","kind":"supplies","to":"samsung-electronics","valid_from":null,"valid_to":null,"scope":"In 2010 and 2012","amount":null,"claim_ids":["asml-key-customers","asml-euv-samsung-2010"]}
+{"id":"asml.supplies.tsmc","from":"asml","kind":"supplies","to":"tsmc","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["asml-key-customers","tsmc-high-na-from-2030"]}
+{"id":"chatgpt.built_from.model-gpt-6-3-astra","from":"chatgpt","kind":"built_from","to":"model-gpt-6-3-astra","valid_from":"2026-12-11","valid_to":null,"amount":null,"claim_ids":["openai-chatgpt-gpt-6-3-astra"]}
+{"id":"chatgpt.built_from.model-gpt-6-luna","from":"chatgpt","kind":"built_from","to":"model-gpt-6-luna","valid_from":"2026-10-08","valid_to":null,"amount":null,"claim_ids":["openai-chatgpt-gpt-6-luna"]}
+{"id":"chatgpt.runs_on.aws","from":"chatgpt","kind":"runs_on","to":"aws","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-aws"]}
+{"id":"chatgpt.runs_on.cerebras","from":"chatgpt","kind":"runs_on","to":"cerebras","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-cerebras"]}
+{"id":"chatgpt.runs_on.coreweave","from":"chatgpt","kind":"runs_on","to":"coreweave","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-coreweave"]}
+{"id":"chatgpt.runs_on.google-cloud","from":"chatgpt","kind":"runs_on","to":"google-cloud","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-google-cloud"]}
+{"id":"chatgpt.runs_on.microsoft-azure","from":"chatgpt","kind":"runs_on","to":"microsoft-azure","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-microsoft-azure"]}
+{"id":"chatgpt.runs_on.oracle","from":"chatgpt","kind":"runs_on","to":"oracle","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-oracle"]}
+{"id":"coatue.invests_in.openai.2026-03","from":"coatue","kind":"invests_in","to":"openai","valid_from":"2026-03-31","valid_to":null,"amount":null,"claim_ids":["openai-round-2026-03-others"]}
+{"id":"coreweave.runs_on.chip-nvidia-gb300-blackwell-ultra","from":"coreweave","kind":"runs_on","to":"chip-nvidia-gb300-blackwell-ultra","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["coreweave-gb300"]}
+{"id":"dragoneer.invests_in.openai.2026-03","from":"dragoneer","kind":"invests_in","to":"openai","valid_from":"2026-03-31","valid_to":null,"amount":null,"claim_ids":["openai-round-2026-03-others"]}
+{"id":"fabrinet.supplies.nvidia","from":"fabrinet","kind":"supplies","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["nvidia-assembly-fy2026"]}
+{"id":"fidelity.invests_in.openai.2026-03","from":"fidelity","kind":"invests_in","to":"openai","valid_from":"2026-03-31","valid_to":null,"amount":null,"claim_ids":["openai-round-2026-03-others"]}
+{"id":"foxconn.supplies.nvidia","from":"foxconn","kind":"supplies","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["nvidia-assembly-fy2026"]}
 {"id":"meta.makes.muse","from":"meta","kind":"makes","to":"muse","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["meta-muse-launched"]}
 {"id":"meta.makes.muse-charm","from":"meta","kind":"makes","to":"muse-charm","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["meta-muse-charm"]}
+{"id":"mgx.invests_in.openai.2026-03","from":"mgx","kind":"invests_in","to":"openai","valid_from":"2026-03-31","valid_to":null,"amount":null,"claim_ids":["openai-round-2026-03-leads"]}
+{"id":"micron.supplies.nvidia","from":"micron","kind":"supplies","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["nvidia-memory-fy2026"]}
+{"id":"microsoft-azure.runs_on.chip-nvidia-gb200","from":"microsoft-azure","kind":"runs_on","to":"chip-nvidia-gb200","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["azure-gb200-for-openai"]}
+{"id":"microsoft-azure.runs_on.chip-nvidia-gb300-blackwell-ultra","from":"microsoft-azure","kind":"runs_on","to":"chip-nvidia-gb300-blackwell-ultra","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["azure-gb300-for-openai"]}
+{"id":"microsoft.invests_in.openai","from":"microsoft","kind":"invests_in","to":"openai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["microsoft-stake-in-openai"]}
 {"id":"muse-charm.built_from.muse","from":"muse-charm","kind":"built_from","to":"muse","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["meta-muse-charm"]}
+{"id":"nvidia.invests_in.openai.2026-02","from":"nvidia","kind":"invests_in","to":"openai","valid_from":"2026-02-27","valid_to":null,"amount":{"value":30000000000,"unit":"USD","says":"committed"},"claim_ids":["openai-round-2026-02"]}
+{"id":"openai.partners_with.amd","from":"openai","kind":"partners_with","to":"amd","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["openai-silicon-partners"]}
+{"id":"openai.partners_with.broadcom","from":"openai","kind":"partners_with","to":"broadcom","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["openai-silicon-partners"]}
+{"id":"openai.partners_with.cerebras","from":"openai","kind":"partners_with","to":"cerebras","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["openai-silicon-partners"]}
+{"id":"openai.runs_on.aws","from":"openai","kind":"runs_on","to":"aws","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["openai-uses-aws"]}
+{"id":"openai.runs_on.nvidia","from":"openai","kind":"runs_on","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["openai-fleet-on-nvidia"]}
+{"id":"oracle.runs_on.chip-nvidia-gb200","from":"oracle","kind":"runs_on","to":"chip-nvidia-gb200","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["oracle-gb200-for-openai"]}
+{"id":"samsung-electronics.supplies.nvidia","from":"samsung-electronics","kind":"supplies","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["nvidia-foundries-fy2026","nvidia-memory-fy2026"]}
+{"id":"sequoia-capital.invests_in.openai.2026-03","from":"sequoia-capital","kind":"invests_in","to":"openai","valid_from":"2026-03-31","valid_to":null,"amount":null,"claim_ids":["openai-round-2026-03-others"]}
+{"id":"sk-hynix.supplies.nvidia","from":"sk-hynix","kind":"supplies","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["nvidia-memory-fy2026"]}
+{"id":"softbank.invests_in.openai.2026-02","from":"softbank","kind":"invests_in","to":"openai","valid_from":"2026-02-27","valid_to":null,"amount":{"value":30000000000,"unit":"USD","says":"committed"},"claim_ids":["openai-round-2026-02"]}
+{"id":"thrive-capital.invests_in.openai.2026-03","from":"thrive-capital","kind":"invests_in","to":"openai","valid_from":"2026-03-31","valid_to":null,"amount":null,"claim_ids":["openai-round-2026-03-others"]}
+{"id":"tsmc.supplies.nvidia","from":"tsmc","kind":"supplies","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["nvidia-foundries-fy2026"]}
+{"id":"wistron.supplies.nvidia","from":"wistron","kind":"supplies","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["nvidia-assembly-fy2026"]}
+{"id":"zeiss-smt.supplies.asml","from":"zeiss-smt","kind":"supplies","to":"asml","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["asml-zeiss-sole-supplier"]}

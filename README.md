@@ -62,6 +62,16 @@ The record holds no share prices, and names people only in their public roles.
 
 The data is licensed under [CC BY 4.0](LICENSE-DATA). Credit "Envisioning, envisioning.com" and keep the credit lines in [ATTRIBUTION.md](ATTRIBUTION.md) for the sources whose rows you use. The code is under the [MIT license](LICENSE).
 
+## Follow a chain
+
+`pnpm trace` shows what one entity depends on, down to another, with the claim behind each step:
+
+```sh
+pnpm trace chatgpt asml
+```
+
+Some links hold for only part of an entity, such as the business plans of a product. Their `scope` says which part. A chain shows who supplies whom. It does not show which chip answered a given question. We have found no public source for that.
+
 ## Correct it
 
 Open an issue with the `id` of the row and a link to a public page that shows the right value.

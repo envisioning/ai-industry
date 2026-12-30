@@ -1,4 +1,5 @@
 import { setTimeout as sleep } from "node:timers/promises";
+import { extractText } from "unpdf";
 
 const AGENT = "open-data-check/1.0";
 
@@ -74,3 +75,11 @@ export const words = (html: string) => html
   .replace(/&#(\d+);/g, (_, n: string) => String.fromCodePoint(Number(n)))
   .replace(/&([a-z]+);/gi, (m, n: string) => ENTITIES[n.toLowerCase()] ?? m)
   .replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, "").toLowerCase();
+
+/** The words of a web page or a PDF. */
+export async function pageWords(url: string): Promise<string> {
+  const res = await get(url);
+  if (!res.headers.get("content-type")?.includes("pdf")) return words(await res.text());
+  const { text } = await extractText(new Uint8Array(await res.arrayBuffer()), { mergePages: true });
+  return words(text.replace(/[<>&]/g, (c) => `&${{ "<": "lt", ">": "gt", "&": "amp" }[c]};`));
+}

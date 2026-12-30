@@ -14,6 +14,7 @@
     "attribution": "node src/attribution.ts",
     "terms": "node src/terms.ts",
     "quotes": "node src/quotes.ts",
+    "trace": "node src/trace.ts",
     "import:epoch": "node src/import/epoch.ts",
     "import:sec": "node src/import/sec.ts",
     "import:twse": "node src/import/twse.ts",
@@ -23,6 +24,7 @@
   },
   "dependencies": {
     "hyparquet": "^1.35.3",
+    "unpdf": "^3.1.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {

@@ -1,5 +1,19 @@
 [
   {
+    "id": "amazon",
+    "name": "About Amazon",
+    "url": "https://www.aboutamazon.com/news",
+    "terms_url": "https://aws.amazon.com/terms/",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2026-12-30",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
+  },
+  {
     "id": "arena-leaderboard",
     "name": "Arena leaderboard dataset",
     "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -10,7 +24,22 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "License: cc-by-4.0",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
+  },
+  {
+    "id": "asml",
+    "name": "ASML annual report and stories",
+    "url": "https://www.asml.com/en/investors/annual-report/2025",
+    "terms_url": "https://www.asml.com/en/terms-of-use",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2026-12-30",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "cac",
@@ -23,7 +52,22 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": null,
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
+  },
+  {
+    "id": "coreweave",
+    "name": "CoreWeave newsroom",
+    "url": "https://www.coreweave.com/news",
+    "terms_url": "https://docs.coreweave.com/policies/terms-of-service",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2026-12-30",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "epoch-chip-owners",
@@ -36,7 +80,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "data is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons Attribution license",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "epoch-chip-sales",
@@ -49,7 +94,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "data is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons Attribution license",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "epoch-companies",
@@ -62,7 +108,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "data is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons Attribution license",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "epoch-data-centers",
@@ -75,7 +122,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "data is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons Attribution license",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "epoch-hardware",
@@ -88,7 +136,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "data is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons Attribution license",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "epoch-models",
@@ -101,7 +150,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "data is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons Attribution license",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "european-commission",
@@ -114,7 +164,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "federal-register",
@@ -127,7 +178,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "everything that appears in the Federal Register may be reproduced without restriction",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "meta-newsroom",
@@ -140,7 +192,50 @@
     "checked_at": "2026-12-30",
     "read": "search",
     "terms_quote": null,
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "hand"
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft blogs",
+    "url": "https://blogs.microsoft.com/",
+    "terms_url": "https://www.microsoft.com/en-us/legal/terms-of-use",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2026-12-30",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "script"
+  },
+  {
+    "id": "nvidia",
+    "name": "Nvidia annual report",
+    "url": "https://investor.nvidia.com/financial-info/annual-reports-and-proxies/default.aspx",
+    "terms_url": "https://www.nvidia.com/en-us/about-nvidia/terms-of-service/",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2026-12-30",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "script"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "url": "https://openai.com/news/",
+    "terms_url": "https://openai.com/policies/terms-of-use/",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2026-12-30",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
   },
   {
     "id": "openrouter-rankings",
@@ -153,7 +248,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "Rankings data by OpenRouter is licensed under CC BY 4.0",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "sec-edgar",
@@ -166,7 +262,22 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "All Government-created content on sec.gov and EDGAR public filing content are free to access and reuse",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
+  },
+  {
+    "id": "semiconductor-digest",
+    "name": "Semiconductor Digest",
+    "url": "https://www.semiconductor-digest.com/",
+    "terms_url": "https://www.semiconductor-digest.com/terms-conditions/",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2026-12-30",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "twse-monthly-revenue",
@@ -179,7 +290,8 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "此開放資料依政府資料開放授權條款 (Open Government Data License) 進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "wikidata",
@@ -192,6 +304,7 @@
     "checked_at": "2026-12-30",
     "read": "page",
     "terms_quote": "All data in Wikidata has a CC0 license",
-    "terms_changed_at": null
+    "terms_changed_at": null,
+    "quotes_by": "script"
   }
 ]

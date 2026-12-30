@@ -15,6 +15,7 @@
 {"id":"bytedance","kind":"company","name":"ByteDance","names":["字节跳动"],"country":"CN","layer":"labs","ids":{"wikidata":"Q55606242","lei":"300300NIFA1100061063","huggingface":"ByteDance-Seed","openrouter":"bytedance-seed"},"status":"active"}
 {"id":"cac","kind":"public_body","name":"Cyberspace Administration of China","names":["国家互联网信息办公室"],"country":"CN","layer":"rules","ids":{},"status":"active"}
 {"id":"cambricon","kind":"company","name":"Cambricon","names":["Cambricon Technologies","寒武纪"],"country":"CN","layer":"chips","ids":{"wikidata":"Q48890160"},"status":"active"}
+{"id":"cerebras","kind":"company","name":"Cerebras","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
 {"id":"chatgpt","kind":"product","name":"ChatGPT","names":[],"country":null,"layer":"products","ids":{"wikidata":"Q115564437"},"status":"active"}
 {"id":"claude","kind":"product","name":"Claude","names":[],"country":null,"layer":"products","ids":{"wikidata":"Q118876059"},"status":"active"}
 {"id":"cn-genai-measures","kind":"rule","name":"Interim Measures for the Management of Generative AI Services","names":["生成式人工智能服务管理暂行办法"],"country":"CN","layer":"rules","ids":{},"status":"active"}
@@ -28,6 +29,7 @@
 {"id":"dragoneer","kind":"investor","name":"Dragoneer Investment Group","names":["Dragoneer"],"country":"US","layer":"capital","ids":{"wikidata":"Q107575343"},"status":"active"}
 {"id":"eu-ai-act","kind":"rule","name":"EU AI Act","names":["Regulation (EU) 2024/1689"],"country":null,"layer":"rules","ids":{"wikidata":"Q108456694"},"status":"active"}
 {"id":"european-commission","kind":"public_body","name":"European Commission","names":[],"country":null,"layer":"rules","ids":{},"status":"active"}
+{"id":"fabrinet","kind":"company","name":"Fabrinet","names":[],"country":"TH","layer":"chips","ids":{},"status":"active"}
 {"id":"fidelity","kind":"investor","name":"Fidelity Investments","names":["Fidelity"],"country":"US","layer":"capital","ids":{"wikidata":"Q1411292","lei":"6X064LF7Y6B4DKF2GZ26"},"status":"active"}
 {"id":"founders-fund","kind":"investor","name":"Founders Fund","names":[],"country":"US","layer":"capital","ids":{"wikidata":"Q1439864"},"status":"active"}
 {"id":"foxconn","kind":"company","name":"Foxconn","names":["Hon Hai Precision Industry","鴻海"],"country":"TW","layer":"compute","ids":{"wikidata":"Q463094","lei":"30030004CM3GSZXX7O56","twse":"2317"},"status":"active"}
