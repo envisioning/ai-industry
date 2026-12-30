@@ -1,0 +1,475 @@
+{"id":"model-6-act-tether","kind":"model","name":"6-Act Tether","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-adm","kind":"model","name":"ADM","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-agent57","kind":"model","name":"Agent57","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-agentfounder-30b","kind":"model","name":"AgentFounder-30B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-agile-soccer-robot","kind":"model","name":"Agile Soccer Robot","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-albert-xxlarge","kind":"model","name":"ALBERT-xxlarge","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alexatm-20b","kind":"model","name":"AlexaTM 20B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alicemind-mmu","kind":"model","name":"AliceMind-MMU","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-align","kind":"model","name":"ALIGN","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alphacode","kind":"model","name":"AlphaCode","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alphafold","kind":"model","name":"AlphaFold","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alphafold-2","kind":"model","name":"AlphaFold 2","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alphafold-3","kind":"model","name":"AlphaFold 3","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alphafold-multimer","kind":"model","name":"AlphaFold-Multimer","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alphageometry","kind":"model","name":"AlphaGeometry","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alphamissense","kind":"model","name":"AlphaMissense","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alphaproteo","kind":"model","name":"AlphaProteo","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-alphatensor","kind":"model","name":"AlphaTensor","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-amazon-ergo","kind":"model","name":"Amazon Ergo","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-amazon-nova-pro","kind":"model","name":"Amazon Nova Pro","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-amazon-titan","kind":"model","name":"Amazon Titan","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-apollo-7b","kind":"model","name":"Apollo 7B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ar-ldm","kind":"model","name":"AR-LDM","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-audiogen","kind":"model","name":"AudioGen","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-audiolm","kind":"model","name":"AudioLM","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-aya","kind":"model","name":"Aya","names":[],"country":"CA","layer":"labs","ids":{},"status":"active"}
+{"id":"model-basic-l","kind":"model","name":"BASIC-L","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-basic-l-plus-lion","kind":"model","name":"BASIC-L + Lion","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-beit-3","kind":"model","name":"BEIT-3","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-bigssl","kind":"model","name":"BigSSL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-blenderbot-3","kind":"model","name":"BlenderBot 3","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-bloom-176b","kind":"model","name":"BLOOM-176B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-bluumi","kind":"model","name":"BLUUMI","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-byt5-xxl","kind":"model","name":"ByT5-XXL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-chatglm3-6b","kind":"model","name":"ChatGLM3-6B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-chatgpt-images-2-5","kind":"model","name":"ChatGPT Images 2.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-chinchilla","kind":"model","name":"Chinchilla","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-cicero","kind":"model","name":"CICERO","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude","kind":"model","name":"Claude","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-2","kind":"model","name":"Claude 2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-2-1","kind":"model","name":"Claude 2.1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-3-5-sonnet","kind":"model","name":"Claude 3.5 Sonnet","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-3-5-sonnet-october-2024","kind":"model","name":"Claude 3.5 Sonnet (October 2024)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-3-7-sonnet","kind":"model","name":"Claude 3.7 Sonnet","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-3-opus","kind":"model","name":"Claude 3 Opus","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-3-sonnet","kind":"model","name":"Claude 3 Sonnet","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-fable-5","kind":"model","name":"Claude Fable 5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-fable-5-1","kind":"model","name":"Claude Fable 5.1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-fable-5-2","kind":"model","name":"Claude Fable 5.2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-haiku-4-5","kind":"model","name":"Claude Haiku 4.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-mythos-5","kind":"model","name":"Claude Mythos 5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-mythos-5-2","kind":"model","name":"Claude Mythos 5.2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-mythos-preview","kind":"model","name":"Claude Mythos Preview","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-opus-4","kind":"model","name":"Claude Opus 4","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-opus-4-1","kind":"model","name":"Claude Opus 4.1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-opus-4-5","kind":"model","name":"Claude Opus 4.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-opus-4-7","kind":"model","name":"Claude Opus 4.7","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-opus-4-8","kind":"model","name":"Claude Opus 4.8","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-opus-5","kind":"model","name":"Claude Opus 5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-opus-5-5","kind":"model","name":"Claude Opus 5.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-sonnet-4","kind":"model","name":"Claude Sonnet 4","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-sonnet-4-5","kind":"model","name":"Claude Sonnet 4.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-claude-sonnet-5-5","kind":"model","name":"Claude Sonnet 5.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-clip-resnet-50","kind":"model","name":"CLIP (ResNet-50)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-clip-vit-l-14-336px","kind":"model","name":"CLIP (ViT L/14@336px)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-coatnet","kind":"model","name":"CoAtNet","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-coca","kind":"model","name":"CoCa","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-codefusion-python","kind":"model","name":"CODEFUSION (Python)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-codex","kind":"model","name":"Codex","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-cogagent","kind":"model","name":"CogAgent","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-cogvlm-17b","kind":"model","name":"CogVLM-17B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-cohere-command-a","kind":"model","name":"Cohere Command A","names":[],"country":"CA","layer":"labs","ids":{},"status":"active"}
+{"id":"model-cohere-embed","kind":"model","name":"Cohere Embed","names":[],"country":"CA","layer":"labs","ids":{},"status":"active"}
+{"id":"model-computer-using-agent-cua","kind":"model","name":"Computer-Using Agent (CUA)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-conformer","kind":"model","name":"Conformer","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-conformer-plus-wav2vec-2-0-plus-noisy-student","kind":"model","name":"Conformer + Wav2vec 2.0 + Noisy Student","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-contextnet","kind":"model","name":"ContextNet","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-contextnet-plus-noisy-student","kind":"model","name":"ContextNet + Noisy Student","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-contriever","kind":"model","name":"Contriever","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ct-mos-wt2","kind":"model","name":"CT-MoS (WT2)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-dall-e","kind":"model","name":"DALL-E","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-dall-e-2","kind":"model","name":"DALL·E 2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-dall-e-3","kind":"model","name":"DALL·E 3","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-data2vec-language","kind":"model","name":"data2vec (language)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-data2vec-speech","kind":"model","name":"data2vec (speech)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-data2vec-vision","kind":"model","name":"data2vec (vision)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deberta","kind":"model","name":"DeBERTa","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-debertav3large-plus-kear","kind":"model","name":"DeBERTaV3large + KEAR","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepnash","kind":"model","name":"DeepNash","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-coder-v2-236b","kind":"model","name":"DeepSeek-Coder-V2 236B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-r1","kind":"model","name":"DeepSeek-R1","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-r1-may-2025","kind":"model","name":"DeepSeek-R1 (May 2025)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-v2-5","kind":"model","name":"DeepSeek-V2.5","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-v3","kind":"model","name":"DeepSeek-V3","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-v3-mar-2025","kind":"model","name":"DeepSeek-V3 (Mar 2025)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-v4-1-flash","kind":"model","name":"DeepSeek V4.1 Flash","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-v4-1-flash-1017","kind":"model","name":"DeepSeek V4.1 Flash 1017","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-v4-flash","kind":"model","name":"DeepSeek-V4-Flash","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseek-v4-pro","kind":"model","name":"DeepSeek-V4-Pro","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deepseekmath-v2","kind":"model","name":"DeepSeekMath-V2","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-deit-b","kind":"model","name":"DeiT-B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-delight","kind":"model","name":"DeLighT","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-detic","kind":"model","name":"Detic","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-detr","kind":"model","name":"DETR","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-diffusion-gan","kind":"model","name":"Diffusion-GAN","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-diffusion-renderer","kind":"model","name":"Diffusion Renderer","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-dinov2","kind":"model","name":"DINOv2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-diplodocus","kind":"model","name":"Diplodocus","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-doubao-1-5-pro","kind":"model","name":"Doubao-1.5-pro","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-doubao-pro","kind":"model","name":"Doubao-pro","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-doubao-seed-2-0-pro","kind":"model","name":"Doubao-Seed-2.0 Pro","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-dreamerv3","kind":"model","name":"DreamerV3","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-eagle-2","kind":"model","name":"Eagle 2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ediff-i","kind":"model","name":"eDiff-I","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-efficientdet","kind":"model","name":"EfficientDet","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-efficientnetv2-xl","kind":"model","name":"EfficientNetV2-XL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-electra","kind":"model","name":"ELECTRA","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-emdr","kind":"model","name":"EMDR","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-encodec","kind":"model","name":"EnCodec","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ernie-3-0","kind":"model","name":"ERNIE 3.0","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ernie-3-0-titan","kind":"model","name":"ERNIE 3.0 Titan","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ernie-3-5","kind":"model","name":"ERNIE 3.5","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ernie-4-0","kind":"model","name":"ERNIE 4.0","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ernie-4-0-turbo","kind":"model","name":"Ernie 4.0 Turbo","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ernie-4-5-vl-424b-a47b-4-5","kind":"model","name":"ERNIE-4.5-VL-424B-A47B (文心大模型4.5)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ernie-doc-247m","kind":"model","name":"ERNIE-Doc (247M)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ernie-gen-large","kind":"model","name":"ERNIE-GEN (large)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ernie-vilg","kind":"model","name":"ERNIE-ViLG","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-esm1b","kind":"model","name":"ESM1b","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-esm2-15b","kind":"model","name":"ESM2-15B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-feedback-transformer","kind":"model","name":"Feedback Transformer","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ffn-swiglu","kind":"model","name":"FFN SwiGLU","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-fgn","kind":"model","name":"FGN","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-flamingo","kind":"model","name":"Flamingo","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-flan-137b","kind":"model","name":"FLAN 137B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-flan-palm-540b","kind":"model","name":"Flan-PaLM 540B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-florence","kind":"model","name":"Florence","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-fourcastnet","kind":"model","name":"FourCastNet","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-fugatto-1","kind":"model","name":"Fugatto 1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-funsearch","kind":"model","name":"FunSearch","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-fusion-in-encoder","kind":"model","name":"Fusion in Encoder","names":[],"country":"KR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-galactica","kind":"model","name":"Galactica","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gato","kind":"model","name":"Gato","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-1-0-pro","kind":"model","name":"Gemini 1.0 Pro","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-1-0-ultra","kind":"model","name":"Gemini 1.0 Ultra","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-1-5-pro","kind":"model","name":"Gemini 1.5 Pro","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-2-0-pro","kind":"model","name":"Gemini 2.0 Pro","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-2-5-deep-think","kind":"model","name":"Gemini 2.5 Deep Think","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-2-5-flash-image-nano-banana","kind":"model","name":"Gemini 2.5 Flash Image (Nano Banana)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-2-5-pro-jun-2025","kind":"model","name":"Gemini 2.5 Pro (Jun 2025)","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-2-5-pro-mar-2025","kind":"model","name":"Gemini 2.5 Pro (Mar 2025)","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-2-5-pro-may-2025","kind":"model","name":"Gemini 2.5 Pro (May 2025)","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-3-0-flash-lite","kind":"model","name":"Gemini 3.0 Flash-lite","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-3-5-flash","kind":"model","name":"Gemini 3.5 Flash","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-3-8-flash","kind":"model","name":"Gemini 3.8 Flash","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-3-deep-think","kind":"model","name":"Gemini 3 Deep Think","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-3-pro","kind":"model","name":"Gemini 3 Pro","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-3-pro-image-nano-banana-pro","kind":"model","name":"Gemini 3 Pro Image (Nano Banana Pro)","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-4-argon","kind":"model","name":"Gemini 4 Argon","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-4-carbon","kind":"model","name":"Gemini 4 Carbon","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-4-hydrogen","kind":"model","name":"Gemini 4 Hydrogen","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-4-neon","kind":"model","name":"Gemini 4 Neon","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-embedding","kind":"model","name":"Gemini Embedding","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-exp-1114","kind":"model","name":"Gemini-Exp-1114","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-flash-3-1-tts","kind":"model","name":"Gemini Flash 3.1 TTS","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-nano-1","kind":"model","name":"Gemini Nano-1","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-nano-2","kind":"model","name":"Gemini Nano-2","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gemini-robotics-er-1-5","kind":"model","name":"Gemini Robotics-ER 1.5","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gencast","kind":"model","name":"GenCast","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-generative-bst","kind":"model","name":"Generative BST","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-genie-4","kind":"model","name":"Genie 4","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-genslm","kind":"model","name":"GenSLM","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glam","kind":"model","name":"GLaM","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-4-0116","kind":"model","name":"GLM-4 (0116)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-4-0520","kind":"model","name":"GLM-4 (0520)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-4-5","kind":"model","name":"GLM-4.5","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-4-6","kind":"model","name":"GLM-4.6","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-4-7","kind":"model","name":"GLM-4.7","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-4-plus","kind":"model","name":"GLM-4-Plus","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-5","kind":"model","name":"GLM-5","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-5-1","kind":"model","name":"GLM-5.1","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-5-3","kind":"model","name":"GLM-5.3","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-5-3-flash","kind":"model","name":"GLM-5.3-Flash","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-glm-5-4","kind":"model","name":"GLM-5.4","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gnome-for-crystal-discovery","kind":"model","name":"GNoME for crystal discovery","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-go-explore","kind":"model","name":"Go-explore","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-goat","kind":"model","name":"GOAT","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gopher-280b","kind":"model","name":"Gopher (280B)","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-3-175b-davinci","kind":"model","name":"GPT-3 175B (davinci)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-3-5-davinci-002","kind":"model","name":"GPT-3.5 (davinci-002)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-3-5-turbo","kind":"model","name":"GPT-3.5 Turbo","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-3-5-turbo-instruct","kind":"model","name":"GPT-3.5 Turbo Instruct","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4-5","kind":"model","name":"GPT-4.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4-jun-2023","kind":"model","name":"GPT-4 (Jun 2023)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4-mar-2023","kind":"model","name":"GPT-4 (Mar 2023)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4-turbo-apr-2024","kind":"model","name":"GPT-4 Turbo (Apr 2024)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4-turbo-nov-2023","kind":"model","name":"GPT-4 Turbo (Nov 2023)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4o","kind":"model","name":"GPT-4o","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4o-aug-2024","kind":"model","name":"GPT-4o (Aug 2024)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4o-jan-2025","kind":"model","name":"GPT-4o (Jan 2025)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4o-mar-2025","kind":"model","name":"GPT-4o (Mar 2025)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4o-mini","kind":"model","name":"GPT-4o mini","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4o-nov-2024","kind":"model","name":"GPT-4o (Nov 2024)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-4v","kind":"model","name":"GPT-4V","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5","kind":"model","name":"GPT-5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-1","kind":"model","name":"GPT-5.1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-1-codex","kind":"model","name":"GPT-5.1-Codex","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-1-codex-max","kind":"model","name":"GPT-5.1-Codex-Max","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-1-instant","kind":"model","name":"GPT-5.1 Instant","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-2","kind":"model","name":"GPT-5.2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-2-codex","kind":"model","name":"GPT-5.2 Codex","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-2-pro","kind":"model","name":"GPT-5.2 Pro","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-3-codex","kind":"model","name":"GPT-5.3 Codex","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-3-codex-spark","kind":"model","name":"GPT-5.3-Codex-Spark","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-4","kind":"model","name":"GPT-5.4","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-4-cyber","kind":"model","name":"GPT-5.4-Cyber","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-4-pro","kind":"model","name":"GPT-5.4 Pro","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-5","kind":"model","name":"GPT-5.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-5-cyber","kind":"model","name":"GPT-5.5 Cyber","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-5-instant","kind":"model","name":"GPT-5.5 Instant","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-5-pro","kind":"model","name":"GPT-5.5 Pro","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-6-cyber","kind":"model","name":"GPT-5.6 Cyber","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-mini","kind":"model","name":"GPT-5 mini","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-nano","kind":"model","name":"GPT-5 nano","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-5-pro","kind":"model","name":"GPT-5 Pro","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-6-1-sol","kind":"model","name":"GPT-6.1 Sol","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-6-2-astra","kind":"model","name":"GPT-6.2 Astra","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-6-2-sol","kind":"model","name":"GPT-6.2 Sol","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-6-3-astra","kind":"model","name":"GPT-6.3 Astra","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-6-astra","kind":"model","name":"GPT-6 Astra","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-6-luna","kind":"model","name":"GPT-6 Luna","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-6-luna-decisions","kind":"model","name":"GPT-6 Luna Decisions","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-6-sol","kind":"model","name":"GPT-6 Sol","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-image-1","kind":"model","name":"gpt-image-1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-image-1-5","kind":"model","name":"GPT Image 1.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-image-2","kind":"model","name":"GPT Image 2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-image-2-5-flare","kind":"model","name":"GPT-Image-2.5 Flare","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-image-2-5-sunburst","kind":"model","name":"GPT-Image-2.5 Sunburst","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-oss-120b","kind":"model","name":"gpt-oss-120b","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gpt-oss-20b","kind":"model","name":"gpt-oss-20b","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gqa-8-xxl","kind":"model","name":"GQA-8-XXL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gr-2","kind":"model","name":"GR-2","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-graphcast","kind":"model","name":"GraphCast","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-1","kind":"model","name":"Grok-1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-2","kind":"model","name":"Grok-2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-3","kind":"model","name":"Grok 3","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-4","kind":"model","name":"Grok 4","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-4-1","kind":"model","name":"Grok 4.1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-4-1-fast","kind":"model","name":"Grok 4.1 Fast","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-4-20","kind":"model","name":"Grok 4.20","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-4-7","kind":"model","name":"Grok 4.7","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-4-heavy","kind":"model","name":"Grok 4 Heavy","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-voice-3-0","kind":"model","name":"Grok Voice 3.0","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-gshard-dense","kind":"model","name":"GShard (dense)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-hubert","kind":"model","name":"HuBERT","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-hunyuan-large","kind":"model","name":"Hunyuan-Large","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-hunyuan-turbo","kind":"model","name":"Hunyuan Turbo","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-hunyuan-turbos","kind":"model","name":"Hunyuan-TurboS","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-igpt-xl","kind":"model","name":"iGPT-XL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-imagebind","kind":"model","name":"ImageBind","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-imagen","kind":"model","name":"Imagen","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-imagen-4","kind":"model","name":"Imagen 4","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-incoder-6-7b","kind":"model","name":"Incoder-6.7B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-infinity","kind":"model","name":"Infinity","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-instructgpt-1-3b","kind":"model","name":"InstructGPT 1.3B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-instructgpt-175b","kind":"model","name":"InstructGPT 175B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-instructgpt-6b","kind":"model","name":"InstructGPT 6B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-k0-math","kind":"model","name":"k0-math","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-kimi-explorer","kind":"model","name":"Kimi Explorer","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-kimi-k1-5","kind":"model","name":"Kimi k1.5","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-kimi-k2","kind":"model","name":"Kimi K2","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-kimi-k2-5","kind":"model","name":"Kimi K2.5","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-kimi-k2-6","kind":"model","name":"Kimi K2.6","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-kimi-k2-thinking","kind":"model","name":"Kimi K2 Thinking","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-kimi-k3","kind":"model","name":"Kimi K3","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-lamda","kind":"model","name":"LaMDA","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-2-70b","kind":"model","name":"Llama 2-70B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-2-7b","kind":"model","name":"Llama 2-7B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-3-1-405b","kind":"model","name":"Llama 3.1-405B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-3-1-nemotron-70b-instruct","kind":"model","name":"Llama-3.1-Nemotron-70B-Instruct","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-3-2-11b","kind":"model","name":"Llama 3.2 11B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-3-3-70b","kind":"model","name":"Llama 3.3 70B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-3-70b","kind":"model","name":"Llama 3-70B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-4-behemoth-preview","kind":"model","name":"Llama 4 Behemoth (preview)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-4-maverick","kind":"model","name":"Llama 4 Maverick","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-4-scout","kind":"model","name":"Llama 4 Scout","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-65b","kind":"model","name":"LLaMA-65B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-guard","kind":"model","name":"Llama Guard","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llama-nemotron-ultra-253b","kind":"model","name":"Llama Nemotron Ultra 253B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-llava-ov-72b","kind":"model","name":"LLaVA-OV-72B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-lmsi-palm","kind":"model","name":"LMSI-Palm","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-longt5","kind":"model","name":"LongT5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-m6-t","kind":"model","name":"M6-T","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mai-base-2","kind":"model","name":"MAI-Base-2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mai-code-1-flash","kind":"model","name":"MAI-Code-1-Flash","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mai-image-2-5","kind":"model","name":"MAI-Image-2.5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mai-image-2-5-flash","kind":"model","name":"MAI-Image-2.5-Flash","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-make-a-scene","kind":"model","name":"Make-A-Scene","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-make-a-video","kind":"model","name":"Make-A-Video","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-masked-autoencoders-vit-h","kind":"model","name":"Masked Autoencoders ViT-H","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-maskgit-imagenet","kind":"model","name":"MaskGIT (ImageNet)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mathstral","kind":"model","name":"Mathstral","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-meb","kind":"model","name":"MEB","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-med-palm-2","kind":"model","name":"Med-PaLM 2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-meena","kind":"model","name":"Meena","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-megascale-production","kind":"model","name":"MegaScale (Production)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-megatron-turing-nlg-530b","kind":"model","name":"Megatron-Turing NLG 530B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-meta-pseudo-labels","kind":"model","name":"Meta Pseudo Labels","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-meta-s-generative-ads-model-gem","kind":"model","name":"Meta's Generative Ads Model (GEM)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-metnet","kind":"model","name":"MetNet","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-minerva-540b","kind":"model","name":"Minerva (540B)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-minimax-m2","kind":"model","name":"MiniMax-M2","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-minimax-m2-1","kind":"model","name":"MiniMax-M2.1","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-minimax-m3","kind":"model","name":"MiniMax-M3","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mistral-5-flash-preview","kind":"model","name":"Mistral 5 Flash Preview","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mistral-5-nano-preview","kind":"model","name":"Mistral 5 Nano Preview","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mistral-large","kind":"model","name":"Mistral Large","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mistral-large-2","kind":"model","name":"Mistral Large 2","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mistral-large-4","kind":"model","name":"Mistral Large 4","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mistral-medium-3-5","kind":"model","name":"Mistral Medium 3.5","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mistral-ocr","kind":"model","name":"Mistral OCR","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mixtral-8x7b","kind":"model","name":"Mixtral 8x7B","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mogrifier-rlstm-wt2","kind":"model","name":"Mogrifier RLSTM (WT2)","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-molmoact-2","kind":"model","name":"MolmoAct 2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-movie-gen-video","kind":"model","name":"Movie Gen Video","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mplug-owl2","kind":"model","name":"mPLUG-Owl2","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-msa-transformer","kind":"model","name":"MSA Transformer","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mt0-13b","kind":"model","name":"mT0-13B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mt5-xxl","kind":"model","name":"mT5-XXL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-multiband-diffusion","kind":"model","name":"MultiBand Diffusion","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-muse-ember","kind":"model","name":"Muse Ember","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-muse-spark","kind":"model","name":"Muse Spark","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-muse-spark-1-2","kind":"model","name":"Muse Spark 1.2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-muse-spark-1-3","kind":"model","name":"Muse Spark 1.3","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-muse-wonder","kind":"model","name":"Muse Wonder","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-muse-wonder-full","kind":"model","name":"Muse Wonder Full","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-musicgen","kind":"model","name":"MusicGen","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-musiclm","kind":"model","name":"MusicLM","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nemotron-3-8b","kind":"model","name":"Nemotron-3-8B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nemotron-3-nano-30b-a3b","kind":"model","name":"Nemotron 3-Nano-30B-A3B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nemotron-3-super","kind":"model","name":"Nemotron 3 Super","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nemotron-3-ultra","kind":"model","name":"Nemotron 3 Ultra","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nemotron-4-340b","kind":"model","name":"Nemotron-4 340B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nllb","kind":"model","name":"NLLB","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nucleotide-transformer","kind":"model","name":"Nucleotide Transformer","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nvila-15b","kind":"model","name":"NVILA 15B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nvlm-d-72b","kind":"model","name":"NVLM-D 72B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nvlm-h-72b","kind":"model","name":"NVLM-H 72B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-nvlm-x-72b","kind":"model","name":"NVLM-X 72B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-o1","kind":"model","name":"o1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-o1-mini","kind":"model","name":"o1-mini","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-o1-preview","kind":"model","name":"o1-preview","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-o1-pro","kind":"model","name":"o1-pro","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-o3","kind":"model","name":"o3","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-o3-mini","kind":"model","name":"o3-mini","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-octo-base","kind":"model","name":"Octo-Base","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-one-peace","kind":"model","name":"ONE-PEACE","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-openvla","kind":"model","name":"OpenVLA","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-opt-175b","kind":"model","name":"OPT-175B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-oryx-34b","kind":"model","name":"Oryx 34B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-pali","kind":"model","name":"PaLI","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-pali-3","kind":"model","name":"PaLI-3","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-pali-x","kind":"model","name":"PaLI-X","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-palm-2","kind":"model","name":"PaLM 2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-palm-540b","kind":"model","name":"PaLM (540B)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-palm-e","kind":"model","name":"PaLM-E","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-pangu-ultra","kind":"model","name":"Pangu Ultra","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-pangu-weather","kind":"model","name":"Pangu-Weather","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-parti","kind":"model","name":"Parti","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-perceiver-io-optical-flow","kind":"model","name":"Perceiver IO (optical flow)","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-phenaki","kind":"model","name":"Phenaki","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-pixeldance","kind":"model","name":"PixelDance","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-pixtral-large","kind":"model","name":"Pixtral Large","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-plato-xl","kind":"model","name":"PLATO-XL","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-plug","kind":"model","name":"PLUG","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-protbert-bfd","kind":"model","name":"ProtBERT-BFD","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-proteindt","kind":"model","name":"ProteinDT","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-prott5-xl-u50","kind":"model","name":"ProtT5-XL-U50","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen-3-6-plus","kind":"model","name":"Qwen 3.6 Plus","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen-3-8-max","kind":"model","name":"Qwen 3.8 Max","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen-72b","kind":"model","name":"Qwen-72B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen-audio-chat","kind":"model","name":"Qwen-Audio-Chat","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen-image","kind":"model","name":"Qwen Image","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen-vl","kind":"model","name":"Qwen-VL","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen-vl-max","kind":"model","name":"Qwen-VL-Max","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen1-5-72b","kind":"model","name":"Qwen1.5-72B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen2-5-32b","kind":"model","name":"Qwen2.5-32B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen2-5-72b","kind":"model","name":"Qwen2.5-72B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen2-5-instruct-72b","kind":"model","name":"Qwen2.5 Instruct (72B)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen2-72b","kind":"model","name":"Qwen2-72B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-235b-a22b","kind":"model","name":"Qwen3-235B-A22B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-235b-a22b-jul-2025","kind":"model","name":"Qwen3-235B-A22B (Jul 2025)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-235b-a22b-thinking-jul-2025","kind":"model","name":"Qwen3-235B-A22B-Thinking (Jul 2025)","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-5-122b-a10b","kind":"model","name":"Qwen3.5-122B-A10B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-5-35b-a3b","kind":"model","name":"Qwen3.5-35B-A3B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-5-397b-a17b","kind":"model","name":"Qwen3.5 397B-A17B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-5-omni-flash","kind":"model","name":"Qwen3.5-Omni-Flash","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-5-omni-plus","kind":"model","name":"Qwen3.5-Omni-Plus","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-7-plus","kind":"model","name":"Qwen3.7-Plus","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-8-2-4t-a95b","kind":"model","name":"Qwen3.8-2.4T-A95B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-coder-480b-a35b","kind":"model","name":"Qwen3-Coder-480B-A35B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-coder-next","kind":"model","name":"Qwen3-Coder-Next","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-embedding","kind":"model","name":"Qwen3 Embedding","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-max","kind":"model","name":"Qwen3-Max","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-max-thinking","kind":"model","name":"Qwen3-Max-Thinking","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-omni-30b-a3b","kind":"model","name":"Qwen3-Omni-30B-A3B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen3-vl-235b-a22b","kind":"model","name":"Qwen3-VL-235B-A22B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen4-35b-a3b","kind":"model","name":"Qwen4-35B-A3B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwen4-max","kind":"model","name":"Qwen4-Max","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-qwq-32b","kind":"model","name":"QwQ-32B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-retrieval-augmented-generator","kind":"model","name":"Retrieval-Augmented Generator","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-retro-7b","kind":"model","name":"RETRO-7B","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-routing-transformer-wt-103","kind":"model","name":"Routing Transformer (WT-103)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-rt-1","kind":"model","name":"RT-1","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-rt-2","kind":"model","name":"RT-2","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-rt-2-x","kind":"model","name":"RT-2-X","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-rt-trajectory","kind":"model","name":"RT-Trajectory","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-seamlessm4t","kind":"model","name":"SeamlessM4T","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-seed-1-6-thinking","kind":"model","name":"Seed-1.6-Thinking","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-seed1-5-vl","kind":"model","name":"Seed1.5-VL","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-seedance-2-0","kind":"model","name":"Seedance 2.0","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-seededit","kind":"model","name":"SeedEdit","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-seedrealtime","kind":"model","name":"SeedRealtime","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-seer","kind":"model","name":"SEER","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-segment-anything-model","kind":"model","name":"Segment Anything Model","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-semexp","kind":"model","name":"SemExp","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-siglip-400m","kind":"model","name":"SigLIP 400M","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-sima-2","kind":"model","name":"SIMA 2","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-simclr","kind":"model","name":"SimCLR","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-sora","kind":"model","name":"Sora","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-sora-2-0","kind":"model","name":"Sora 2.0","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-sora-turbo","kind":"model","name":"Sora Turbo","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-sparse-all-mlp","kind":"model","name":"Sparse all-MLP","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-st-moe","kind":"model","name":"ST-MoE","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-starcoder","kind":"model","name":"StarCoder","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-statement-curriculum-learning","kind":"model","name":"Statement Curriculum Learning","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-storm-b-8","kind":"model","name":"STORM-B/8","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-student-of-games","kind":"model","name":"Student of Games","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-stylegan3-r","kind":"model","name":"StyleGAN3-R","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-stylegan3-t","kind":"model","name":"StyleGAN3-T","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-switch","kind":"model","name":"Switch","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-t-nlrv5-xxl","kind":"model","name":"T-NLRv5 XXL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-table-tennis-agent","kind":"model","name":"Table Tennis Agent","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-tencent-hy3","kind":"model","name":"Tencent Hy3","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-tencent-hy3-preview","kind":"model","name":"Tencent Hy3 preview","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-tencent-hy4","kind":"model","name":"Tencent Hy4","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-tencent-hy4-preview","kind":"model","name":"Tencent Hy4 preview","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-theseus-6-768","kind":"model","name":"Theseus 6/768","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-tongyi-deepresearch","kind":"model","name":"Tongyi DeepResearch","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-tranception","kind":"model","name":"Tranception","names":[],"country":"CA","layer":"labs","ids":{},"status":"active"}
+{"id":"model-transformer-local-attention-nest-b","kind":"model","name":"Transformer local-attention (NesT-B)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-turing-nlg","kind":"model","name":"Turing-NLG","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-turing-ulrv5","kind":"model","name":"Turing ULRv5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-u-palm-540b","kind":"model","name":"U-PaLM (540B)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ul2","kind":"model","name":"UL2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-vall-e","kind":"model","name":"VALL-E","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-veo-2","kind":"model","name":"Veo 2","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-veo-3","kind":"model","name":"Veo 3","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-veo-3-1","kind":"model","name":"Veo 3.1","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-vila-13b","kind":"model","name":"VILA-13B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-vila1-5-13b","kind":"model","name":"VILA1.5-13B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-vit-22b","kind":"model","name":"ViT-22B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-vit-base-32","kind":"model","name":"ViT-Base/32","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-vit-g-14","kind":"model","name":"ViT-G/14","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-vit-g-14-lit","kind":"model","name":"ViT-G/14 (LiT)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-vit-g-model-soup","kind":"model","name":"ViT-G (model soup)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-vit-huge-14","kind":"model","name":"ViT-Huge/14","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-w.a.l.t","kind":"model","name":"W.A.L.T","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-w2v-bert","kind":"model","name":"W2v-BERT","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-wave2vec-2-0-large","kind":"model","name":"wave2vec 2.0 LARGE","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-weathernext-3","kind":"model","name":"WeatherNext 3","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
+{"id":"model-whisper","kind":"model","name":"Whisper","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-xglm-7-5b","kind":"model","name":"XGLM-7.5B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-xlmr-xxl","kind":"model","name":"XLMR-XXL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-xmc-gan","kind":"model","name":"XMC-GAN","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}

@@ -1,0 +1,3 @@
+{"id":"group-china-owners","kind":"group","name":"Owners in China","names":[],"country":"CN","layer":"compute","ids":{},"status":"active"}
+{"id":"group-china-smuggled","kind":"group","name":"Owners in China, smuggled chips","names":[],"country":"CN","layer":"compute","ids":{},"status":"active"}
+{"id":"group-other-owners","kind":"group","name":"All other owners","names":[],"country":null,"layer":"compute","ids":{},"status":"active"}

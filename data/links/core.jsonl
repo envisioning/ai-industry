@@ -1,0 +1,3 @@
+{"id":"meta.makes.muse","from":"meta","kind":"makes","to":"muse","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["meta-muse-launched"]}
+{"id":"meta.makes.muse-charm","from":"meta","kind":"makes","to":"muse-charm","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["meta-muse-charm"]}
+{"id":"muse-charm.built_from.muse","from":"muse-charm","kind":"built_from","to":"muse","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["meta-muse-charm"]}

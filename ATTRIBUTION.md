@@ -1,0 +1,28 @@
+# Attribution
+
+This file is generated from `sources.json`. Every row in the record names its source in `source_id`.
+
+When you reuse the record, credit "Envisioning, envisioning.com" and keep the credit lines of the sources whose rows you use.
+
+## Data we import
+
+- **[Arena leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)** (`arena-leaderboard`), CC BY 4.0 ([terms](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset), read 2026-12-30). Arena, leaderboard dataset, published on Hugging Face as lmarena-ai/leaderboard-dataset.
+- **[Epoch AI: Data on AI chip owners](https://epoch.ai/data/ai-chip-owners)** (`epoch-chip-owners`), CC BY ([terms](https://epoch.ai/data/ai-chip-owners), read 2026-12-30). Epoch AI, 'Data on AI chip owners'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-chip-owners' [online resource].
+- **[Epoch AI: Data on AI chip sales](https://epoch.ai/data/ai-chip-sales)** (`epoch-chip-sales`), CC BY ([terms](https://epoch.ai/data/ai-chip-sales), read 2026-12-30). Epoch AI, 'Data on AI chip sales'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-chip-sales' [online resource].
+- **[Epoch AI: Data on AI companies](https://epoch.ai/data/ai-companies)** (`epoch-companies`), CC BY ([terms](https://epoch.ai/data/ai-companies), read 2026-12-30). Josh You, John Croxton, Venkat Somala, Yafah Edelman, 'Data on AI companies'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-companies' [online resource].
+- **[Epoch AI: AI data centers](https://epoch.ai/data/ai-data-centers)** (`epoch-data-centers`), CC BY ([terms](https://epoch.ai/data/ai-data-centers), read 2026-12-30). Epoch AI, 'AI data centers'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-data-centers' [online resource].
+- **[Epoch AI: Data on machine learning hardware](https://epoch.ai/data/machine-learning-hardware)** (`epoch-hardware`), CC BY ([terms](https://epoch.ai/data/machine-learning-hardware), read 2026-12-30). Epoch AI, 'Data on machine learning hardware'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/machine-learning-hardware' [online resource].
+- **[Epoch AI: Data on AI models](https://epoch.ai/data/ai-models)** (`epoch-models`), CC BY ([terms](https://epoch.ai/data/ai-models), read 2026-12-30). Epoch AI, 'Data on AI models'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-models' [online resource].
+- **[Federal Register](https://www.federalregister.gov)** (`federal-register`), May be reproduced without restriction ([terms](https://www.archives.gov/federal-register/the-federal-register/about), read 2026-12-30). Source: Federal Register, US National Archives.
+- **[OpenRouter rankings](https://openrouter.ai/rankings)** (`openrouter-rankings`), CC BY 4.0 ([terms](https://openrouter.ai/rankings), read 2026-12-30). Source: OpenRouter (openrouter.ai/rankings), as of the date on each row.
+- **[SEC EDGAR](https://www.sec.gov/search-filings)** (`sec-edgar`), Public filings, free to reuse ([terms](https://www.sec.gov/about/webmaster-frequently-asked-questions), read 2026-12-30). Source: US Securities and Exchange Commission, EDGAR.
+- **[Taiwan open data: monthly revenue of listed companies](https://data.gov.tw/en/datasets/18420)** (`twse-monthly-revenue`), Open Government Data License, version 1.0 ([terms](https://data.gov.tw/license), read 2026-12-30). Taiwan Stock Exchange Corporation, monthly revenue of listed companies (data.gov.tw dataset 18420), released under the Open Government Data License, version 1.0: https://data.gov.tw/license.
+- **[Wikidata](https://www.wikidata.org)** (`wikidata`), CC0 1.0 ([terms](https://www.wikidata.org/wiki/Wikidata:Licensing), read 2026-12-30). Identifiers and ownership from Wikidata.
+
+## Pages we link to, one fact at a time
+
+- **[Cyberspace Administration of China](http://www.cac.gov.cn)** (`cac`), No reuse terms found ([terms](http://www.cac.gov.cn), read 2026-12-30). Fact and one quote, with a link.
+- **[European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)** (`european-commission`), CC BY 4.0 unless marked otherwise ([terms](https://commission.europa.eu/legal-notice_en), read 2026-12-30). Fact and one quote, with a link.
+- **[Meta Newsroom](https://about.fb.com/news/)** (`meta-newsroom`), All rights reserved ([terms](https://www.facebook.com/legal/terms), read 2026-12-30). Fact and one quote, with a link.
+
+We change the form of the data, not the figures: we map names to our ids, turn units into base units (thousands into single units), and join the files. Where we leave rows out, the importer says why.

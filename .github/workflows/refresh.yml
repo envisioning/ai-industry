@@ -1,0 +1,62 @@
+name: Refresh
+on:
+  schedule:
+    - cron: "17 4 * * *" # Every day: OpenRouter, Arena
+    - cron: "17 5 * * 1" # Monday: Epoch, SEC, Wikidata
+    - cron: "17 6 16 * *" # The 16th: Taiwan, terms, hand-made claims
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: Which scripts to run, separated by spaces
+        default: import:openrouter import:arena import:epoch import:sec import:wikidata import:twse terms quotes
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Run the scripts
+        id: run
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          JOBS: ${{ inputs.jobs || (github.event.schedule == '17 5 * * 1' && 'import:epoch import:sec import:wikidata') || (github.event.schedule == '17 6 16 * *' && 'import:twse terms quotes') || 'import:openrouter import:arena' }}
+        run: |
+          failed=""
+          for job in $JOBS; do
+            echo "::group::$job"
+            if ! pnpm run "$job"; then
+              failed="$failed $job"
+              case "$job" in import:*) git checkout -- data; git clean -fdq data;; esac
+            fi
+            echo "::endgroup::"
+            # Keep what this script did, so that a later failure cannot undo it.
+            git add data sources.json
+          done
+          echo "failed=$failed" >> "$GITHUB_OUTPUT"
+      - run: pnpm attribution && pnpm check
+      - name: Commit the changes
+        run: |
+          git add data sources.json ATTRIBUTION.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh the record"
+          git pull --rebase
+          git push
+      - name: Report failed scripts
+        if: steps.run.outputs.failed != ''
+        env:
+          FAILED: ${{ steps.run.outputs.failed }}
+        run: |
+          echo "::error::Failed:$FAILED"
+          exit 1

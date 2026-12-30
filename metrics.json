@@ -1,0 +1,172 @@
+[
+  {
+    "id": "revenue",
+    "name": "Revenue",
+    "means": "Revenue in the period, as the company filed or published it."
+  },
+  {
+    "id": "revenue_reported",
+    "name": "Revenue outside filings",
+    "means": "Revenue in the period, as stated by the company or the press outside a filing."
+  },
+  {
+    "id": "capex",
+    "name": "Capital spending",
+    "means": "Cash paid for property, plant, equipment and similar assets in the period."
+  },
+  {
+    "id": "rd_expense",
+    "name": "Research and development",
+    "means": "Research and development expense in the period."
+  },
+  {
+    "id": "revenue_run_rate",
+    "name": "Annualized revenue",
+    "means": "Revenue of a recent short period, scaled to a year. Not the same as revenue of a year."
+  },
+  {
+    "id": "annual_recurring_revenue",
+    "name": "Annual recurring revenue",
+    "means": "Yearly value of running subscriptions, as each company defines it."
+  },
+  {
+    "id": "staff",
+    "name": "Staff",
+    "means": "People employed on the date."
+  },
+  {
+    "id": "users_daily",
+    "name": "Daily users",
+    "means": "People who used the product in a day."
+  },
+  {
+    "id": "users_weekly",
+    "name": "Weekly users",
+    "means": "People who used the product in a week."
+  },
+  {
+    "id": "users_monthly",
+    "name": "Monthly users",
+    "means": "People who used the product in a month."
+  },
+  {
+    "id": "tokens_per_day",
+    "name": "Tokens per day",
+    "means": "Tokens the service processed per day."
+  },
+  {
+    "id": "messages_per_day",
+    "name": "Messages per day",
+    "means": "Messages people sent to the product per day."
+  },
+  {
+    "id": "funding_equity",
+    "name": "Equity raised",
+    "means": "Equity raised in one round."
+  },
+  {
+    "id": "funding_debt",
+    "name": "Debt raised",
+    "means": "Debt raised in one round."
+  },
+  {
+    "id": "valuation",
+    "name": "Valuation",
+    "means": "Value of the company after the round."
+  },
+  {
+    "id": "compute_spend",
+    "name": "Spending on compute",
+    "means": "Money spent on computing in the period. The variant says for what."
+  },
+  {
+    "id": "chips_held",
+    "name": "Chips held",
+    "means": "Computing power a holder has gathered up to the date, counted in Nvidia H100 equivalents. The variant names the chip designer."
+  },
+  {
+    "id": "chips_shipped",
+    "name": "Chips shipped",
+    "means": "Units shipped in the period."
+  },
+  {
+    "id": "chips_shipped_compute",
+    "name": "Computing power shipped",
+    "means": "Computing power shipped in the period, counted in Nvidia H100 equivalents."
+  },
+  {
+    "id": "chip_power",
+    "name": "Chip power",
+    "means": "Thermal design power of one chip."
+  },
+  {
+    "id": "chip_memory",
+    "name": "Chip memory",
+    "means": "Memory on one chip."
+  },
+  {
+    "id": "chip_memory_bandwidth",
+    "name": "Memory bandwidth",
+    "means": "Memory bandwidth of one chip."
+  },
+  {
+    "id": "chip_fp16",
+    "name": "Chip speed, 16-bit",
+    "means": "Peak 16-bit operations per second of one chip."
+  },
+  {
+    "id": "chip_price",
+    "name": "Chip price at release",
+    "means": "Price of one chip at release."
+  },
+  {
+    "id": "site_power",
+    "name": "Site power",
+    "means": "Power the site can draw on the date."
+  },
+  {
+    "id": "site_power_planned",
+    "name": "Planned site power",
+    "means": "Power the site is expected to draw on a later date."
+  },
+  {
+    "id": "site_compute",
+    "name": "Site computing power",
+    "means": "Computing power at the site, counted in Nvidia H100 equivalents."
+  },
+  {
+    "id": "site_compute_planned",
+    "name": "Planned site computing power",
+    "means": "Computing power expected at the site on a later date, counted in Nvidia H100 equivalents."
+  },
+  {
+    "id": "site_cost",
+    "name": "Site cost",
+    "means": "Capital cost of the site up to the date, in 2025 US dollars."
+  },
+  {
+    "id": "site_cost_planned",
+    "name": "Planned site cost",
+    "means": "Capital cost expected up to a later date, in 2025 US dollars."
+  },
+  {
+    "id": "model_parameters",
+    "name": "Model size",
+    "means": "Number of parameters."
+  },
+  {
+    "id": "model_training_compute",
+    "name": "Training compute",
+    "means": "Operations used to train the model."
+  },
+  {
+    "id": "arena_rating",
+    "name": "Arena text rating",
+    "means": "Rating of the model on the Arena text leaderboard, all prompts. Ratings compare models on one date."
+  },
+  {
+    "id": "openrouter_tokens",
+    "name": "Tokens on OpenRouter",
+    "means": "Tokens the model processed on OpenRouter in the day. OpenRouter is one service, not the whole market."
+  }
+]

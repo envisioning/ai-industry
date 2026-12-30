@@ -1,0 +1,102 @@
+{"id":"site-alibaba-zhangbei","kind":"site","name":"Alibaba Zhangbei","names":[],"country":"CN","layer":"compute","ids":{},"status":"active"}
+{"id":"site-amazon-madison-mega-site","kind":"site","name":"Amazon Madison Mega Site","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-amazon-ridgeland","kind":"site","name":"Amazon Ridgeland","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-anthropic-abernathy","kind":"site","name":"Anthropic Abernathy","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-anthropic-amazon-new-carlisle","kind":"site","name":"Anthropic-Amazon New Carlisle","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-anthropic-barber-lake","kind":"site","name":"Anthropic Barber Lake","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-anthropic-lake-mariner","kind":"site","name":"Anthropic Lake Mariner","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-anthropic-river-bend","kind":"site","name":"Anthropic River Bend","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-aws-berwick","kind":"site","name":"AWS Berwick","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-aws-new-albany","kind":"site","name":"AWS New Albany","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-bridge-data-centres-my06","kind":"site","name":"Bridge Data Centres MY06","names":[],"country":"MY","layer":"compute","ids":{},"status":"active"}
+{"id":"site-china-mobile-horinger","kind":"site","name":"China Mobile Horinger","names":[],"country":"CN","layer":"compute","ids":{},"status":"active"}
+{"id":"site-china-unicom-hohhot","kind":"site","name":"China Unicom Hohhot","names":[],"country":"CN","layer":"compute","ids":{},"status":"active"}
+{"id":"site-colossus-1","kind":"site","name":"Colossus 1","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-colossus-2","kind":"site","name":"Colossus 2","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-core42-lake-mariner","kind":"site","name":"Core42 Lake Mariner","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-coreweave-chester-va","kind":"site","name":"CoreWeave Chester VA","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-coreweave-dalton-1-2","kind":"site","name":"CoreWeave Dalton 1 & 2","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-coreweave-denton-tx","kind":"site","name":"CoreWeave Denton TX","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-coreweave-ellendale-nd","kind":"site","name":"CoreWeave Ellendale ND","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-coreweave-helios","kind":"site","name":"Coreweave Helios","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-coreweave-lancaster-greenfield-site","kind":"site","name":"CoreWeave Lancaster Greenfield site","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-coreweave-marble-nc","kind":"site","name":"CoreWeave Marble NC","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-coreweave-muskogee-ok","kind":"site","name":"CoreWeave Muskogee OK","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-coreweave-norway","kind":"site","name":"CoreWeave Norway","names":[],"country":"NO","layer":"compute","ids":{},"status":"active"}
+{"id":"site-crusoe-abilene-expansion","kind":"site","name":"Crusoe Abilene Expansion","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-dayone-kempas","kind":"site","name":"DayOne Kempas","names":[],"country":"MY","layer":"compute","ids":{},"status":"active"}
+{"id":"site-dayone-nusajaya","kind":"site","name":"DayOne Nusajaya","names":[],"country":"MY","layer":"compute","ids":{},"status":"active"}
+{"id":"site-ecodatacenter-2","kind":"site","name":"EcoDataCenter 2","names":[],"country":"SE","layer":"compute","ids":{},"status":"active"}
+{"id":"site-envision-galaxy-ulanqab","kind":"site","name":"Envision Galaxy Ulanqab","names":[],"country":"CN","layer":"compute","ids":{},"status":"active"}
+{"id":"site-goodnight","kind":"site","name":"Goodnight","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-arcola","kind":"site","name":"Google Arcola","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-bristow","kind":"site","name":"Google Bristow","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-cedar-rapids","kind":"site","name":"Google Cedar Rapids","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-columbus","kind":"site","name":"Google Columbus","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-council-bluffs-east","kind":"site","name":"Google Council Bluffs (East)","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-fort-wayne","kind":"site","name":"Google Fort Wayne","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-kansas-city-east","kind":"site","name":"Google Kansas City East","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-lancaster","kind":"site","name":"Google Lancaster","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-lincoln","kind":"site","name":"Google Lincoln","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-mesa","kind":"site","name":"Google Mesa","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-midlothian","kind":"site","name":"Google Midlothian","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-new-albany","kind":"site","name":"Google New Albany","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-omaha","kind":"site","name":"Google Omaha","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-papillion","kind":"site","name":"Google Papillion","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-pryor-north","kind":"site","name":"Google Pryor (North)","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-red-oak","kind":"site","name":"Google Red Oak","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-storey-county","kind":"site","name":"Google Storey County","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-the-dalles","kind":"site","name":"Google The Dalles","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-google-waltham-cross","kind":"site","name":"Google Waltham Cross","names":[],"country":"GB","layer":"compute","ids":{},"status":"active"}
+{"id":"site-huawei-horinger","kind":"site","name":"Huawei Horinger","names":[],"country":"CN","layer":"compute","ids":{},"status":"active"}
+{"id":"site-huawei-wuhu","kind":"site","name":"Huawei Wuhu","names":[],"country":"CN","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-aiken","kind":"site","name":"Meta Aiken","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-bowling-green","kind":"site","name":"Meta Bowling Green","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-cheyenne","kind":"site","name":"Meta Cheyenne","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-eagle-mountain","kind":"site","name":"Meta Eagle Mountain","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-gallatin","kind":"site","name":"Meta Gallatin","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-huntsville","kind":"site","name":"Meta Huntsville","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-hyperion","kind":"site","name":"Meta Hyperion","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-jeffersonville","kind":"site","name":"Meta Jeffersonville","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-kuna","kind":"site","name":"Meta Kuna","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-los-lunas","kind":"site","name":"Meta Los Lunas","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-montgomery","kind":"site","name":"Meta Montgomery","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-prometheus","kind":"site","name":"Meta Prometheus","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-qts-hillsboro-2","kind":"site","name":"Meta-QTS Hillsboro 2","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-rosemount","kind":"site","name":"Meta Rosemount","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-sarpy","kind":"site","name":"Meta Sarpy","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-meta-temple","kind":"site","name":"Meta Temple","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-microsoft-fairwater-atlanta","kind":"site","name":"Microsoft Fairwater Atlanta","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-microsoft-fairwater-wisconsin","kind":"site","name":"Microsoft Fairwater Wisconsin","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-microsoft-goodyear","kind":"site","name":"Microsoft Goodyear","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-microsoft-narvik-norway","kind":"site","name":"Microsoft Narvik Norway","names":[],"country":"NO","layer":"compute","ids":{},"status":"active"}
+{"id":"site-microsoft-nebius-new-jersey","kind":"site","name":"Microsoft-Nebius New Jersey","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-microsoft-project-osmium","kind":"site","name":"Microsoft Project Osmium","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-microsoft-sat14","kind":"site","name":"Microsoft SAT14","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-microsoft-sat40","kind":"site","name":"Microsoft SAT40","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-mistral-bruyeres-le-chatel","kind":"site","name":"Mistral Bruyères-le-Châtel","names":[],"country":"FR","layer":"compute","ids":{},"status":"active"}
+{"id":"site-nebius-mantsala","kind":"site","name":"Nebius Mantsala","names":[],"country":"FI","layer":"compute","ids":{},"status":"active"}
+{"id":"site-nscale-keflavik","kind":"site","name":"Nscale Keflavik","names":[],"country":"IS","layer":"compute","ids":{},"status":"active"}
+{"id":"site-openai-stargate-abilene","kind":"site","name":"OpenAI Stargate Abilene","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-openai-stargate-lordstown","kind":"site","name":"OpenAI Stargate Lordstown","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-openai-stargate-michigan","kind":"site","name":"OpenAI Stargate Michigan","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-openai-stargate-milam","kind":"site","name":"OpenAI Stargate Milam","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-openai-stargate-new-mexico","kind":"site","name":"OpenAI Stargate New Mexico","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-openai-stargate-shackelford","kind":"site","name":"OpenAI Stargate Shackelford","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-openai-stargate-uae","kind":"site","name":"OpenAI Stargate UAE","names":[],"country":"AE","layer":"compute","ids":{},"status":"active"}
+{"id":"site-openai-stargate-wisconsin","kind":"site","name":"OpenAI Stargate Wisconsin","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-oracle-batam","kind":"site","name":"Oracle Batam","names":[],"country":"ID","layer":"compute","ids":{},"status":"active"}
+{"id":"site-qts-cedar-rapids","kind":"site","name":"QTS Cedar Rapids","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-qts-eagle-mountain","kind":"site","name":"QTS Eagle Mountain","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-qts-richmond-1","kind":"site","name":"QTS Richmond 1","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-qts-richmond-2","kind":"site","name":"QTS Richmond 2","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-qts-richmond-3","kind":"site","name":"QTS Richmond 3","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-southgate-melbourne","kind":"site","name":"Southgate Melbourne","names":[],"country":"AU","layer":"compute","ids":{},"status":"active"}
+{"id":"site-stack-infrastructure-nva02","kind":"site","name":"STACK Infrastructure NVA02","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-starbase","kind":"site","name":"Starbase","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-start-campus-sines-data-campus","kind":"site","name":"Start Campus Sines Data Campus","names":[],"country":"PT","layer":"compute","ids":{},"status":"active"}
+{"id":"site-stream-phoenix","kind":"site","name":"Stream Phoenix","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-vantage-tx1","kind":"site","name":"Vantage TX1","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-vnet-bayin-ulanqab","kind":"site","name":"VNET Bayin Ulanqab","names":[],"country":"CN","layer":"compute","ids":{},"status":"active"}
+{"id":"site-xai-qts-atlanta","kind":"site","name":"xAI QTS Atlanta","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
+{"id":"site-ytl-johor","kind":"site","name":"YTL Johor","names":[],"country":"MY","layer":"compute","ids":{},"status":"active"}

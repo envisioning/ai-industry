@@ -1,0 +1,161 @@
+{"id":"chip-amazon-trainium1","kind":"chip","name":"Amazon Trainium1","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amazon-trainium2","kind":"chip","name":"Amazon Trainium2","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amazon-trainium3","kind":"chip","name":"Amazon Trainium3","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-instinct-mi300a","kind":"chip","name":"AMD Instinct MI300A","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-instinct-mi300x","kind":"chip","name":"AMD Instinct MI300X","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-instinct-mi325x","kind":"chip","name":"AMD Instinct MI325X","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-instinct-mi350x","kind":"chip","name":"AMD Instinct MI350X","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-instinct-mi355x","kind":"chip","name":"AMD Instinct MI355X","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-instinct-mi455x","kind":"chip","name":"AMD Instinct MI455X","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-radeon-instinct-mi250x","kind":"chip","name":"AMD Radeon Instinct MI250X","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-radeon-instinct-mi300","kind":"chip","name":"AMD Radeon Instinct MI300","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-radeon-instinct-mi308x","kind":"chip","name":"AMD Radeon Instinct MI308X","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-amd-radeon-rx-7900-xtx","kind":"chip","name":"AMD Radeon RX 7900 XTX","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-aws-inferentia2","kind":"chip","name":"AWS Inferentia2","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-mlu270-f4","kind":"chip","name":"Cambricon MLU270-F4","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-mlu270-s4","kind":"chip","name":"Cambricon MLU270-S4","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-mlu290-m5","kind":"chip","name":"Cambricon MLU290-M5","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-mlu370-s4","kind":"chip","name":"Cambricon MLU370-S4","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-mlu370-s4-s8","kind":"chip","name":"Cambricon MLU370-S4/S8","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-mlu370-s8","kind":"chip","name":"Cambricon MLU370-S8","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-mlu370-x4","kind":"chip","name":"Cambricon MLU370-X4","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-mlu370-x8","kind":"chip","name":"Cambricon MLU370-X8","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-siyuan-590","kind":"chip","name":"Cambricon Siyuan 590","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-cambricon-siyuan-690","kind":"chip","name":"Cambricon Siyuan 690","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-google-tpu-v1","kind":"chip","name":"Google TPU v1","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v2","kind":"chip","name":"Google TPU v2","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v3","kind":"chip","name":"Google TPU v3","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v4","kind":"chip","name":"Google TPU v4","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v4i","kind":"chip","name":"Google TPU v4i","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v5e","kind":"chip","name":"Google TPU v5e","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v5p","kind":"chip","name":"Google TPU v5p","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v6e-trillium","kind":"chip","name":"Google TPU v6e Trillium","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v7-ironwood","kind":"chip","name":"Google TPU v7 Ironwood","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v8i","kind":"chip","name":"Google TPU v8i","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-google-tpu-v8t","kind":"chip","name":"Google TPU v8t","names":[],"country":"US","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-310","kind":"chip","name":"Huawei Ascend 310","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-huawei-ascend-800t-a2","kind":"chip","name":"Huawei Ascend 800T A2","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-910","kind":"chip","name":"Huawei Ascend 910","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-huawei-ascend-910-320-tflops","kind":"chip","name":"Huawei Ascend 910 (320 TFLOPS)","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-huawei-ascend-910a","kind":"chip","name":"Huawei Ascend 910A","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-huawei-ascend-910a-premium","kind":"chip","name":"Huawei Ascend 910A Premium","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-huawei-ascend-910a-pro","kind":"chip","name":"Huawei Ascend 910A Pro","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-huawei-ascend-910b","kind":"chip","name":"Huawei Ascend 910B","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-huawei-ascend-910b-pro","kind":"chip","name":"Huawei Ascend 910B Pro","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-910b1-v1","kind":"chip","name":"Huawei Ascend 910B1 (v1)","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-910b1-v2","kind":"chip","name":"Huawei Ascend 910B1 (v2)","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-910b2","kind":"chip","name":"Huawei Ascend 910B2","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-910b3","kind":"chip","name":"Huawei Ascend 910B3","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-910b4","kind":"chip","name":"Huawei Ascend 910B4","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-910c","kind":"chip","name":"Huawei Ascend 910C","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-huawei-ascend-920","kind":"chip","name":"Huawei Ascend 920","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-huawei-ascend-950dt","kind":"chip","name":"Huawei Ascend 950DT","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-950pr","kind":"chip","name":"Huawei Ascend 950PR","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-960","kind":"chip","name":"Huawei Ascend 960","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-huawei-ascend-970","kind":"chip","name":"Huawei Ascend 970","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-intel-data-center-gpu-max-1100","kind":"chip","name":"Intel Data Center GPU Max 1100","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-intel-data-center-gpu-max-1350","kind":"chip","name":"Intel Data Center GPU Max 1350","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-intel-data-center-gpu-max-1550","kind":"chip","name":"Intel Data Center GPU Max 1550","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-intel-habana-gaudi-hl-205","kind":"chip","name":"Intel Habana GAUDI HL-205","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-intel-habana-gaudi2","kind":"chip","name":"Intel Habana Gaudi2","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-intel-habana-gaudi3","kind":"chip","name":"Intel Habana Gaudi3","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-maia-100-m100","kind":"chip","name":"Maia 100 (M100)","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-meta-mtia-300","kind":"chip","name":"Meta MTIA 300","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-meta-mtia-400","kind":"chip","name":"Meta MTIA 400","names":[],"country":"US","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-meta-mtia-v1-mtia-100","kind":"chip","name":"Meta MTIA v1 (MTIA 100)","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-meta-mtia-v2-mtia-200","kind":"chip","name":"Meta MTIA v2 (MTIA 200)","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-microsoft-maia-200","kind":"chip","name":"Microsoft Maia 200","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-microsoft-maia-300","kind":"chip","name":"Microsoft Maia 300","names":[],"country":"US","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-nvidia-a10-pcie","kind":"chip","name":"NVIDIA A10 PCIe","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-a100","kind":"chip","name":"NVIDIA A100","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-a100-pcie","kind":"chip","name":"NVIDIA A100 PCIe","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-a100-sxm4-40-gb","kind":"chip","name":"NVIDIA A100 SXM4 40 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-a100-sxm4-80-gb","kind":"chip","name":"NVIDIA A100 SXM4 80 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-a10g","kind":"chip","name":"NVIDIA A10G","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-a40-pcie","kind":"chip","name":"NVIDIA A40 PCIe","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-a800-pcie-40-gb","kind":"chip","name":"NVIDIA A800 PCIe 40 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-a800-pcie-80-gb","kind":"chip","name":"NVIDIA A800 PCIe 80 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-a800-sxm","kind":"chip","name":"NVIDIA A800 SXM","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-b200","kind":"chip","name":"NVIDIA B200","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-b300-blackwell-ultra","kind":"chip","name":"NVIDIA B300 (Blackwell Ultra)","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-gb200","kind":"chip","name":"NVIDIA GB200","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-gb300-blackwell-ultra","kind":"chip","name":"NVIDIA GB300 (Blackwell Ultra)","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-gtx-1080","kind":"chip","name":"NVIDIA GeForce GTX 1080","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-gtx-1080-ti","kind":"chip","name":"NVIDIA GeForce GTX 1080 Ti","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-gtx-280","kind":"chip","name":"NVIDIA GeForce GTX 280","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-gtx-580","kind":"chip","name":"NVIDIA GeForce GTX 580","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-gtx-780","kind":"chip","name":"NVIDIA GeForce GTX 780","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-gtx-980","kind":"chip","name":"NVIDIA GeForce GTX 980","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-gtx-titan","kind":"chip","name":"NVIDIA GeForce GTX TITAN","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-gtx-titan-black","kind":"chip","name":"NVIDIA GeForce GTX Titan Black","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-gtx-titan-x","kind":"chip","name":"NVIDIA GeForce GTX TITAN X","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-rtx-2080-ti-11gb","kind":"chip","name":"NVIDIA GeForce RTX 2080 Ti 11GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-rtx-3080","kind":"chip","name":"NVIDIA GeForce RTX 3080","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-rtx-3090","kind":"chip","name":"NVIDIA GeForce RTX 3090","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-rtx-3090-ti","kind":"chip","name":"NVIDIA GeForce RTX 3090 Ti","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-rtx-4070","kind":"chip","name":"NVIDIA GeForce RTX 4070","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-rtx-4080","kind":"chip","name":"NVIDIA GeForce RTX 4080","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-geforce-rtx-4090","kind":"chip","name":"NVIDIA GeForce RTX 4090","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-gh100","kind":"chip","name":"NVIDIA GH100","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-gh200","kind":"chip","name":"NVIDIA GH200","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-h100-nvl","kind":"chip","name":"NVIDIA H100 NVL","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-h100-pcie","kind":"chip","name":"NVIDIA H100 PCIe","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-h100-sxm5-80gb","kind":"chip","name":"NVIDIA H100 SXM5 80GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-h200-sxm","kind":"chip","name":"NVIDIA H200 SXM","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-h800-sxm5","kind":"chip","name":"NVIDIA H800 SXM5","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-hgx-h20","kind":"chip","name":"NVIDIA HGX H20","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-l2-pcle","kind":"chip","name":"NVIDIA L2 PCle","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-l20-pcle","kind":"chip","name":"NVIDIA L20 PCle","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-l4","kind":"chip","name":"NVIDIA L4","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-l40","kind":"chip","name":"NVIDIA L40","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-m40","kind":"chip","name":"NVIDIA M40","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-p100","kind":"chip","name":"NVIDIA P100","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-p100-pcie-16gb","kind":"chip","name":"NVIDIA P100 PCIe 16GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-p40","kind":"chip","name":"NVIDIA P40","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-k1200","kind":"chip","name":"NVIDIA Quadro K1200","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-k4000","kind":"chip","name":"NVIDIA Quadro K4000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-k6000","kind":"chip","name":"NVIDIA Quadro K6000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-m4000","kind":"chip","name":"NVIDIA Quadro M4000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-p4000","kind":"chip","name":"NVIDIA Quadro P4000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-p5000","kind":"chip","name":"NVIDIA Quadro P5000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-p600","kind":"chip","name":"NVIDIA Quadro P600","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-p6000","kind":"chip","name":"NVIDIA Quadro P6000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-rtx-4000","kind":"chip","name":"NVIDIA Quadro RTX 4000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-rtx-5000","kind":"chip","name":"NVIDIA Quadro RTX 5000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-rtx-6000","kind":"chip","name":"NVIDIA Quadro RTX 6000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-quadro-rtx-8000","kind":"chip","name":"NVIDIA Quadro RTX 8000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-rtx-6000-ada-generation","kind":"chip","name":"NVIDIA RTX 6000 Ada Generation","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-rtx-a4000","kind":"chip","name":"NVIDIA RTX A4000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-rtx-a5000","kind":"chip","name":"NVIDIA RTX A5000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-rtx-a6000","kind":"chip","name":"NVIDIA RTX A6000","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-rtx-pro-6000-blackwell","kind":"chip","name":"NVIDIA RTX Pro 6000 Blackwell","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-rubin-cpx","kind":"chip","name":"NVIDIA Rubin CPX","names":[],"country":"US","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-nvidia-tesla-c2050","kind":"chip","name":"NVIDIA Tesla C2050","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-k20c","kind":"chip","name":"NVIDIA Tesla K20c","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-k20x","kind":"chip","name":"NVIDIA Tesla K20X","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-k40s","kind":"chip","name":"NVIDIA Tesla K40s","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-k40t","kind":"chip","name":"NVIDIA Tesla K40t","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-k80","kind":"chip","name":"NVIDIA Tesla K80","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-m60","kind":"chip","name":"NVIDIA TESLA M60","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-p100-dgxs","kind":"chip","name":"NVIDIA Tesla P100 DGXS","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-p100-pcie-12gb","kind":"chip","name":"NVIDIA Tesla P100 PCIe 12GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-p100-pcie-16gb","kind":"chip","name":"NVIDIA Tesla P100 PCIe 16GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-p100-sxm2","kind":"chip","name":"NVIDIA Tesla P100 SXM2","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-p4","kind":"chip","name":"NVIDIA Tesla P4","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-t4","kind":"chip","name":"NVIDIA Tesla T4","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-v100-dgxs-16-gb","kind":"chip","name":"NVIDIA Tesla V100 DGXS 16 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-v100-dgxs-32-gb","kind":"chip","name":"NVIDIA Tesla V100 DGXS 32 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-v100-pcie-16-gb","kind":"chip","name":"NVIDIA Tesla V100 PCIe 16 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-v100-pcie-32-gb","kind":"chip","name":"NVIDIA Tesla V100 PCIe 32 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-v100-sxm2","kind":"chip","name":"NVIDIA Tesla V100 SXM2","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-v100-sxm2-16-gb","kind":"chip","name":"NVIDIA Tesla V100 SXM2 16 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-v100-sxm2-32-gb","kind":"chip","name":"NVIDIA Tesla V100 SXM2 32 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-v100-sxm3-32-gb","kind":"chip","name":"NVIDIA Tesla V100 SXM3 32 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-tesla-v100s-pcie-32-gb","kind":"chip","name":"NVIDIA Tesla V100S PCIe 32 GB","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-titan-v","kind":"chip","name":"NVIDIA Titan V","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-titan-xp","kind":"chip","name":"NVIDIA TITAN Xp","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-v100","kind":"chip","name":"NVIDIA V100","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-vr200-vera-rubin","kind":"chip","name":"NVIDIA VR200 (Vera Rubin)","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-nvidia-vr300-rubin-ultra","kind":"chip","name":"NVIDIA VR300 (Rubin Ultra)","names":[],"country":"US","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-openai-jalapeno","kind":"chip","name":"OpenAI Jalapeno","names":[],"country":"US","layer":"chips","ids":{},"status":"announced"}
+{"id":"chip-t-head-hanguang-800","kind":"chip","name":"T-Head Hanguang 800","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}

@@ -1,0 +1,17 @@
+{"id":"alibaba-cloud.makes.qwen","from":"alibaba-cloud","kind":"makes","to":"qwen","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-alibaba-cloud.makes.qwen"]}
+{"id":"alibaba.owns.alibaba-cloud","from":"alibaba","kind":"owns","to":"alibaba-cloud","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-alibaba.owns.alibaba-cloud"]}
+{"id":"alphabet.owns.google","from":"alphabet","kind":"owns","to":"google","valid_from":"2015-10-02","valid_to":"2017-09-30","amount":null,"claim_ids":["wikidata-alphabet.owns.google"]}
+{"id":"alphabet.owns.google-deepmind","from":"alphabet","kind":"owns","to":"google-deepmind","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-alphabet.owns.google-deepmind"]}
+{"id":"amazon.owns.aws","from":"amazon","kind":"owns","to":"aws","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-amazon.owns.aws"]}
+{"id":"anthropic.makes.claude","from":"anthropic","kind":"makes","to":"claude","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-anthropic.makes.claude"]}
+{"id":"anthropic.makes.mcp","from":"anthropic","kind":"makes","to":"mcp","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-anthropic.makes.mcp"]}
+{"id":"bytedance.makes.doubao","from":"bytedance","kind":"makes","to":"doubao","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-bytedance.makes.doubao"]}
+{"id":"google.makes.google-cloud","from":"google","kind":"makes","to":"google-cloud","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-google.makes.google-cloud"]}
+{"id":"meta.owns.meta-ai","from":"meta","kind":"owns","to":"meta-ai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-meta.owns.meta-ai"]}
+{"id":"microsoft.makes.copilot","from":"microsoft","kind":"makes","to":"copilot","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-microsoft.makes.copilot"]}
+{"id":"microsoft.makes.microsoft-azure","from":"microsoft","kind":"makes","to":"microsoft-azure","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-microsoft.makes.microsoft-azure"]}
+{"id":"openai.makes.chatgpt","from":"openai","kind":"makes","to":"chatgpt","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-openai.makes.chatgpt"]}
+{"id":"openai.makes.copilot","from":"openai","kind":"makes","to":"copilot","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-openai.makes.copilot"]}
+{"id":"openai.makes.github-copilot","from":"openai","kind":"makes","to":"github-copilot","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-openai.makes.github-copilot"]}
+{"id":"spacex.owns.xai","from":"spacex","kind":"owns","to":"xai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-spacex.owns.xai"]}
+{"id":"xai.makes.grok","from":"xai","kind":"makes","to":"grok","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["wikidata-xai.makes.grok"]}

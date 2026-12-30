@@ -1,0 +1,32 @@
+{
+  "name": "ai-industry",
+  "private": true,
+  "repository": "github:envisioning/ai-industry",
+  "type": "module",
+  "license": "MIT",
+  "description": "An open, dated record of who makes, funds, supplies, uses and regulates AI.",
+  "packageManager": "pnpm@10.26.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "tsc && node src/check.ts",
+    "attribution": "node src/attribution.ts",
+    "terms": "node src/terms.ts",
+    "quotes": "node src/quotes.ts",
+    "import:epoch": "node src/import/epoch.ts",
+    "import:sec": "node src/import/sec.ts",
+    "import:twse": "node src/import/twse.ts",
+    "import:openrouter": "node src/import/openrouter.ts",
+    "import:arena": "node src/import/arena.ts",
+    "import:wikidata": "node src/import/wikidata.ts"
+  },
+  "dependencies": {
+    "hyparquet": "^1.35.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

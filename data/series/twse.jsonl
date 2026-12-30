@@ -1,0 +1,8 @@
+{"id":"ase.revenue.month.filed","entity_id":"ase","metric":"revenue","unit":"TWD","variant":null,"basis":"filed","cadence":"month","source_id":"twse-monthly-revenue"}
+{"id":"delta-electronics.revenue.month.filed","entity_id":"delta-electronics","metric":"revenue","unit":"TWD","variant":null,"basis":"filed","cadence":"month","source_id":"twse-monthly-revenue"}
+{"id":"foxconn.revenue.month.filed","entity_id":"foxconn","metric":"revenue","unit":"TWD","variant":null,"basis":"filed","cadence":"month","source_id":"twse-monthly-revenue"}
+{"id":"mediatek.revenue.month.filed","entity_id":"mediatek","metric":"revenue","unit":"TWD","variant":null,"basis":"filed","cadence":"month","source_id":"twse-monthly-revenue"}
+{"id":"quanta.revenue.month.filed","entity_id":"quanta","metric":"revenue","unit":"TWD","variant":null,"basis":"filed","cadence":"month","source_id":"twse-monthly-revenue"}
+{"id":"tsmc.revenue.month.filed","entity_id":"tsmc","metric":"revenue","unit":"TWD","variant":null,"basis":"filed","cadence":"month","source_id":"twse-monthly-revenue"}
+{"id":"wistron.revenue.month.filed","entity_id":"wistron","metric":"revenue","unit":"TWD","variant":null,"basis":"filed","cadence":"month","source_id":"twse-monthly-revenue"}
+{"id":"wiwynn.revenue.month.filed","entity_id":"wiwynn","metric":"revenue","unit":"TWD","variant":null,"basis":"filed","cadence":"month","source_id":"twse-monthly-revenue"}
