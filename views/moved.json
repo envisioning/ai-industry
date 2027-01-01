@@ -21,6 +21,41 @@
         "period_start": "2026-09-01",
         "period_end": "2026-11-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 13307000000,
+          "period_end": "2024-08-31"
+        },
+        {
+          "value": 14059000000,
+          "period_end": "2024-11-30"
+        },
+        {
+          "value": 14130000000,
+          "period_end": "2025-02-28"
+        },
+        {
+          "value": 14926000000,
+          "period_end": "2025-08-31"
+        },
+        {
+          "value": 16058000000,
+          "period_end": "2025-11-30"
+        },
+        {
+          "value": 17190000000,
+          "period_end": "2026-02-28"
+        },
+        {
+          "value": 19345000000,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 22089000000,
+          "period_end": "2026-11-30"
+        }
+      ],
       "change": 0.3756,
       "unusual": 5.26,
       "note": null,
@@ -49,6 +84,41 @@
         "period_start": "2026-05-04",
         "period_end": "2026-08-02"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 12487000000,
+          "period_end": "2024-05-05"
+        },
+        {
+          "value": 13072000000,
+          "period_end": "2024-08-04"
+        },
+        {
+          "value": 14916000000,
+          "period_end": "2025-02-02"
+        },
+        {
+          "value": 15004000000,
+          "period_end": "2025-05-04"
+        },
+        {
+          "value": 15952000000,
+          "period_end": "2025-08-03"
+        },
+        {
+          "value": 19311000000,
+          "period_end": "2026-02-01"
+        },
+        {
+          "value": 22187000000,
+          "period_end": "2026-05-03"
+        },
+        {
+          "value": 29591000000,
+          "period_end": "2026-08-02"
+        }
+      ],
       "change": 0.855,
       "unusual": 4.49,
       "note": null,
@@ -77,6 +147,41 @@
         "period_start": "2026-09-04",
         "period_end": "2026-12-03"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 6811000000,
+          "period_end": "2024-05-30"
+        },
+        {
+          "value": 8709000000,
+          "period_end": "2024-11-28"
+        },
+        {
+          "value": 8053000000,
+          "period_end": "2025-02-27"
+        },
+        {
+          "value": 9301000000,
+          "period_end": "2025-05-29"
+        },
+        {
+          "value": 13643000000,
+          "period_end": "2025-11-27"
+        },
+        {
+          "value": 23860000000,
+          "period_end": "2026-02-26"
+        },
+        {
+          "value": 41456000000,
+          "period_end": "2026-05-28"
+        },
+        {
+          "value": 63613000000,
+          "period_end": "2026-12-03"
+        }
+      ],
       "change": 3.6627,
       "unusual": 3.75,
       "note": null,
@@ -105,6 +210,41 @@
         "period_start": "2026-06-28",
         "period_end": "2026-09-26"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 12833000000,
+          "period_end": "2024-06-29"
+        },
+        {
+          "value": 13284000000,
+          "period_end": "2024-09-28"
+        },
+        {
+          "value": 12667000000,
+          "period_end": "2025-03-29"
+        },
+        {
+          "value": 12859000000,
+          "period_end": "2025-06-28"
+        },
+        {
+          "value": 13653000000,
+          "period_end": "2025-09-27"
+        },
+        {
+          "value": 13577000000,
+          "period_end": "2026-03-28"
+        },
+        {
+          "value": 16128000000,
+          "period_end": "2026-06-27"
+        },
+        {
+          "value": 16513000000,
+          "period_end": "2026-09-26"
+        }
+      ],
       "change": 0.2095,
       "unusual": 2.24,
       "note": null,
@@ -133,6 +273,41 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 10952000000,
+          "period_end": "2024-03-31"
+        },
+        {
+          "value": 14923000000,
+          "period_end": "2024-09-30"
+        },
+        {
+          "value": 15804000000,
+          "period_end": "2024-12-31"
+        },
+        {
+          "value": 16745000000,
+          "period_end": "2025-03-31"
+        },
+        {
+          "value": 19394000000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 29876000000,
+          "period_end": "2025-12-31"
+        },
+        {
+          "value": 30876000000,
+          "period_end": "2026-03-31"
+        },
+        {
+          "value": 39367000000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 1.0299,
       "unusual": 1.69,
       "note": null,
@@ -161,6 +336,41 @@
         "period_start": "2026-04-27",
         "period_end": "2026-07-26"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 6646000000,
+          "period_end": "2024-04-28"
+        },
+        {
+          "value": 6778000000,
+          "period_end": "2024-07-28"
+        },
+        {
+          "value": 7166000000,
+          "period_end": "2025-01-26"
+        },
+        {
+          "value": 7100000000,
+          "period_end": "2025-04-27"
+        },
+        {
+          "value": 7302000000,
+          "period_end": "2025-07-27"
+        },
+        {
+          "value": 7012000000,
+          "period_end": "2026-01-25"
+        },
+        {
+          "value": 7910000000,
+          "period_end": "2026-04-26"
+        },
+        {
+          "value": 9115000000,
+          "period_end": "2026-07-26"
+        }
+      ],
       "change": 0.2483,
       "unusual": 1.55,
       "note": null,
@@ -189,6 +399,41 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 84742000000,
+          "period_end": "2024-06-30"
+        },
+        {
+          "value": 88268000000,
+          "period_end": "2024-09-30"
+        },
+        {
+          "value": 90234000000,
+          "period_end": "2025-03-31"
+        },
+        {
+          "value": 96428000000,
+          "period_end": "2025-06-30"
+        },
+        {
+          "value": 102346000000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 109896000000,
+          "period_end": "2026-03-31"
+        },
+        {
+          "value": 119796000000,
+          "period_end": "2026-06-30"
+        },
+        {
+          "value": 127577000000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 0.2465,
       "unusual": 1.49,
       "note": null,
@@ -217,6 +462,41 @@
         "period_start": "2026-06-29",
         "period_end": "2026-09-27"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 3793558000,
+          "period_end": "2024-03-31"
+        },
+        {
+          "value": 4167976000,
+          "period_end": "2024-09-29"
+        },
+        {
+          "value": 4376047000,
+          "period_end": "2024-12-29"
+        },
+        {
+          "value": 4720175000,
+          "period_end": "2025-03-30"
+        },
+        {
+          "value": 5324173000,
+          "period_end": "2025-09-28"
+        },
+        {
+          "value": 5344791000,
+          "period_end": "2025-12-28"
+        },
+        {
+          "value": 5841488000,
+          "period_end": "2026-03-29"
+        },
+        {
+          "value": 8219418000,
+          "period_end": "2026-09-27"
+        }
+      ],
       "change": 0.5438,
       "unusual": 1.41,
       "note": null,
@@ -257,6 +537,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.147014,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.095478,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.07972,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.079369,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.049305,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.03232,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.027869,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.030311,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": 0.0876,
       "unusual": 1.24,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -285,6 +600,41 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 61858000000,
+          "period_end": "2024-03-31"
+        },
+        {
+          "value": 65585000000,
+          "period_end": "2024-09-30"
+        },
+        {
+          "value": 69632000000,
+          "period_end": "2024-12-31"
+        },
+        {
+          "value": 70066000000,
+          "period_end": "2025-03-31"
+        },
+        {
+          "value": 77673000000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 81273000000,
+          "period_end": "2025-12-31"
+        },
+        {
+          "value": 82886000000,
+          "period_end": "2026-03-31"
+        },
+        {
+          "value": 92279000000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 0.188,
       "unusual": 1.24,
       "note": null,
@@ -322,6 +672,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.172522,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.151643,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.114979,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.059624,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.036505,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.070509,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.055633,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.064006,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": 0.1505,
       "unusual": 1.22,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -353,6 +738,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.023647,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.026361,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.050955,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.05626,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.043158,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.045586,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.033437,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.023507,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": -0.297,
       "unusual": 1.2,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -381,6 +801,41 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 17620000000,
+          "period_end": "2024-06-30"
+        },
+        {
+          "value": 22620000000,
+          "period_end": "2024-09-30"
+        },
+        {
+          "value": 25019000000,
+          "period_end": "2025-03-31"
+        },
+        {
+          "value": 32183000000,
+          "period_end": "2025-06-30"
+        },
+        {
+          "value": 35095000000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 44203000000,
+          "period_end": "2026-03-31"
+        },
+        {
+          "value": 54208000000,
+          "period_end": "2026-06-30"
+        },
+        {
+          "value": 77259000000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 1.2014,
       "unusual": 1.1,
       "note": null,
@@ -411,6 +866,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.034457,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.097982,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.061619,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.030726,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.02226,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.033581,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.021385,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.021669,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": 0.0133,
       "unusual": 0.93,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -445,6 +935,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.174256,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.183939,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.179394,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.23796,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.229053,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.321564,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.391308,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.532562,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": 0.361,
       "unusual": 0.83,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -473,6 +998,41 @@
         "period_start": "2026-07-27",
         "period_end": "2026-10-25"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 30040000000,
+          "period_end": "2024-07-28"
+        },
+        {
+          "value": 35082000000,
+          "period_end": "2024-10-27"
+        },
+        {
+          "value": 44062000000,
+          "period_end": "2025-04-27"
+        },
+        {
+          "value": 46743000000,
+          "period_end": "2025-07-27"
+        },
+        {
+          "value": 57006000000,
+          "period_end": "2025-10-26"
+        },
+        {
+          "value": 81615000000,
+          "period_end": "2026-04-26"
+        },
+        {
+          "value": 96221000000,
+          "period_end": "2026-07-26"
+        },
+        {
+          "value": 115844000000,
+          "period_end": "2026-10-25"
+        }
+      ],
       "change": 1.0321,
       "unusual": 0.82,
       "note": null,
@@ -501,6 +1061,41 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 2359830000,
+          "period_end": "2024-03-31"
+        },
+        {
+          "value": 2841541000,
+          "period_end": "2024-09-30"
+        },
+        {
+          "value": 3076851000,
+          "period_end": "2024-12-31"
+        },
+        {
+          "value": 3063029000,
+          "period_end": "2025-03-31"
+        },
+        {
+          "value": 3209696000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 3297146000,
+          "period_end": "2025-12-31"
+        },
+        {
+          "value": 3415078000,
+          "period_end": "2026-03-31"
+        },
+        {
+          "value": 4136015000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 0.2886,
       "unusual": 0.62,
       "note": null,
@@ -533,6 +1128,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.031018,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.044011,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.066964,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.071278,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.142588,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.110932,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.073351,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.060496,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": -0.1753,
       "unusual": 0.44,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -561,6 +1191,41 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 39071000000,
+          "period_end": "2024-06-30"
+        },
+        {
+          "value": 40589000000,
+          "period_end": "2024-09-30"
+        },
+        {
+          "value": 42314000000,
+          "period_end": "2025-03-31"
+        },
+        {
+          "value": 47516000000,
+          "period_end": "2025-06-30"
+        },
+        {
+          "value": 51242000000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 56311000000,
+          "period_end": "2026-03-31"
+        },
+        {
+          "value": 60801000000,
+          "period_end": "2026-06-30"
+        },
+        {
+          "value": 64601000000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 0.2607,
       "unusual": 0.43,
       "note": null,
@@ -589,6 +1254,41 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 147977000000,
+          "period_end": "2024-06-30"
+        },
+        {
+          "value": 158877000000,
+          "period_end": "2024-09-30"
+        },
+        {
+          "value": 155667000000,
+          "period_end": "2025-03-31"
+        },
+        {
+          "value": 167702000000,
+          "period_end": "2025-06-30"
+        },
+        {
+          "value": 180169000000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 181519000000,
+          "period_end": "2026-03-31"
+        },
+        {
+          "value": 200606000000,
+          "period_end": "2026-06-30"
+        },
+        {
+          "value": 201944000000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 0.1209,
       "unusual": 0.41,
       "note": null,
@@ -617,6 +1317,41 @@
         "period_start": "2026-06-28",
         "period_end": "2026-09-26"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 5835000000,
+          "period_end": "2024-06-29"
+        },
+        {
+          "value": 6819000000,
+          "period_end": "2024-09-28"
+        },
+        {
+          "value": 7438000000,
+          "period_end": "2025-03-29"
+        },
+        {
+          "value": 7685000000,
+          "period_end": "2025-06-28"
+        },
+        {
+          "value": 9246000000,
+          "period_end": "2025-09-27"
+        },
+        {
+          "value": 10253000000,
+          "period_end": "2026-03-28"
+        },
+        {
+          "value": 11536000000,
+          "period_end": "2026-06-27"
+        },
+        {
+          "value": 13377000000,
+          "period_end": "2026-09-26"
+        }
+      ],
       "change": 0.4468,
       "unusual": 0.31,
       "note": null,
@@ -646,6 +1381,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.039692,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.101852,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.15908,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.089662,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.058496,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.060456,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.017807,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.01049,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": -0.4109,
       "unusual": 0.27,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -676,6 +1446,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.044376,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.017073,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.022459,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.018565,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.012707,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.0149,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.022897,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.025854,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": 0.1291,
       "unusual": 0.23,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -715,6 +1520,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.085834,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.06656,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.065877,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.113556,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.14191,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.090636,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.0652,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.060134,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": -0.0777,
       "unusual": 0.23,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -749,6 +1589,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.028418,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.013688,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.007393,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.006135,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.008415,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.009157,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.010431,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.010018,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": -0.0396,
       "unusual": 0.02,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -779,6 +1654,21 @@
         "period_start": "2026-11-01",
         "period_end": "2026-11-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 58819584000,
+          "period_end": "2025-11-30"
+        },
+        {
+          "value": 88615136000,
+          "period_end": "2026-10-31"
+        },
+        {
+          "value": 95029729000,
+          "period_end": "2026-11-30"
+        }
+      ],
       "change": 0.6156,
       "unusual": null,
       "note": null,
@@ -807,6 +1697,41 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 395371000,
+          "period_end": "2024-06-30"
+        },
+        {
+          "value": 583941000,
+          "period_end": "2024-09-30"
+        },
+        {
+          "value": 982000000,
+          "period_end": "2025-03-31"
+        },
+        {
+          "value": 1212000000,
+          "period_end": "2025-06-30"
+        },
+        {
+          "value": 1365000000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 2078000000,
+          "period_end": "2026-03-31"
+        },
+        {
+          "value": 2575000000,
+          "period_end": "2026-06-30"
+        },
+        {
+          "value": 3661000000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 1.6821,
       "unusual": null,
       "note": null,
@@ -835,6 +1760,21 @@
         "period_start": "2026-11-01",
         "period_end": "2026-11-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 50543404000,
+          "period_end": "2025-11-30"
+        },
+        {
+          "value": 74666163000,
+          "period_end": "2026-10-31"
+        },
+        {
+          "value": 71958955000,
+          "period_end": "2026-11-30"
+        }
+      ],
       "change": 0.4237,
       "unusual": null,
       "note": null,
@@ -863,6 +1803,21 @@
         "period_start": "2026-11-01",
         "period_end": "2026-11-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 844275843000,
+          "period_end": "2025-11-30"
+        },
+        {
+          "value": 1305319612000,
+          "period_end": "2026-10-31"
+        },
+        {
+          "value": 1260797140000,
+          "period_end": "2026-11-30"
+        }
+      ],
       "change": 0.4933,
       "unusual": null,
       "note": null,
@@ -891,6 +1846,41 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 32566000,
+          "period_end": "2019-09-30"
+        },
+        {
+          "value": 55925000,
+          "period_end": "2020-09-30"
+        },
+        {
+          "value": 68955000,
+          "period_end": "2021-09-30"
+        },
+        {
+          "value": 84352000,
+          "period_end": "2022-09-30"
+        },
+        {
+          "value": 68045000,
+          "period_end": "2023-09-30"
+        },
+        {
+          "value": 60393000,
+          "period_end": "2024-09-30"
+        },
+        {
+          "value": 95894000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 194756000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 1.031,
       "unusual": null,
       "note": null,
@@ -919,6 +1909,41 @@
         "period_start": "2026-06-29",
         "period_end": "2026-09-27"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 39256000,
+          "period_end": "2019-09-29"
+        },
+        {
+          "value": 62806000,
+          "period_end": "2020-09-27"
+        },
+        {
+          "value": 136427000,
+          "period_end": "2021-09-26"
+        },
+        {
+          "value": 140063000,
+          "period_end": "2022-09-25"
+        },
+        {
+          "value": 76992000,
+          "period_end": "2023-09-24"
+        },
+        {
+          "value": 110588000,
+          "period_end": "2024-09-29"
+        },
+        {
+          "value": 185121000,
+          "period_end": "2025-09-28"
+        },
+        {
+          "value": 257697000,
+          "period_end": "2026-09-27"
+        }
+      ],
       "change": 0.392,
       "unusual": null,
       "note": null,
@@ -947,6 +1972,21 @@
         "period_start": "2026-11-01",
         "period_end": "2026-11-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 46895680000,
+          "period_end": "2025-11-30"
+        },
+        {
+          "value": 55025656000,
+          "period_end": "2026-10-31"
+        },
+        {
+          "value": 71505078000,
+          "period_end": "2026-11-30"
+        }
+      ],
       "change": 0.5248,
       "unusual": null,
       "note": null,
@@ -979,6 +2019,37 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.009186,
+          "period_end": "2026-02-02"
+        },
+        {
+          "value": 0.00706,
+          "period_end": "2026-03-04"
+        },
+        {
+          "value": 0.004474,
+          "period_end": "2026-04-03"
+        },
+        {
+          "value": 0.015542,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.016181,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.015715,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.043048,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": 1.7393,
       "unusual": null,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -1007,6 +2078,41 @@
         "period_start": "2026-09-04",
         "period_end": "2026-12-03"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 1943000000,
+          "period_end": "2019-11-28"
+        },
+        {
+          "value": 2738000000,
+          "period_end": "2020-12-03"
+        },
+        {
+          "value": 3265000000,
+          "period_end": "2021-12-02"
+        },
+        {
+          "value": 2449000000,
+          "period_end": "2022-12-01"
+        },
+        {
+          "value": 1796000000,
+          "period_end": "2023-11-30"
+        },
+        {
+          "value": 3206000000,
+          "period_end": "2024-11-28"
+        },
+        {
+          "value": 5389000000,
+          "period_end": "2025-11-27"
+        },
+        {
+          "value": 13210000000,
+          "period_end": "2026-12-03"
+        }
+      ],
       "change": 1.4513,
       "unusual": null,
       "note": null,
@@ -1035,6 +2141,41 @@
         "period_start": "2026-06-01",
         "period_end": "2026-08-31"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 386000000,
+          "period_end": "2019-08-31"
+        },
+        {
+          "value": 436000000,
+          "period_end": "2020-08-31"
+        },
+        {
+          "value": 1062000000,
+          "period_end": "2021-08-31"
+        },
+        {
+          "value": 1719000000,
+          "period_end": "2022-08-31"
+        },
+        {
+          "value": 1314000000,
+          "period_end": "2023-08-31"
+        },
+        {
+          "value": 2303000000,
+          "period_end": "2024-08-31"
+        },
+        {
+          "value": 8502000000,
+          "period_end": "2025-08-31"
+        },
+        {
+          "value": 28499000000,
+          "period_end": "2026-08-31"
+        }
+      ],
       "change": 2.352,
       "unusual": null,
       "note": null,
@@ -1063,6 +2204,21 @@
         "period_start": "2026-11-01",
         "period_end": "2026-11-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 192946811000,
+          "period_end": "2025-11-30"
+        },
+        {
+          "value": 353250414000,
+          "period_end": "2026-10-31"
+        },
+        {
+          "value": 370243708000,
+          "period_end": "2026-11-30"
+        }
+      ],
       "change": 0.9189,
       "unusual": null,
       "note": null,
@@ -1091,6 +2247,25 @@
         "period_start": "2026-07-01",
         "period_end": "2026-09-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 4071000000,
+          "period_end": "2025-06-30"
+        },
+        {
+          "value": 5576000000,
+          "period_end": "2025-09-30"
+        },
+        {
+          "value": 7814000000,
+          "period_end": "2026-06-30"
+        },
+        {
+          "value": 14575000000,
+          "period_end": "2026-09-30"
+        }
+      ],
       "change": 1.6139,
       "unusual": null,
       "note": null,
@@ -1123,6 +2298,41 @@
         "period_start": "2026-11-30",
         "period_end": "2026-12-29"
       },
+      "compared_with": "the 30 days before",
+      "history": [
+        {
+          "value": 0.116349,
+          "period_end": "2026-06-02"
+        },
+        {
+          "value": 0.086102,
+          "period_end": "2026-07-02"
+        },
+        {
+          "value": 0.128145,
+          "period_end": "2026-08-01"
+        },
+        {
+          "value": 0.109273,
+          "period_end": "2026-08-31"
+        },
+        {
+          "value": 0.132853,
+          "period_end": "2026-09-30"
+        },
+        {
+          "value": 0.065984,
+          "period_end": "2026-10-30"
+        },
+        {
+          "value": 0.191836,
+          "period_end": "2026-11-29"
+        },
+        {
+          "value": 0.04785,
+          "period_end": "2026-12-29"
+        }
+      ],
       "change": -0.7506,
       "unusual": null,
       "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
@@ -1151,6 +2361,21 @@
         "period_start": "2026-11-01",
         "period_end": "2026-11-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 343613802000,
+          "period_end": "2025-11-30"
+        },
+        {
+          "value": 586890319000,
+          "period_end": "2026-10-31"
+        },
+        {
+          "value": 561906541000,
+          "period_end": "2026-11-30"
+        }
+      ],
       "change": 0.6353,
       "unusual": null,
       "note": null,
@@ -1179,6 +2404,21 @@
         "period_start": "2026-11-01",
         "period_end": "2026-11-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 280624451000,
+          "period_end": "2025-11-30"
+        },
+        {
+          "value": 402614772000,
+          "period_end": "2026-10-31"
+        },
+        {
+          "value": 560866508000,
+          "period_end": "2026-11-30"
+        }
+      ],
       "change": 0.9986,
       "unusual": null,
       "note": null,
@@ -1207,6 +2447,21 @@
         "period_start": "2026-11-01",
         "period_end": "2026-11-30"
       },
+      "compared_with": "a year earlier",
+      "history": [
+        {
+          "value": 96885487000,
+          "period_end": "2025-11-30"
+        },
+        {
+          "value": 165131828000,
+          "period_end": "2026-10-31"
+        },
+        {
+          "value": 171565687000,
+          "period_end": "2026-11-30"
+        }
+      ],
       "change": 0.7708,
       "unusual": null,
       "note": null,
@@ -1342,6 +2597,23 @@
         }
       ],
       "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "release",
+      "title": "Z.ai releases GLM-5.4",
+      "entities": [
+        {
+          "id": "zhipu",
+          "name": "Z.ai"
+        },
+        {
+          "id": "model-glm-5-4",
+          "name": "GLM-5.4"
+        }
+      ],
+      "url": "https://z.ai/blog/glm-5.4",
       "source_name": "Epoch AI: Data on AI models"
     },
     {
@@ -1571,6 +2843,40 @@
       "source_name": "Epoch AI: Data on AI models"
     },
     {
+      "date": "2026-11-04",
+      "kind": "release",
+      "title": "Tencent releases Tencent Hy4",
+      "entities": [
+        {
+          "id": "tencent",
+          "name": "Tencent"
+        },
+        {
+          "id": "model-tencent-hy4",
+          "name": "Tencent Hy4"
+        }
+      ],
+      "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-10-27",
+      "kind": "release",
+      "title": "Google DeepMind releases Genie 4",
+      "entities": [
+        {
+          "id": "google-deepmind",
+          "name": "Google DeepMind"
+        },
+        {
+          "id": "model-genie-4",
+          "name": "Genie 4"
+        }
+      ],
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
       "date": "2026-10-22",
       "kind": "funding",
       "title": "DeepSeek, funding round closed on 2026-10-22: equity $15,900,000,000, valuation after the round $90,000,000,000.",
@@ -1582,6 +2888,23 @@
       ],
       "url": "https://www.wsj.com/tech/ai/chinese-ai-startup-deekseek-raises-15-billion-ahead-of-potential-ipo-f7fe3a49",
       "source_name": "Epoch AI: Data on AI companies"
+    },
+    {
+      "date": "2026-10-17",
+      "kind": "release",
+      "title": "DeepSeek releases DeepSeek V4.1 Flash 1017",
+      "entities": [
+        {
+          "id": "deepseek",
+          "name": "DeepSeek"
+        },
+        {
+          "id": "model-deepseek-v4-1-flash-1017",
+          "name": "DeepSeek V4.1 Flash 1017"
+        }
+      ],
+      "url": "https://api-docs.deepseek.com/news/news261017",
+      "source_name": "Epoch AI: Data on AI models"
     },
     {
       "date": "2026-10-15",
@@ -1598,6 +2921,23 @@
         }
       ],
       "url": "https://microsoft.ai/pdf/Frontier-Pre-training-at-Microsoft-AI.pdf?v=2",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-10-14",
+      "kind": "release",
+      "title": "SpaceXSI releases Grok Voice 3.0",
+      "entities": [
+        {
+          "id": "xai",
+          "name": "SpaceXSI"
+        },
+        {
+          "id": "model-grok-voice-3-0",
+          "name": "Grok Voice 3.0"
+        }
+      ],
+      "url": "https://x.ai/news/grok-voice-3",
       "source_name": "Epoch AI: Data on AI models"
     },
     {
@@ -1682,31 +3022,5 @@
       "source_name": "Epoch AI: Data on AI models"
     }
   ],
-  "other_releases": [
-    {
-      "entity_id": "deepseek",
-      "name": "DeepSeek",
-      "count": 1
-    },
-    {
-      "entity_id": "google-deepmind",
-      "name": "Google DeepMind",
-      "count": 1
-    },
-    {
-      "entity_id": "tencent",
-      "name": "Tencent",
-      "count": 1
-    },
-    {
-      "entity_id": "xai",
-      "name": "SpaceXSI",
-      "count": 1
-    },
-    {
-      "entity_id": "zhipu",
-      "name": "Z.ai",
-      "count": 1
-    }
-  ]
+  "other_releases": []
 }

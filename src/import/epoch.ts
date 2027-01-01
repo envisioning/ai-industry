@@ -253,7 +253,7 @@ const estimated = (r: Rec) => {
     if (flop) pts.push({ series: serie(id, "model_training_compute", "FLOP", basis, "once", src), value: flop, start: date, end: date });
     put(b, { id: claim, says: `${label} is a model by ${makers.map((m) => m.name).join(" and ")}, published on ${date}.`, basis, source_id: src, url: link(r.Link) ?? "https://epoch.ai/data/ai-models", published_at: null }, pts);
     for (const m of makers) b.links.push({ id: `${m.id}.makes.${id}`, from: m.id, kind: "makes", to: id, valid_from: null, valid_to: null, claim_ids: [claim] });
-    b.events.push({ id: `${claim}-release`, kind: "release", date, title: `${makers.map((m) => m.name).join(" and ")} releases ${modelName(label)}`, entity_ids: [...makers.map((m) => m.id), id], claim_ids: [claim] });
+    b.events.push({ id: `${claim}-release`, kind: "release", date, title: `${makers.map((m) => m.name).join(" and ")} ${makers.length > 1 ? "release" : "releases"} ${modelName(label)}`, entity_ids: [...makers.map((m) => m.id), id], claim_ids: [claim] });
   }
   out.print(src);
   commit(src, b, { whole: true });

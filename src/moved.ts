@@ -14,6 +14,7 @@ const HISTORY = 8;
 /** A quarter or month older than this is no news. */
 const STALE_DAYS = 200;
 const EVENT_DAYS = 90;
+const HISTORY_SHOWN = 8;
 
 const shift = (d: string, n: number) => new Date(Date.parse(d) + n * 86_400_000).toISOString().slice(0, 10);
 const between = (a: string, b: string) => (Date.parse(b) - Date.parse(a)) / 86_400_000;
@@ -52,11 +53,12 @@ export function moved() {
     if (!makers.has(l.to)) makers.set(l.to, l.from);
   }
 
-  const row = (entity: string, claim: string, m: Pick<Mover, "series_ids" | "metric" | "unit" | "basis" | "before" | "after" | "unusual" | "note">): Mover => {
+  const row = (entity: string, claim: string, m: Pick<Mover, "series_ids" | "metric" | "unit" | "basis" | "before" | "after" | "compared_with" | "history" | "unusual" | "note">): Mover => {
     const e = entities.get(entity)!, c = claims.get(claim)!, s = sources.get(c.source_id)!;
     return {
       series_ids: m.series_ids, entity_id: e.id, entity_name: e.name, layer: e.layer, metric: m.metric, unit: m.unit, basis: m.basis,
-      before: m.before, after: m.after, change: round(m.after.value / m.before.value - 1, 4), unusual: m.unusual, note: m.note,
+      before: m.before, after: m.after, compared_with: m.compared_with,
+      change: round(m.after.value / m.before.value - 1, 4), history: m.history, unusual: m.unusual, note: m.note,
       source_id: s.id, source_name: s.name, url: c.url, credit: s.attribution || null,
     };
   };
@@ -103,7 +105,8 @@ export function moved() {
     found.push(row(maker, days.get(after.seen.at(-1)!)!.claim, {
       series_ids: [...new Set([...before.seen, ...after.seen].flatMap((d) => days.get(d)!.series))].sort(byText),
       metric: "openrouter_token_share", unit: "share", basis: "measured",
-      before: value(before), after: value(after),
+      before: value(before), after: value(after), compared_with: "the 30 days before",
+      history: windows.flatMap((w) => (w ? [{ value: round(w.share, 6), period_end: w.period_end }] : [])).slice(0, HISTORY_SHOWN).reverse(),
       unusual: unusual(Math.log(after.share / before.share), earlier),
       note: `Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: ${before.seen.length} of ${WINDOW} before, ${after.seen.length} of ${WINDOW} after. Other days are unknown and not counted.`,
     }));
@@ -138,20 +141,32 @@ export function moved() {
     const value = (p: Row<"points">) => ({ value: p.value, period_start: p.period_start, period_end: p.period_end });
     found.push(row(s.entity_id, newest.claim_id, {
       series_ids: [id], metric: s.metric, unit: s.unit, basis: s.basis as Mover["basis"],
-      before: value(now.q), after: value(newest),
+      before: value(now.q), after: value(newest), compared_with: "a year earlier",
+      history: ends.slice(-HISTORY_SHOWN).map((p) => ({ value: p.value, period_end: p.period_end })),
       unusual: unusual(now.log, changes.slice(0, -1).map((c) => c.log)), note: null,
     }));
   }
 
   // Events. Releases are many: list those of the makers that the hand-made links name, and count the rest.
-  const core = new Set(links.filter((l) => l.part === "core").flatMap((l) => [l.from, l.to]));
+  // Kept: every maker that the hand-made links name, and every hand-made lab. Google DeepMind is a lab,
+  // and OpenRouter books the same models under Google, so Google counts too.
+  const core = new Set([
+    ...links.filter((l) => l.part === "core").flatMap((l) => [l.from, l.to]),
+    ...readPart("entities", "core").filter((e) => e.layer === "labs" || e.kind === "lab").map((e) => e.id),
+    "google", "google-deepmind",
+  ]);
+  // A model can have more than one maker: those of its links, and those the event names.
+  const allMakers = (ids: string[]) => [
+    ...ids.filter((id) => entities.get(id)!.kind !== "model"),
+    ...links.filter((l) => (l.kind === "makes" || l.kind === "designs") && ids.includes(l.to)).map((l) => l.from),
+  ];
   const since = shift(asOf, -EVENT_DAYS);
   const rest = new Map<string | null, number>();
   const listedEvents = events.filter((e) => e.date > since && e.date <= asOf).flatMap((e) => {
     if (e.kind === "release") {
       const maker = e.entity_ids.map((id) => makers.get(id)).find(Boolean)
         ?? e.entity_ids.find((id) => entities.get(id)!.kind !== "model") ?? null;
-      if (!maker || !core.has(maker)) { rest.set(maker, (rest.get(maker) ?? 0) + 1); return []; }
+      if (!allMakers(e.entity_ids).some((id) => core.has(id))) { rest.set(maker, (rest.get(maker) ?? 0) + 1); return []; }
     }
     const claim = claims.get(e.claim_ids.find(live)!)!;
     return [{

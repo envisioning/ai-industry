@@ -138,7 +138,9 @@ const Window = z.strictObject({ value: z.number(), period_start: day, period_end
 const Mover = z.strictObject({
   series_ids: z.array(id).min(1), entity_id: id, entity_name: z.string(), layer: z.enum(LAYERS),
   metric: z.string(), unit: z.string(), basis: z.enum(BASES).exclude(["estimate"]),
-  before: Window, after: Window,
+  before: Window, after: Window, compared_with: z.enum(["a year earlier", "the 30 days before"]),
+  // The last values of the same measure, oldest first. The last one is `after`.
+  history: z.array(Window.pick({ value: true, period_end: true })).min(2).max(8),
   // after / before - 1
   change: z.number(),
   // Distance of this change from the series' own earlier changes, in robust standard deviations. Null: too little history.
