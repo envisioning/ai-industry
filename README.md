@@ -17,7 +17,8 @@ Each table is a folder in `data/`, with one JSON object per line. The files in a
 | `events` | Something that happened on a day |
 | `series` | One measure of one entity, from one source |
 | `points` | One number in a series, for one period |
-| `claims` | The statement behind a link, event or number, with its source, link and dates |
+| `powers` | One thing a personal agent can do for a person, such as pay or send mail, with the permission it needs and the day it started |
+| `claims` | The statement behind a link, event, number or power, with its source, link and dates |
 
 `sources.json` lists the sources and their licenses. `metrics.json` says what each measure means. `src/schema.ts` defines every field.
 
@@ -33,6 +34,14 @@ WHERE s.metric = 'revenue' AND s.cadence = 'quarter'
   AND c.replaced_by IS NULL AND c.withdrawn IS NULL
 ORDER BY e.name, p.period_end;
 ```
+
+## Personal agents
+
+`powers` follows products that act for one person, in that person's own accounts, and can finish a task without a prompt at each step. A product enters on the day it passes that rule. Coding agents and agents made for a company stay out.
+
+It starts with six: Muse, ChatGPT, Gemini, Claude, Microsoft Copilot and Doubao. The rows say what the makers and the press state. We did not test the agents. A missing row means we found no source, not that the agent cannot do it.
+
+`pnpm -s grid` prints the same rows as one grid of products against powers.
 
 ## Read the numbers with care
 

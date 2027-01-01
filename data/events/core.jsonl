@@ -1,6 +1,9 @@
 {"id":"cn-genai-measures-in-force","kind":"rule","date":"2023-08-15","title":"China's interim measures for generative AI services take effect","entity_ids":["cn-genai-measures","cac"],"claim_ids":["cn-genai-measures-in-force"]}
 {"id":"eu-ai-act-applies","kind":"rule","date":"2026-08-02","title":"The EU AI Act becomes applicable, with exceptions","entity_ids":["eu-ai-act","european-commission"],"claim_ids":["eu-ai-act-in-force"]}
 {"id":"eu-ai-act-in-force","kind":"rule","date":"2024-08-01","title":"The EU AI Act enters into force","entity_ids":["eu-ai-act","european-commission"],"claim_ids":["eu-ai-act-in-force"]}
+{"id":"muse-launch-eu","kind":"launch","date":"2026-12-07","title":"Muse reaches the European Union","entity_ids":["muse"],"claim_ids":["agent-muse-eu"]}
+{"id":"muse-launch-uk","kind":"launch","date":"2026-11-23","title":"Muse reaches the United Kingdom","entity_ids":["muse"],"claim_ids":["agent-muse-uk"]}
+{"id":"muse-launch-us","kind":"launch","date":"2026-09-08","title":"Muse starts in the United States","entity_ids":["muse"],"claim_ids":["agent-muse-us"]}
 {"id":"us-ai-diffusion-rule-in-force","kind":"rule","date":"2025-01-13","title":"US AI Diffusion Rule takes effect","entity_ids":["us-ai-diffusion-rule","bis"],"claim_ids":["us-ai-diffusion-rule-published"]}
 {"id":"us-ai-diffusion-rule-rescinded","kind":"rule","date":"2026-11-19","title":"The US formally rescinds the AI Diffusion Rule","entity_ids":["us-ai-diffusion-rule","bis"],"claim_ids":["us-ai-diffusion-rule-rescinded"]}
 {"id":"us-chip-licence-policy-2026-in-force","kind":"rule","date":"2026-01-15","title":"US licence review policy for advanced chips, January 2026 takes effect","entity_ids":["us-chip-licence-policy-2026","bis"],"claim_ids":["us-chip-licence-policy-2026-published"]}

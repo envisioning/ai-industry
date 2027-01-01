@@ -11,6 +11,7 @@
 {"id":"asml.supplies.tsmc","from":"asml","kind":"supplies","to":"tsmc","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["asml-key-customers","tsmc-high-na-from-2030"]}
 {"id":"broadcom.supplies.google","from":"broadcom","kind":"supplies","to":"google","valid_from":null,"valid_to":null,"scope":"Future TPU generations","amount":null,"claim_ids":["broadcom-google-tpu-agreement"]}
 {"id":"chatgpt.built_from.model-gpt-6-3-astra","from":"chatgpt","kind":"built_from","to":"model-gpt-6-3-astra","valid_from":"2026-12-11","valid_to":null,"amount":null,"claim_ids":["openai-chatgpt-gpt-6-3-astra"]}
+{"id":"chatgpt.built_from.model-gpt-6-astra","from":"chatgpt","kind":"built_from","to":"model-gpt-6-astra","valid_from":"2026-09-29","valid_to":null,"scope":"dots","amount":null,"claim_ids":["agent-chatgpt-dots-astra"]}
 {"id":"chatgpt.built_from.model-gpt-6-luna","from":"chatgpt","kind":"built_from","to":"model-gpt-6-luna","valid_from":"2026-10-08","valid_to":null,"amount":null,"claim_ids":["openai-chatgpt-gpt-6-luna"]}
 {"id":"chatgpt.runs_on.aws","from":"chatgpt","kind":"runs_on","to":"aws","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-aws"]}
 {"id":"chatgpt.runs_on.cerebras","from":"chatgpt","kind":"runs_on","to":"cerebras","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-cerebras"]}
@@ -18,6 +19,7 @@
 {"id":"chatgpt.runs_on.google-cloud","from":"chatgpt","kind":"runs_on","to":"google-cloud","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-google-cloud"]}
 {"id":"chatgpt.runs_on.microsoft-azure","from":"chatgpt","kind":"runs_on","to":"microsoft-azure","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-microsoft-azure"]}
 {"id":"chatgpt.runs_on.oracle","from":"chatgpt","kind":"runs_on","to":"oracle","valid_from":null,"valid_to":null,"scope":"ChatGPT Enterprise, Edu and Business","amount":null,"claim_ids":["openai-processor-oracle"]}
+{"id":"claude.built_from.model-claude-opus-5-5","from":"claude","kind":"built_from","to":"model-claude-opus-5-5","valid_from":"2026-10-21","valid_to":null,"scope":"Claude Duet","amount":null,"claim_ids":["agent-claude-duet-opus"]}
 {"id":"claude.runs_on.amazon","from":"claude","kind":"runs_on","to":"amazon","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["claude-chip-mix-2026-04"]}
 {"id":"claude.runs_on.chip-google-tpu","from":"claude","kind":"runs_on","to":"chip-google-tpu","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["claude-chip-mix-2026-04"]}
 {"id":"claude.runs_on.microsoft-azure","from":"claude","kind":"runs_on","to":"microsoft-azure","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["claude-on-azure"]}
@@ -29,6 +31,7 @@
 {"id":"fidelity.invests_in.openai.2026-03","from":"fidelity","kind":"invests_in","to":"openai","valid_from":"2026-03-31","valid_to":null,"amount":null,"claim_ids":["openai-round-2026-03-others"]}
 {"id":"foxconn.supplies.nvidia","from":"foxconn","kind":"supplies","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["nvidia-assembly-fy2026"]}
 {"id":"gemini.built_from.model-gemini-4-argon","from":"gemini","kind":"built_from","to":"model-gemini-4-argon","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["gemini-app-gemini-4-argon"]}
+{"id":"gemini.built_from.model-gemini-4-hydrogen","from":"gemini","kind":"built_from","to":"model-gemini-4-hydrogen","valid_from":"2026-11-17","valid_to":null,"scope":"Tasks in Gemini","amount":null,"claim_ids":["agent-gemini-tasks-hydrogen"]}
 {"id":"gemini.runs_on.chip-google-tpu","from":"gemini","kind":"runs_on","to":"chip-google-tpu","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["gemini-powered-by-tpus"]}
 {"id":"google.designs.chip-google-tpu","from":"google","kind":"designs","to":"chip-google-tpu","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["google-designs-tpus"]}
 {"id":"grok.trained_on.nvidia","from":"grok","kind":"trained_on","to":"nvidia","valid_from":null,"valid_to":null,"scope":"Hopper GPUs, 2024","amount":null,"claim_ids":["grok-trained-on-colossus-2024","xai-trains-on-hopper"]}
@@ -50,6 +53,7 @@
 {"id":"model-mistral-large-3.trained_on.chip-nvidia-h100-h200","from":"model-mistral-large-3","kind":"trained_on","to":"chip-nvidia-h100-h200","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["mistral-large-3-training"]}
 {"id":"model-mistral-large-4.trained_on.nvidia","from":"model-mistral-large-4","kind":"trained_on","to":"nvidia","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["mistral-large-4-training"]}
 {"id":"muse-charm.built_from.muse","from":"muse-charm","kind":"built_from","to":"muse","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["meta-muse-charm"]}
+{"id":"muse.built_from.model-muse-spark","from":"muse","kind":"built_from","to":"model-muse-spark","valid_from":"2026-09-08","valid_to":null,"amount":null,"claim_ids":["agent-muse-spark"]}
 {"id":"nvidia.invests_in.anthropic.2025-11","from":"nvidia","kind":"invests_in","to":"anthropic","valid_from":"2025-11-18","valid_to":null,"amount":{"value":10000000000,"unit":"USD","says":"up_to"},"claim_ids":["nvidia-microsoft-anthropic-investment"]}
 {"id":"nvidia.invests_in.mistral.2026-09","from":"nvidia","kind":"invests_in","to":"mistral","valid_from":"2026-09-08","valid_to":null,"amount":null,"claim_ids":["mistral-series-d-existing","mistral-series-d-took-part"]}
 {"id":"nvidia.invests_in.openai.2026-02","from":"nvidia","kind":"invests_in","to":"openai","valid_from":"2026-02-27","valid_to":null,"amount":{"value":30000000000,"unit":"USD","says":"committed"},"claim_ids":["openai-round-2026-02"]}
