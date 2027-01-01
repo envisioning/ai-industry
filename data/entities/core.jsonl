@@ -5,7 +5,10 @@
 {"id":"amd","kind":"company","name":"AMD","names":["Advanced Micro Devices"],"country":"US","layer":"chips","ids":{"wikidata":"Q128896","lei":"R2I72C950HOYXII45366","sec":"0000002488"},"status":"active"}
 {"id":"andreessen-horowitz","kind":"investor","name":"Andreessen Horowitz","names":["a16z"],"country":"US","layer":"capital","ids":{"wikidata":"Q4034010"},"status":"active"}
 {"id":"anthropic","kind":"lab","name":"Anthropic","names":["Anthropic PBC"],"country":"US","layer":"labs","ids":{"wikidata":"Q116758847","lei":"984500B6DEB8CEBC4Z70","sec":"0002130357","huggingface":"Anthropic","openrouter":"anthropic"},"status":"active"}
+{"id":"aolani-cloud","kind":"company","name":"Aolani Cloud","names":[],"country":null,"layer":"compute","ids":{},"status":"active"}
+{"id":"apple","kind":"company","name":"Apple","names":[],"country":"US","layer":"products","ids":{},"status":"active"}
 {"id":"applied-materials","kind":"company","name":"Applied Materials","names":[],"country":"US","layer":"machines","ids":{"wikidata":"Q621610","lei":"41BNNE1AFPNAZELZ6K07","sec":"0000006951"},"status":"active"}
+{"id":"arm","kind":"company","name":"Arm","names":["Arm Holdings"],"country":"GB","layer":"chips","ids":{},"status":"active"}
 {"id":"ase","kind":"company","name":"ASE Technology Holding","names":["日月光投控"],"country":"TW","layer":"chips","ids":{"twse":"3711"},"status":"active"}
 {"id":"asml","kind":"company","name":"ASML","names":["ASML Holding"],"country":"NL","layer":"machines","ids":{"wikidata":"Q297879","lei":"724500Y6DUVHQD6OXN27","sec":"0000937966"},"status":"active"}
 {"id":"aws","kind":"company","name":"Amazon Web Services","names":["AWS"],"country":"US","layer":"compute","ids":{"wikidata":"Q456157"},"status":"active"}
@@ -18,9 +21,13 @@
 {"id":"cerebras","kind":"company","name":"Cerebras","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
 {"id":"chatgpt","kind":"product","name":"ChatGPT","names":[],"country":null,"layer":"products","ids":{"wikidata":"Q115564437"},"status":"active"}
 {"id":"chip-google-tpu","kind":"chip","name":"Google TPU (generation not named)","names":["Tensor Processing Unit"],"country":"US","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-t-head","kind":"chip","name":"T-Head AI chip (model not named)","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-t-head-zhenwu-m890","kind":"chip","name":"T-Head Zhenwu M890","names":[],"country":"CN","layer":"chips","ids":{},"status":"active"}
+{"id":"chip-t-head-zhenwu-v900","kind":"chip","name":"T-Head Zhenwu V900","names":[],"country":"CN","layer":"chips","ids":{},"status":"announced"}
 {"id":"claude","kind":"product","name":"Claude","names":[],"country":null,"layer":"products","ids":{"wikidata":"Q118876059"},"status":"active"}
 {"id":"cn-genai-measures","kind":"rule","name":"Interim Measures for the Management of Generative AI Services","names":["生成式人工智能服务管理暂行办法"],"country":"CN","layer":"rules","ids":{},"status":"active"}
 {"id":"coatue","kind":"investor","name":"Coatue Management","names":["Coatue"],"country":"US","layer":"capital","ids":{"wikidata":"Q25245629"},"status":"active"}
+{"id":"cognition","kind":"company","name":"Cognition","names":["Cognition AI"],"country":"US","layer":"tools","ids":{},"status":"active"}
 {"id":"cohere","kind":"lab","name":"Cohere","names":[],"country":"CA","layer":"labs","ids":{"wikidata":"Q110363143","huggingface":"CohereLabs","openrouter":"cohere"},"status":"active"}
 {"id":"copilot","kind":"product","name":"Microsoft Copilot","names":["Copilot"],"country":null,"layer":"products","ids":{"wikidata":"Q116793893"},"status":"active"}
 {"id":"coreweave","kind":"company","name":"CoreWeave","names":[],"country":"US","layer":"compute","ids":{"wikidata":"Q121875386","sec":"0001769628"},"status":"active"}
@@ -62,6 +69,7 @@
 {"id":"microsoft-azure","kind":"product","name":"Microsoft Azure","names":["Azure"],"country":null,"layer":"compute","ids":{"wikidata":"Q725967"},"status":"active"}
 {"id":"minimax","kind":"lab","name":"MiniMax","names":["MiniMax Group"],"country":"CN","layer":"labs","ids":{"wikidata":"Q130263208","huggingface":"MiniMaxAI","openrouter":"minimax"},"status":"active"}
 {"id":"mistral","kind":"lab","name":"Mistral AI","names":["Mistral"],"country":"FR","layer":"labs","ids":{"wikidata":"Q119718658","lei":"894500Q9JNDV9YXSOL64","huggingface":"mistralai","openrouter":"mistralai"},"status":"active"}
+{"id":"model-doubao-seed-2-1","kind":"model","name":"Doubao Seed 2.1","names":["Seed 2.1"],"country":"CN","layer":"labs","ids":{},"status":"active"}
 {"id":"moonshot","kind":"lab","name":"Moonshot AI","names":["Moonshot","月之暗面"],"country":"CN","layer":"labs","ids":{"wikidata":"Q130270266","huggingface":"moonshotai","openrouter":"moonshotai"},"status":"active"}
 {"id":"muse","kind":"product","name":"Muse","names":[],"country":null,"layer":"products","ids":{},"status":"active"}
 {"id":"muse-charm","kind":"device","name":"Muse Charm","names":[],"country":null,"layer":"products","ids":{},"status":"active"}
@@ -72,10 +80,13 @@
 {"id":"openrouter","kind":"company","name":"OpenRouter","names":[],"country":"US","layer":"tools","ids":{"wikidata":"Q140795851","openrouter":"openrouter"},"status":"active"}
 {"id":"oracle","kind":"company","name":"Oracle","names":[],"country":"US","layer":"compute","ids":{"wikidata":"Q19900","lei":"1Z4GXXU7ZHVWFCD8TV52","sec":"0001341439"},"status":"active"}
 {"id":"pytorch","kind":"product","name":"PyTorch","names":[],"country":null,"layer":"tools","ids":{"wikidata":"Q47509047"},"status":"active"}
+{"id":"qualcomm","kind":"company","name":"Qualcomm","names":[],"country":"US","layer":"chips","ids":{},"status":"active"}
 {"id":"quanta","kind":"company","name":"Quanta Computer","names":["廣達"],"country":"TW","layer":"compute","ids":{"wikidata":"Q696743","twse":"2382"},"status":"active"}
 {"id":"qwen","kind":"product","name":"Qwen","names":["通义千问"],"country":null,"layer":"products","ids":{"wikidata":"Q130234299"},"status":"active"}
+{"id":"reflection","kind":"lab","name":"Reflection","names":["Reflection AI"],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"samsung-electronics","kind":"company","name":"Samsung Electronics","names":["Samsung","삼성전자"],"country":"KR","layer":"chips","ids":{"wikidata":"Q20718","lei":"9884007ER46L6N7EI764"},"status":"active"}
 {"id":"sequoia-capital","kind":"investor","name":"Sequoia Capital","names":[],"country":"US","layer":"capital","ids":{"wikidata":"Q1852025"},"status":"active"}
+{"id":"site-nebius-lappeenranta","kind":"site","name":"Nebius Lappeenranta","names":[],"country":"FI","layer":"compute","ids":{},"status":"announced"}
 {"id":"sk-hynix","kind":"company","name":"SK hynix","names":["SK하이닉스"],"country":"KR","layer":"chips","ids":{"wikidata":"Q370719","lei":"988400XAIK6XISWQV045","sec":"0002120882"},"status":"active"}
 {"id":"smic","kind":"company","name":"SMIC","names":["Semiconductor Manufacturing International Corporation","中芯国际"],"country":"CN","layer":"chips","ids":{"wikidata":"Q648533","lei":"300300522KCU7YI25841"},"status":"active"}
 {"id":"softbank","kind":"investor","name":"SoftBank Group","names":["SoftBank"],"country":"JP","layer":"capital","ids":{"wikidata":"Q201653","lei":"5493003BZYYYCDIO0R13"},"status":"active"}
@@ -91,6 +102,7 @@
 {"id":"us-chip-rule-2023","kind":"rule","name":"US chip export controls of October 2023","names":["Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections"],"country":"US","layer":"rules","ids":{},"status":"active"}
 {"id":"us-foundry-due-diligence-rule","kind":"rule","name":"US foundry due diligence rule","names":["Implementation of Additional Due Diligence Measures for Advanced Computing Integrated Circuits; Amendments and Clarifications; and Extension of Comment Period"],"country":"US","layer":"rules","ids":{},"status":"active"}
 {"id":"us-remote-access-rule","kind":"rule","name":"US rule on remote access to advanced chips","names":["Addressing Remote Access to Advanced Semiconductors"],"country":"US","layer":"rules","ids":{},"status":"active"}
+{"id":"volcano-engine","kind":"product","name":"Volcano Engine","names":["火山引擎"],"country":"CN","layer":"compute","ids":{},"status":"active"}
 {"id":"wistron","kind":"company","name":"Wistron","names":["緯創"],"country":"TW","layer":"compute","ids":{"wikidata":"Q441821","lei":"254900DIEONKUALBFM06","twse":"3231"},"status":"active"}
 {"id":"wiwynn","kind":"company","name":"Wiwynn","names":["緯穎"],"country":"TW","layer":"compute","ids":{"wikidata":"Q105252176","twse":"6669"},"status":"active"}
 {"id":"xai","kind":"lab","name":"SpaceXSI","names":["xAI"],"country":"US","layer":"labs","ids":{"wikidata":"Q120599684","huggingface":"xai-org","openrouter":"x-ai"},"status":"active"}
