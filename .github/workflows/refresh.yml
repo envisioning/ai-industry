@@ -42,10 +42,10 @@ jobs:
             git add data sources.json
           done
           echo "failed=$failed" >> "$GITHUB_OUTPUT"
-      - run: pnpm attribution && pnpm check
+      - run: pnpm attribution && pnpm moved --write && pnpm check
       - name: Commit the changes
         run: |
-          git add data sources.json ATTRIBUTION.md
+          git add data sources.json ATTRIBUTION.md views
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

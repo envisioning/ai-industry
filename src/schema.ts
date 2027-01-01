@@ -132,3 +132,33 @@ export type Table = keyof typeof TABLES;
 export type Row<T extends Table> = z.infer<(typeof TABLES)[T]>;
 export type NewRow<T extends Table> = z.input<(typeof TABLES)[T]>;
 export type Basis = (typeof BASES)[number];
+
+// views/moved.json: what moved, made from the tables by src/moved.ts.
+const Window = z.strictObject({ value: z.number(), period_start: day, period_end: day });
+const Mover = z.strictObject({
+  series_ids: z.array(id).min(1), entity_id: id, entity_name: z.string(), layer: z.enum(LAYERS),
+  metric: z.string(), unit: z.string(), basis: z.enum(BASES).exclude(["estimate"]),
+  before: Window, after: Window, compared_with: z.enum(["a year earlier", "the 30 days before"]),
+  // The last values of the same measure, oldest first. The last one is `after`.
+  history: z.array(Window.pick({ value: true, period_end: true })).min(2).max(8),
+  // after / before - 1
+  change: z.number(),
+  // Distance of this change from the series' own earlier changes, in robust standard deviations. Null: too little history.
+  unusual: z.number().nonnegative().nullable(),
+  // What the number covers, when the metric alone does not say it.
+  note: z.string().nullable(),
+  source_id: id, source_name: z.string(), url, credit: z.string().nullable(),
+});
+export const Moved = z.strictObject({
+  as_of: day,
+  movers: z.array(Mover),
+  new: z.array(Mover),
+  events: z.array(z.strictObject({
+    date: day, kind: Event.shape.kind, title: z.string(),
+    entities: z.array(z.strictObject({ id, name: z.string() })),
+    url, source_name: z.string(),
+  })),
+  // Releases of the same days that are not listed one by one. Maker null: the record names none.
+  other_releases: z.array(z.strictObject({ entity_id: id.nullable(), name: z.string().nullable(), count: z.number().int().positive() })),
+});
+export type Mover = z.infer<typeof Mover>;

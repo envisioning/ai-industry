@@ -1,5 +1,7 @@
 {"id":"model-6-act-tether","kind":"model","name":"6-Act Tether","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-adm","kind":"model","name":"ADM","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-afm-on-device","kind":"model","name":"AFM-on-device","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-afm-server","kind":"model","name":"AFM-server","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-agent57","kind":"model","name":"Agent57","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
 {"id":"model-agentfounder-30b","kind":"model","name":"AgentFounder-30B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
 {"id":"model-agile-soccer-robot","kind":"model","name":"Agile Soccer Robot","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
@@ -26,6 +28,7 @@
 {"id":"model-aya","kind":"model","name":"Aya","names":[],"country":"CA","layer":"labs","ids":{},"status":"active"}
 {"id":"model-basic-l","kind":"model","name":"BASIC-L","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-basic-l-plus-lion","kind":"model","name":"BASIC-L + Lion","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-beam-1-0","kind":"model","name":"Beam 1.0","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-beit-3","kind":"model","name":"BEIT-3","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-bigssl","kind":"model","name":"BigSSL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-blenderbot-3","kind":"model","name":"BlenderBot 3","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
@@ -106,6 +109,7 @@
 {"id":"model-diffusion-renderer","kind":"model","name":"Diffusion Renderer","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-dinov2","kind":"model","name":"DINOv2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-diplodocus","kind":"model","name":"Diplodocus","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ditto","kind":"model","name":"DITTO","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-doubao-1-5-pro","kind":"model","name":"Doubao-1.5-pro","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
 {"id":"model-doubao-pro","kind":"model","name":"Doubao-pro","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
 {"id":"model-doubao-seed-2-0-pro","kind":"model","name":"Doubao-Seed-2.0 Pro","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
@@ -129,6 +133,7 @@
 {"id":"model-esm1b","kind":"model","name":"ESM1b","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-esm2-15b","kind":"model","name":"ESM2-15B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-feedback-transformer","kind":"model","name":"Feedback Transformer","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-ferret-13b","kind":"model","name":"Ferret (13B)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-ffn-swiglu","kind":"model","name":"FFN SwiGLU","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-fgn","kind":"model","name":"FGN","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
 {"id":"model-flamingo","kind":"model","name":"Flamingo","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
@@ -250,6 +255,7 @@
 {"id":"model-grok-4-20","kind":"model","name":"Grok 4.20","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-grok-4-7","kind":"model","name":"Grok 4.7","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-grok-4-heavy","kind":"model","name":"Grok 4 Heavy","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-grok-5","kind":"model","name":"Grok 5","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-grok-voice-3-0","kind":"model","name":"Grok Voice 3.0","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-gshard-dense","kind":"model","name":"GShard (dense)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-hubert","kind":"model","name":"HuBERT","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
@@ -320,6 +326,7 @@
 {"id":"model-mistral-medium-3-5","kind":"model","name":"Mistral Medium 3.5","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
 {"id":"model-mistral-ocr","kind":"model","name":"Mistral OCR","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
 {"id":"model-mixtral-8x7b","kind":"model","name":"Mixtral 8x7B","names":[],"country":"FR","layer":"labs","ids":{},"status":"active"}
+{"id":"model-mm1-30b","kind":"model","name":"MM1-30B","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-mogrifier-rlstm-wt2","kind":"model","name":"Mogrifier RLSTM (WT2)","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
 {"id":"model-molmoact-2","kind":"model","name":"MolmoAct 2","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-movie-gen-video","kind":"model","name":"Movie Gen Video","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
@@ -408,6 +415,7 @@
 {"id":"model-qwen4-35b-a3b","kind":"model","name":"Qwen4-35B-A3B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
 {"id":"model-qwen4-max","kind":"model","name":"Qwen4-Max","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
 {"id":"model-qwq-32b","kind":"model","name":"QwQ-32B","names":[],"country":"CN","layer":"labs","ids":{},"status":"active"}
+{"id":"model-realm","kind":"model","name":"ReALM","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-retrieval-augmented-generator","kind":"model","name":"Retrieval-Augmented Generator","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-retro-7b","kind":"model","name":"RETRO-7B","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
 {"id":"model-routing-transformer-wt-103","kind":"model","name":"Routing Transformer (WT-103)","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
@@ -438,6 +446,7 @@
 {"id":"model-student-of-games","kind":"model","name":"Student of Games","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
 {"id":"model-stylegan3-r","kind":"model","name":"StyleGAN3-R","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-stylegan3-t","kind":"model","name":"StyleGAN3-T","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
+{"id":"model-swe-1-6","kind":"model","name":"SWE 1.6","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-switch","kind":"model","name":"Switch","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-t-nlrv5-xxl","kind":"model","name":"T-NLRv5 XXL","names":[],"country":"US","layer":"labs","ids":{},"status":"active"}
 {"id":"model-table-tennis-agent","kind":"model","name":"Table Tennis Agent","names":[],"country":"GB","layer":"labs","ids":{},"status":"active"}
