@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-31",
   "movers": [
     {
       "series_ids": [
@@ -2473,9 +2473,26 @@
   ],
   "events": [
     {
+      "date": "2026-12-31",
+      "kind": "release",
+      "title": "SpaceXSI releases Grok 5",
+      "entities": [
+        {
+          "id": "xai",
+          "name": "SpaceXSI"
+        },
+        {
+          "id": "model-grok-5",
+          "name": "Grok 5"
+        }
+      ],
+      "url": "https://spacexsi.com/news/grok-5",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
       "date": "2026-12-17",
       "kind": "release",
-      "title": "Mistral AI and Nvidia releases Mistral 5 Flash Preview",
+      "title": "Mistral AI and Nvidia release Mistral 5 Flash Preview",
       "entities": [
         {
           "id": "mistral",
@@ -2496,7 +2513,7 @@
     {
       "date": "2026-12-17",
       "kind": "release",
-      "title": "Mistral AI and Nvidia releases Mistral 5 Nano Preview",
+      "title": "Mistral AI and Nvidia release Mistral 5 Nano Preview",
       "entities": [
         {
           "id": "mistral",
@@ -2632,7 +2649,7 @@
     {
       "date": "2026-11-19",
       "kind": "funding",
-      "title": "Anthropic, funding round closed on 2026-11-19: equity $91,578,162,382, valuation after the round $1,500,000,000,000.",
+      "title": "Anthropic raises $91.6 billion, valued at $1.5 trillion",
       "entities": [
         {
           "id": "anthropic",
@@ -2747,7 +2764,7 @@
     {
       "date": "2026-11-12",
       "kind": "funding",
-      "title": "OpenAI, funding round closed on 2026-11-12: equity $15,000,000,000, valuation after the round $1,250,000,000,000.",
+      "title": "OpenAI raises $15 billion, valued at $1.25 trillion",
       "entities": [
         {
           "id": "openai",
@@ -2879,7 +2896,7 @@
     {
       "date": "2026-10-22",
       "kind": "funding",
-      "title": "DeepSeek, funding round closed on 2026-10-22: equity $15,900,000,000, valuation after the round $90,000,000,000.",
+      "title": "DeepSeek raises $15.9 billion, valued at $90 billion",
       "entities": [
         {
           "id": "deepseek",
@@ -2994,7 +3011,7 @@
     {
       "date": "2026-10-06",
       "kind": "funding",
-      "title": "Moonshot AI, funding round closed on 2026-10-06: valuation after the round $50,000,000,000.",
+      "title": "Moonshot AI closes a funding round, valued at $50 billion",
       "entities": [
         {
           "id": "moonshot",
@@ -3019,6 +3036,23 @@
         }
       ],
       "url": "https://mistral.ai/news/mistral-large-4/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "release",
+      "title": "Reflection releases Beam 1.0",
+      "entities": [
+        {
+          "id": "reflection",
+          "name": "Reflection"
+        },
+        {
+          "id": "model-beam-1-0",
+          "name": "Beam 1.0"
+        }
+      ],
+      "url": "https://reflection.ai/blog/introducing-beam",
       "source_name": "Epoch AI: Data on AI models"
     }
   ],

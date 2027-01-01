@@ -1,5 +1,7 @@
 {"id":"epoch-model-6-act-tether-release","kind":"release","date":"2021-08-03","title":"Meta releases 6-Act Tether","entity_ids":["meta","model-6-act-tether"],"claim_ids":["epoch-model-6-act-tether"]}
 {"id":"epoch-model-adm-release","kind":"release","date":"2021-05-11","title":"OpenAI releases ADM","entity_ids":["openai","model-adm"],"claim_ids":["epoch-model-adm"]}
+{"id":"epoch-model-afm-on-device-release","kind":"release","date":"2024-07-29","title":"Apple releases AFM-on-device","entity_ids":["apple","model-afm-on-device"],"claim_ids":["epoch-model-afm-on-device"]}
+{"id":"epoch-model-afm-server-release","kind":"release","date":"2024-07-29","title":"Apple releases AFM-server","entity_ids":["apple","model-afm-server"],"claim_ids":["epoch-model-afm-server"]}
 {"id":"epoch-model-agent57-release","kind":"release","date":"2020-03-30","title":"Google DeepMind releases Agent57","entity_ids":["google-deepmind","model-agent57"],"claim_ids":["epoch-model-agent57"]}
 {"id":"epoch-model-agentfounder-30b-release","kind":"release","date":"2025-09-16","title":"Alibaba releases AgentFounder-30B","entity_ids":["alibaba","model-agentfounder-30b"],"claim_ids":["epoch-model-agentfounder-30b"]}
 {"id":"epoch-model-agile-soccer-robot-release","kind":"release","date":"2023-04-26","title":"Google DeepMind releases Agile Soccer Robot","entity_ids":["google-deepmind","model-agile-soccer-robot"],"claim_ids":["epoch-model-agile-soccer-robot"]}
@@ -26,8 +28,9 @@
 {"id":"epoch-model-aya-release","kind":"release","date":"2024-02-12","title":"Cohere releases Aya","entity_ids":["cohere","model-aya"],"claim_ids":["epoch-model-aya"]}
 {"id":"epoch-model-basic-l-plus-lion-release","kind":"release","date":"2023-02-13","title":"Google releases BASIC-L + Lion","entity_ids":["google","model-basic-l-plus-lion"],"claim_ids":["epoch-model-basic-l-plus-lion"]}
 {"id":"epoch-model-basic-l-release","kind":"release","date":"2021-11-19","title":"Google releases BASIC-L","entity_ids":["google","model-basic-l"],"claim_ids":["epoch-model-basic-l"]}
+{"id":"epoch-model-beam-1.0-release","kind":"release","date":"2026-10-05","title":"Reflection releases Beam 1.0","entity_ids":["reflection","model-beam-1-0"],"claim_ids":["epoch-model-beam-1.0"]}
 {"id":"epoch-model-beit-3-release","kind":"release","date":"2022-08-22","title":"Microsoft releases BEIT-3","entity_ids":["microsoft","model-beit-3"],"claim_ids":["epoch-model-beit-3"]}
-{"id":"epoch-model-bigssl-release","kind":"release","date":"2021-01-10","title":"Google releases BigSSL","entity_ids":["google","model-bigssl"],"claim_ids":["epoch-model-bigssl"]}
+{"id":"epoch-model-bigssl-release","kind":"release","date":"2021-01-10","title":"Google and Apple release BigSSL","entity_ids":["google","apple","model-bigssl"],"claim_ids":["epoch-model-bigssl","epoch-model-bigssl~2"]}
 {"id":"epoch-model-blenderbot-3-release","kind":"release","date":"2022-08-10","title":"Meta releases BlenderBot 3","entity_ids":["meta","model-blenderbot-3"],"claim_ids":["epoch-model-blenderbot-3"]}
 {"id":"epoch-model-bloom-176b-release","kind":"release","date":"2022-07-11","title":"Hugging Face releases BLOOM-176B","entity_ids":["hugging-face","model-bloom-176b"],"claim_ids":["epoch-model-bloom-176b"]}
 {"id":"epoch-model-bluumi-release","kind":"release","date":"2023-11-03","title":"Hugging Face releases BLUUMI","entity_ids":["hugging-face","model-bluumi"],"claim_ids":["epoch-model-bluumi"]}
@@ -106,6 +109,7 @@
 {"id":"epoch-model-diffusion-renderer-release","kind":"release","date":"2025-03-22","title":"Nvidia releases Diffusion Renderer","entity_ids":["nvidia","model-diffusion-renderer"],"claim_ids":["epoch-model-diffusion-renderer"]}
 {"id":"epoch-model-dinov2-release","kind":"release","date":"2023-04-14","title":"Meta releases DINOv2","entity_ids":["meta","model-dinov2"],"claim_ids":["epoch-model-dinov2"]}
 {"id":"epoch-model-diplodocus-release","kind":"release","date":"2022-10-11","title":"Meta releases Diplodocus","entity_ids":["meta","model-diplodocus"],"claim_ids":["epoch-model-diplodocus"]}
+{"id":"epoch-model-ditto-release","kind":"release","date":"2022-06-06","title":"Apple releases DITTO","entity_ids":["apple","model-ditto"],"claim_ids":["epoch-model-ditto"]}
 {"id":"epoch-model-doubao-1.5-pro-release","kind":"release","date":"2025-01-22","title":"ByteDance releases Doubao-1.5-pro","entity_ids":["bytedance","model-doubao-1-5-pro"],"claim_ids":["epoch-model-doubao-1.5-pro"]}
 {"id":"epoch-model-doubao-pro-release","kind":"release","date":"2024-10-28","title":"ByteDance releases Doubao-pro","entity_ids":["bytedance","model-doubao-pro"],"claim_ids":["epoch-model-doubao-pro"]}
 {"id":"epoch-model-doubao-seed-2.0-pro-release","kind":"release","date":"2026-02-14","title":"ByteDance releases Doubao-Seed-2.0 Pro","entity_ids":["bytedance","model-doubao-seed-2-0-pro"],"claim_ids":["epoch-model-doubao-seed-2.0-pro"]}
@@ -129,6 +133,7 @@
 {"id":"epoch-model-esm1b-release","kind":"release","date":"2020-12-15","title":"Meta releases ESM1b","entity_ids":["meta","model-esm1b"],"claim_ids":["epoch-model-esm1b"]}
 {"id":"epoch-model-esm2-15b-release","kind":"release","date":"2022-07-21","title":"Meta releases ESM2-15B","entity_ids":["meta","model-esm2-15b"],"claim_ids":["epoch-model-esm2-15b"]}
 {"id":"epoch-model-feedback-transformer-release","kind":"release","date":"2020-02-21","title":"Meta releases Feedback Transformer","entity_ids":["meta","model-feedback-transformer"],"claim_ids":["epoch-model-feedback-transformer"]}
+{"id":"epoch-model-ferret-13b-release","kind":"release","date":"2023-10-11","title":"Apple releases Ferret","entity_ids":["apple","model-ferret-13b"],"claim_ids":["epoch-model-ferret-13b"]}
 {"id":"epoch-model-ffn-swiglu-release","kind":"release","date":"2020-02-14","title":"Google releases FFN SwiGLU","entity_ids":["google","model-ffn-swiglu"],"claim_ids":["epoch-model-ffn-swiglu"]}
 {"id":"epoch-model-fgn-release","kind":"release","date":"2025-06-12","title":"Google DeepMind releases FGN","entity_ids":["google-deepmind","model-fgn"],"claim_ids":["epoch-model-fgn"]}
 {"id":"epoch-model-flamingo-release","kind":"release","date":"2022-04-29","title":"Google DeepMind releases Flamingo","entity_ids":["google-deepmind","model-flamingo"],"claim_ids":["epoch-model-flamingo"]}
@@ -145,7 +150,7 @@
 {"id":"epoch-model-gemini-1.0-ultra-release","kind":"release","date":"2023-12-06","title":"Google DeepMind releases Gemini 1.0 Ultra","entity_ids":["google-deepmind","model-gemini-1-0-ultra"],"claim_ids":["epoch-model-gemini-1.0-ultra"]}
 {"id":"epoch-model-gemini-1.5-pro-release","kind":"release","date":"2024-02-15","title":"Google DeepMind releases Gemini 1.5 Pro","entity_ids":["google-deepmind","model-gemini-1-5-pro"],"claim_ids":["epoch-model-gemini-1.5-pro"]}
 {"id":"epoch-model-gemini-2.0-pro-release","kind":"release","date":"2024-12-11","title":"Google DeepMind releases Gemini 2.0 Pro","entity_ids":["google-deepmind","model-gemini-2-0-pro"],"claim_ids":["epoch-model-gemini-2.0-pro"]}
-{"id":"epoch-model-gemini-2.5-deep-think-release","kind":"release","date":"2025-08-01","title":"Google and Google DeepMind releases Gemini 2.5 Deep Think","entity_ids":["google","google-deepmind","model-gemini-2-5-deep-think"],"claim_ids":["epoch-model-gemini-2.5-deep-think"]}
+{"id":"epoch-model-gemini-2.5-deep-think-release","kind":"release","date":"2025-08-01","title":"Google and Google DeepMind release Gemini 2.5 Deep Think","entity_ids":["google","google-deepmind","model-gemini-2-5-deep-think"],"claim_ids":["epoch-model-gemini-2.5-deep-think"]}
 {"id":"epoch-model-gemini-2.5-flash-image-nano-banana-release","kind":"release","date":"2025-08-26","title":"Google releases Gemini 2.5 Flash Image","entity_ids":["google","model-gemini-2-5-flash-image-nano-banana"],"claim_ids":["epoch-model-gemini-2.5-flash-image-nano-banana"]}
 {"id":"epoch-model-gemini-2.5-pro-jun-2025-release","kind":"release","date":"2025-06-05","title":"Google DeepMind releases Gemini 2.5 Pro","entity_ids":["google-deepmind","model-gemini-2-5-pro-jun-2025"],"claim_ids":["epoch-model-gemini-2.5-pro-jun-2025"]}
 {"id":"epoch-model-gemini-2.5-pro-mar-2025-release","kind":"release","date":"2025-03-25","title":"Google DeepMind releases Gemini 2.5 Pro","entity_ids":["google-deepmind","model-gemini-2-5-pro-mar-2025"],"claim_ids":["epoch-model-gemini-2.5-pro-mar-2025"]}
@@ -250,6 +255,7 @@
 {"id":"epoch-model-grok-4.1-release","kind":"release","date":"2025-11-17","title":"SpaceXSI releases Grok 4.1","entity_ids":["xai","model-grok-4-1"],"claim_ids":["epoch-model-grok-4.1"]}
 {"id":"epoch-model-grok-4.20-release","kind":"release","date":"2026-02-17","title":"SpaceXSI releases Grok 4.20","entity_ids":["xai","model-grok-4-20"],"claim_ids":["epoch-model-grok-4.20"]}
 {"id":"epoch-model-grok-4.7-release","kind":"release","date":"2026-09-21","title":"SpaceXSI releases Grok 4.7","entity_ids":["xai","model-grok-4-7"],"claim_ids":["epoch-model-grok-4.7"]}
+{"id":"epoch-model-grok-5-release","kind":"release","date":"2026-12-31","title":"SpaceXSI releases Grok 5","entity_ids":["xai","model-grok-5"],"claim_ids":["epoch-model-grok-5"]}
 {"id":"epoch-model-grok-voice-3.0-release","kind":"release","date":"2026-10-14","title":"SpaceXSI releases Grok Voice 3.0","entity_ids":["xai","model-grok-voice-3-0"],"claim_ids":["epoch-model-grok-voice-3.0"]}
 {"id":"epoch-model-gshard-dense-release","kind":"release","date":"2020-06-30","title":"Google releases GShard","entity_ids":["google","model-gshard-dense"],"claim_ids":["epoch-model-gshard-dense"]}
 {"id":"epoch-model-hubert-release","kind":"release","date":"2021-07-27","title":"Meta releases HuBERT","entity_ids":["meta","model-hubert"],"claim_ids":["epoch-model-hubert"]}
@@ -278,7 +284,7 @@
 {"id":"epoch-model-llama-2-7b-release","kind":"release","date":"2023-07-18","title":"Meta releases Llama 2-7B","entity_ids":["meta","model-llama-2-7b"],"claim_ids":["epoch-model-llama-2-7b"]}
 {"id":"epoch-model-llama-3-70b-release","kind":"release","date":"2024-04-18","title":"Meta releases Llama 3-70B","entity_ids":["meta","model-llama-3-70b"],"claim_ids":["epoch-model-llama-3-70b"]}
 {"id":"epoch-model-llama-3.1-405b-release","kind":"release","date":"2024-07-23","title":"Meta releases Llama 3.1-405B","entity_ids":["meta","model-llama-3-1-405b"],"claim_ids":["epoch-model-llama-3.1-405b"]}
-{"id":"epoch-model-llama-3.1-nemotron-70b-instruct-release","kind":"release","date":"2024-10-12","title":"Nvidia and Meta releases Llama-3.1-Nemotron-70B-Instruct","entity_ids":["nvidia","meta","model-llama-3-1-nemotron-70b-instruct"],"claim_ids":["epoch-model-llama-3.1-nemotron-70b-instruct"]}
+{"id":"epoch-model-llama-3.1-nemotron-70b-instruct-release","kind":"release","date":"2024-10-12","title":"Nvidia and Meta release Llama-3.1-Nemotron-70B-Instruct","entity_ids":["nvidia","meta","model-llama-3-1-nemotron-70b-instruct"],"claim_ids":["epoch-model-llama-3.1-nemotron-70b-instruct"]}
 {"id":"epoch-model-llama-3.2-11b-release","kind":"release","date":"2024-09-24","title":"Meta releases Llama 3.2 11B","entity_ids":["meta","model-llama-3-2-11b"],"claim_ids":["epoch-model-llama-3.2-11b"]}
 {"id":"epoch-model-llama-3.3-70b-release","kind":"release","date":"2024-12-06","title":"Meta releases Llama 3.3 70B","entity_ids":["meta","model-llama-3-3-70b"],"claim_ids":["epoch-model-llama-3.3-70b"]}
 {"id":"epoch-model-llama-4-behemoth-preview-release","kind":"release","date":"2025-04-05","title":"Meta releases Llama 4 Behemoth","entity_ids":["meta","model-llama-4-behemoth-preview"],"claim_ids":["epoch-model-llama-4-behemoth-preview"]}
@@ -301,10 +307,10 @@
 {"id":"epoch-model-maskgit-imagenet-release","kind":"release","date":"2022-02-08","title":"Google releases MaskGIT","entity_ids":["google","model-maskgit-imagenet"],"claim_ids":["epoch-model-maskgit-imagenet"]}
 {"id":"epoch-model-mathstral-release","kind":"release","date":"2024-07-16","title":"Mistral AI releases Mathstral","entity_ids":["mistral","model-mathstral"],"claim_ids":["epoch-model-mathstral"]}
 {"id":"epoch-model-meb-release","kind":"release","date":"2021-09-04","title":"Microsoft releases MEB","entity_ids":["microsoft","model-meb"],"claim_ids":["epoch-model-meb"]}
-{"id":"epoch-model-med-palm-2-release","kind":"release","date":"2023-05-16","title":"Google and Google DeepMind releases Med-PaLM 2","entity_ids":["google","google-deepmind","model-med-palm-2"],"claim_ids":["epoch-model-med-palm-2"]}
+{"id":"epoch-model-med-palm-2-release","kind":"release","date":"2023-05-16","title":"Google and Google DeepMind release Med-PaLM 2","entity_ids":["google","google-deepmind","model-med-palm-2"],"claim_ids":["epoch-model-med-palm-2"]}
 {"id":"epoch-model-meena-release","kind":"release","date":"2020-01-28","title":"Google releases Meena","entity_ids":["google","model-meena"],"claim_ids":["epoch-model-meena"]}
 {"id":"epoch-model-megascale-production-release","kind":"release","date":"2024-02-23","title":"ByteDance releases MegaScale","entity_ids":["bytedance","model-megascale-production"],"claim_ids":["epoch-model-megascale-production"]}
-{"id":"epoch-model-megatron-turing-nlg-530b-release","kind":"release","date":"2021-10-11","title":"Microsoft and Nvidia releases Megatron-Turing NLG 530B","entity_ids":["microsoft","nvidia","model-megatron-turing-nlg-530b"],"claim_ids":["epoch-model-megatron-turing-nlg-530b"]}
+{"id":"epoch-model-megatron-turing-nlg-530b-release","kind":"release","date":"2021-10-11","title":"Microsoft and Nvidia release Megatron-Turing NLG 530B","entity_ids":["microsoft","nvidia","model-megatron-turing-nlg-530b"],"claim_ids":["epoch-model-megatron-turing-nlg-530b"]}
 {"id":"epoch-model-meta-pseudo-labels-release","kind":"release","date":"2021-03-01","title":"Google releases Meta Pseudo Labels","entity_ids":["google","model-meta-pseudo-labels"],"claim_ids":["epoch-model-meta-pseudo-labels"]}
 {"id":"epoch-model-meta-s-generative-ads-model-gem-release","kind":"release","date":"2025-11-10","title":"Meta releases Meta's Generative Ads Model","entity_ids":["meta","model-meta-s-generative-ads-model-gem"],"claim_ids":["epoch-model-meta-s-generative-ads-model-gem"]}
 {"id":"epoch-model-metnet-release","kind":"release","date":"2020-03-24","title":"Google releases MetNet","entity_ids":["google","model-metnet"],"claim_ids":["epoch-model-metnet"]}
@@ -312,14 +318,15 @@
 {"id":"epoch-model-minimax-m2-release","kind":"release","date":"2025-10-27","title":"MiniMax releases MiniMax-M2","entity_ids":["minimax","model-minimax-m2"],"claim_ids":["epoch-model-minimax-m2"]}
 {"id":"epoch-model-minimax-m2.1-release","kind":"release","date":"2025-12-23","title":"MiniMax releases MiniMax-M2.1","entity_ids":["minimax","model-minimax-m2-1"],"claim_ids":["epoch-model-minimax-m2.1"]}
 {"id":"epoch-model-minimax-m3-release","kind":"release","date":"2026-06-01","title":"MiniMax releases MiniMax-M3","entity_ids":["minimax","model-minimax-m3"],"claim_ids":["epoch-model-minimax-m3"]}
-{"id":"epoch-model-mistral-5-flash-preview-release","kind":"release","date":"2026-12-17","title":"Mistral AI and Nvidia releases Mistral 5 Flash Preview","entity_ids":["mistral","nvidia","model-mistral-5-flash-preview"],"claim_ids":["epoch-model-mistral-5-flash-preview"]}
-{"id":"epoch-model-mistral-5-nano-preview-release","kind":"release","date":"2026-12-17","title":"Mistral AI and Nvidia releases Mistral 5 Nano Preview","entity_ids":["mistral","nvidia","model-mistral-5-nano-preview"],"claim_ids":["epoch-model-mistral-5-nano-preview"]}
+{"id":"epoch-model-mistral-5-flash-preview-release","kind":"release","date":"2026-12-17","title":"Mistral AI and Nvidia release Mistral 5 Flash Preview","entity_ids":["mistral","nvidia","model-mistral-5-flash-preview"],"claim_ids":["epoch-model-mistral-5-flash-preview"]}
+{"id":"epoch-model-mistral-5-nano-preview-release","kind":"release","date":"2026-12-17","title":"Mistral AI and Nvidia release Mistral 5 Nano Preview","entity_ids":["mistral","nvidia","model-mistral-5-nano-preview"],"claim_ids":["epoch-model-mistral-5-nano-preview"]}
 {"id":"epoch-model-mistral-large-2-release","kind":"release","date":"2024-07-24","title":"Mistral AI releases Mistral Large 2","entity_ids":["mistral","model-mistral-large-2"],"claim_ids":["epoch-model-mistral-large-2"]}
 {"id":"epoch-model-mistral-large-4-release","kind":"release","date":"2026-10-06","title":"Mistral AI releases Mistral Large 4","entity_ids":["mistral","model-mistral-large-4"],"claim_ids":["epoch-model-mistral-large-4"]}
 {"id":"epoch-model-mistral-large-release","kind":"release","date":"2024-02-26","title":"Mistral AI releases Mistral Large","entity_ids":["mistral","model-mistral-large"],"claim_ids":["epoch-model-mistral-large"]}
 {"id":"epoch-model-mistral-medium-3.5-release","kind":"release","date":"2026-04-29","title":"Mistral AI releases Mistral Medium 3.5","entity_ids":["mistral","model-mistral-medium-3-5"],"claim_ids":["epoch-model-mistral-medium-3.5"]}
 {"id":"epoch-model-mistral-ocr-release","kind":"release","date":"2025-03-06","title":"Mistral AI releases Mistral OCR","entity_ids":["mistral","model-mistral-ocr"],"claim_ids":["epoch-model-mistral-ocr"]}
 {"id":"epoch-model-mixtral-8x7b-release","kind":"release","date":"2023-12-11","title":"Mistral AI releases Mixtral 8x7B","entity_ids":["mistral","model-mixtral-8x7b"],"claim_ids":["epoch-model-mixtral-8x7b"]}
+{"id":"epoch-model-mm1-30b-release","kind":"release","date":"2024-03-14","title":"Apple releases MM1-30B","entity_ids":["apple","model-mm1-30b"],"claim_ids":["epoch-model-mm1-30b"]}
 {"id":"epoch-model-mogrifier-rlstm-wt2-release","kind":"release","date":"2022-11-03","title":"Google DeepMind releases Mogrifier RLSTM","entity_ids":["google-deepmind","model-mogrifier-rlstm-wt2"],"claim_ids":["epoch-model-mogrifier-rlstm-wt2"]}
 {"id":"epoch-model-molmoact-2-release","kind":"release","date":"2026-04-05","title":"Amazon releases MolmoAct 2","entity_ids":["amazon","model-molmoact-2"],"claim_ids":["epoch-model-molmoact-2"]}
 {"id":"epoch-model-movie-gen-video-release","kind":"release","date":"2024-10-04","title":"Meta releases Movie Gen Video","entity_ids":["meta","model-movie-gen-video"],"claim_ids":["epoch-model-movie-gen-video"]}
@@ -358,7 +365,7 @@
 {"id":"epoch-model-openvla-release","kind":"release","date":"2024-06-13","title":"Google DeepMind releases OpenVLA","entity_ids":["google-deepmind","model-openvla"],"claim_ids":["epoch-model-openvla"]}
 {"id":"epoch-model-opt-175b-release","kind":"release","date":"2022-05-02","title":"Meta releases OPT-175B","entity_ids":["meta","model-opt-175b"],"claim_ids":["epoch-model-opt-175b"]}
 {"id":"epoch-model-oryx-34b-release","kind":"release","date":"2024-09-19","title":"Tencent releases Oryx 34B","entity_ids":["tencent","model-oryx-34b"],"claim_ids":["epoch-model-oryx-34b"]}
-{"id":"epoch-model-pali-3-release","kind":"release","date":"2023-10-17","title":"Google DeepMind and Google releases PaLI-3","entity_ids":["google-deepmind","google","model-pali-3"],"claim_ids":["epoch-model-pali-3"]}
+{"id":"epoch-model-pali-3-release","kind":"release","date":"2023-10-17","title":"Google DeepMind and Google release PaLI-3","entity_ids":["google-deepmind","google","model-pali-3"],"claim_ids":["epoch-model-pali-3"]}
 {"id":"epoch-model-pali-release","kind":"release","date":"2022-09-14","title":"Google releases PaLI","entity_ids":["google","model-pali"],"claim_ids":["epoch-model-pali"]}
 {"id":"epoch-model-pali-x-release","kind":"release","date":"2023-05-29","title":"Google releases PaLI-X","entity_ids":["google","model-pali-x"],"claim_ids":["epoch-model-pali-x"]}
 {"id":"epoch-model-palm-2-release","kind":"release","date":"2023-05-10","title":"Google releases PaLM 2","entity_ids":["google","model-palm-2"],"claim_ids":["epoch-model-palm-2"]}
@@ -373,9 +380,9 @@
 {"id":"epoch-model-pixtral-large-release","kind":"release","date":"2024-11-18","title":"Mistral AI releases Pixtral Large","entity_ids":["mistral","model-pixtral-large"],"claim_ids":["epoch-model-pixtral-large"]}
 {"id":"epoch-model-plato-xl-release","kind":"release","date":"2021-09-20","title":"Baidu releases PLATO-XL","entity_ids":["baidu","model-plato-xl"],"claim_ids":["epoch-model-plato-xl"]}
 {"id":"epoch-model-plug-release","kind":"release","date":"2021-04-19","title":"Alibaba releases PLUG","entity_ids":["alibaba","model-plug"],"claim_ids":["epoch-model-plug"]}
-{"id":"epoch-model-protbert-bfd-release","kind":"release","date":"2021-05-04","title":"Nvidia and Google releases ProtBERT-BFD","entity_ids":["nvidia","google","model-protbert-bfd"],"claim_ids":["epoch-model-protbert-bfd"]}
+{"id":"epoch-model-protbert-bfd-release","kind":"release","date":"2021-05-04","title":"Nvidia and Google release ProtBERT-BFD","entity_ids":["nvidia","google","model-protbert-bfd"],"claim_ids":["epoch-model-protbert-bfd"]}
 {"id":"epoch-model-proteindt-release","kind":"release","date":"2023-02-09","title":"Nvidia releases ProteinDT","entity_ids":["nvidia","model-proteindt"],"claim_ids":["epoch-model-proteindt"]}
-{"id":"epoch-model-prott5-xl-u50-release","kind":"release","date":"2021-05-04","title":"Nvidia and Google releases ProtT5-XL-U50","entity_ids":["nvidia","google","model-prott5-xl-u50"],"claim_ids":["epoch-model-prott5-xl-u50"]}
+{"id":"epoch-model-prott5-xl-u50-release","kind":"release","date":"2021-05-04","title":"Nvidia and Google release ProtT5-XL-U50","entity_ids":["nvidia","google","model-prott5-xl-u50"],"claim_ids":["epoch-model-prott5-xl-u50"]}
 {"id":"epoch-model-qwen-3.6-plus-release","kind":"release","date":"2026-04-01","title":"Alibaba releases Qwen 3.6 Plus","entity_ids":["alibaba","model-qwen-3-6-plus"],"claim_ids":["epoch-model-qwen-3.6-plus"]}
 {"id":"epoch-model-qwen-3.8-max-release","kind":"release","date":"2026-07-19","title":"Alibaba releases Qwen 3.8 Max","entity_ids":["alibaba","model-qwen-3-8-max"],"claim_ids":["epoch-model-qwen-3.8-max"]}
 {"id":"epoch-model-qwen-72b-release","kind":"release","date":"2023-11-30","title":"Alibaba releases Qwen-72B","entity_ids":["alibaba","model-qwen-72b"],"claim_ids":["epoch-model-qwen-72b"]}
@@ -408,6 +415,7 @@
 {"id":"epoch-model-qwen4-35b-a3b-release","kind":"release","date":"2026-12-04","title":"Alibaba releases Qwen4-35B-A3B","entity_ids":["alibaba","model-qwen4-35b-a3b"],"claim_ids":["epoch-model-qwen4-35b-a3b"]}
 {"id":"epoch-model-qwen4-max-release","kind":"release","date":"2026-11-16","title":"Alibaba releases Qwen4-Max","entity_ids":["alibaba","model-qwen4-max"],"claim_ids":["epoch-model-qwen4-max"]}
 {"id":"epoch-model-qwq-32b-release","kind":"release","date":"2025-03-06","title":"Alibaba releases QwQ-32B","entity_ids":["alibaba","model-qwq-32b"],"claim_ids":["epoch-model-qwq-32b"]}
+{"id":"epoch-model-realm-release","kind":"release","date":"2024-03-29","title":"Apple releases ReALM","entity_ids":["apple","model-realm"],"claim_ids":["epoch-model-realm"]}
 {"id":"epoch-model-retrieval-augmented-generator-release","kind":"release","date":"2020-05-22","title":"Meta releases Retrieval-Augmented Generator","entity_ids":["meta","model-retrieval-augmented-generator"],"claim_ids":["epoch-model-retrieval-augmented-generator"]}
 {"id":"epoch-model-retro-7b-release","kind":"release","date":"2022-02-07","title":"Google DeepMind releases RETRO-7B","entity_ids":["google-deepmind","model-retro-7b"],"claim_ids":["epoch-model-retro-7b"]}
 {"id":"epoch-model-routing-transformer-wt-103-release","kind":"release","date":"2020-03-12","title":"Google releases Routing Transformer","entity_ids":["google","model-routing-transformer-wt-103"],"claim_ids":["epoch-model-routing-transformer-wt-103"]}
@@ -438,6 +446,7 @@
 {"id":"epoch-model-student-of-games-release","kind":"release","date":"2021-12-06","title":"Google DeepMind releases Student of Games","entity_ids":["google-deepmind","model-student-of-games"],"claim_ids":["epoch-model-student-of-games"]}
 {"id":"epoch-model-stylegan3-r-release","kind":"release","date":"2021-06-21","title":"Nvidia releases StyleGAN3-R","entity_ids":["nvidia","model-stylegan3-r"],"claim_ids":["epoch-model-stylegan3-r"]}
 {"id":"epoch-model-stylegan3-t-release","kind":"release","date":"2021-06-21","title":"Nvidia releases StyleGAN3-T","entity_ids":["nvidia","model-stylegan3-t"],"claim_ids":["epoch-model-stylegan3-t"]}
+{"id":"epoch-model-swe-1.6-release","kind":"release","date":"2026-03-01","title":"Cognition releases SWE 1.6","entity_ids":["cognition","model-swe-1-6"],"claim_ids":["epoch-model-swe-1.6"]}
 {"id":"epoch-model-switch-release","kind":"release","date":"2021-01-11","title":"Google releases Switch","entity_ids":["google","model-switch"],"claim_ids":["epoch-model-switch"]}
 {"id":"epoch-model-t-nlrv5-xxl-release","kind":"release","date":"2021-12-03","title":"Microsoft releases T-NLRv5 XXL","entity_ids":["microsoft","model-t-nlrv5-xxl"],"claim_ids":["epoch-model-t-nlrv5-xxl"]}
 {"id":"epoch-model-table-tennis-agent-release","kind":"release","date":"2024-08-07","title":"Google DeepMind releases Table Tennis Agent","entity_ids":["google-deepmind","model-table-tennis-agent"],"claim_ids":["epoch-model-table-tennis-agent"]}
@@ -463,12 +472,12 @@
 {"id":"epoch-model-vit-base-32-release","kind":"release","date":"2020-10-22","title":"Google releases ViT-Base/32","entity_ids":["google","model-vit-base-32"],"claim_ids":["epoch-model-vit-base-32"]}
 {"id":"epoch-model-vit-g-14-lit-release","kind":"release","date":"2021-11-15","title":"Google releases ViT-G/14","entity_ids":["google","model-vit-g-14-lit"],"claim_ids":["epoch-model-vit-g-14-lit"]}
 {"id":"epoch-model-vit-g-14-release","kind":"release","date":"2021-06-08","title":"Google releases ViT-G/14","entity_ids":["google","model-vit-g-14"],"claim_ids":["epoch-model-vit-g-14"]}
-{"id":"epoch-model-vit-g-model-soup-release","kind":"release","date":"2022-03-10","title":"Google and Meta releases ViT-G","entity_ids":["google","meta","model-vit-g-model-soup"],"claim_ids":["epoch-model-vit-g-model-soup"]}
+{"id":"epoch-model-vit-g-model-soup-release","kind":"release","date":"2022-03-10","title":"Google and Meta release ViT-G","entity_ids":["google","meta","model-vit-g-model-soup"],"claim_ids":["epoch-model-vit-g-model-soup"]}
 {"id":"epoch-model-vit-huge-14-release","kind":"release","date":"2020-10-22","title":"Google releases ViT-Huge/14","entity_ids":["google","model-vit-huge-14"],"claim_ids":["epoch-model-vit-huge-14"]}
 {"id":"epoch-model-w.a.l.t-release","kind":"release","date":"2023-12-11","title":"Google releases W.A.L.T","entity_ids":["google","model-w.a.l.t"],"claim_ids":["epoch-model-w.a.l.t"]}
 {"id":"epoch-model-w2v-bert-release","kind":"release","date":"2021-08-07","title":"Google releases W2v-BERT","entity_ids":["google","model-w2v-bert"],"claim_ids":["epoch-model-w2v-bert"]}
 {"id":"epoch-model-wave2vec-2.0-large-release","kind":"release","date":"2020-10-22","title":"Meta releases wave2vec 2.0 LARGE","entity_ids":["meta","model-wave2vec-2-0-large"],"claim_ids":["epoch-model-wave2vec-2.0-large"]}
-{"id":"epoch-model-weathernext-3-release","kind":"release","date":"2026-09-03","title":"Google DeepMind and Google releases WeatherNext 3","entity_ids":["google-deepmind","google","model-weathernext-3"],"claim_ids":["epoch-model-weathernext-3"]}
+{"id":"epoch-model-weathernext-3-release","kind":"release","date":"2026-09-03","title":"Google DeepMind and Google release WeatherNext 3","entity_ids":["google-deepmind","google","model-weathernext-3"],"claim_ids":["epoch-model-weathernext-3"]}
 {"id":"epoch-model-whisper-release","kind":"release","date":"2022-09-21","title":"OpenAI releases Whisper","entity_ids":["openai","model-whisper"],"claim_ids":["epoch-model-whisper"]}
 {"id":"epoch-model-xglm-7.5b-release","kind":"release","date":"2021-12-20","title":"Meta releases XGLM-7.5B","entity_ids":["meta","model-xglm-7-5b"],"claim_ids":["epoch-model-xglm-7.5b"]}
 {"id":"epoch-model-xlmr-xxl-release","kind":"release","date":"2021-08-17","title":"Meta releases XLMR-XXL","entity_ids":["meta","model-xlmr-xxl"],"claim_ids":["epoch-model-xlmr-xxl"]}

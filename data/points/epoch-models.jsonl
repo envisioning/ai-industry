@@ -1,6 +1,9 @@
 {"series_id":"model-6-act-tether.model_parameters.once.estimate.epoch-models","value":5000000,"period_start":"2021-08-03","period_end":"2021-08-03","claim_id":"epoch-model-6-act-tether"}
 {"series_id":"model-adm.model_parameters.once.estimate.epoch-models","value":559000000,"period_start":"2021-05-11","period_end":"2021-05-11","claim_id":"epoch-model-adm"}
 {"series_id":"model-adm.model_training_compute.once.estimate.epoch-models","value":6.2e+21,"period_start":"2021-05-11","period_end":"2021-05-11","claim_id":"epoch-model-adm"}
+{"series_id":"model-afm-on-device.model_parameters.once.estimate.epoch-models","value":2730000000,"period_start":"2024-07-29","period_end":"2024-07-29","claim_id":"epoch-model-afm-on-device"}
+{"series_id":"model-afm-on-device.model_training_compute.once.estimate.epoch-models","value":4.5126e+23,"period_start":"2024-07-29","period_end":"2024-07-29","claim_id":"epoch-model-afm-on-device"}
+{"series_id":"model-afm-server.model_training_compute.once.estimate.epoch-models","value":4.3e+24,"period_start":"2024-07-29","period_end":"2024-07-29","claim_id":"epoch-model-afm-server"}
 {"series_id":"model-agentfounder-30b.model_parameters.once.estimate.epoch-models","value":30000000000,"period_start":"2025-09-16","period_end":"2025-09-16","claim_id":"epoch-model-agentfounder-30b"}
 {"series_id":"model-agentfounder-30b.model_training_compute.once.estimate.epoch-models","value":6.5367e+23,"period_start":"2025-09-16","period_end":"2025-09-16","claim_id":"epoch-model-agentfounder-30b"}
 {"series_id":"model-albert-xxlarge.model_parameters.once.estimate.epoch-models","value":235000000,"period_start":"2020-02-09","period_end":"2020-02-09","claim_id":"epoch-model-albert-xxlarge"}
@@ -35,9 +38,12 @@
 {"series_id":"model-basic-l-plus-lion.model_parameters.once.estimate.epoch-models","value":3070000000,"period_start":"2023-02-13","period_end":"2023-02-13","claim_id":"epoch-model-basic-l-plus-lion"}
 {"series_id":"model-basic-l.model_parameters.once.estimate.epoch-models","value":3070000000,"period_start":"2021-11-19","period_end":"2021-11-19","claim_id":"epoch-model-basic-l"}
 {"series_id":"model-basic-l.model_training_compute.once.estimate.epoch-models","value":4.12e+22,"period_start":"2021-11-19","period_end":"2021-11-19","claim_id":"epoch-model-basic-l"}
+{"series_id":"model-beam-1-0.model_parameters.once.estimate.epoch-models","value":501000000000,"period_start":"2026-10-05","period_end":"2026-10-05","claim_id":"epoch-model-beam-1.0"}
+{"series_id":"model-beam-1-0.model_training_compute.once.estimate.epoch-models","value":3.2844e+24,"period_start":"2026-10-05","period_end":"2026-10-05","claim_id":"epoch-model-beam-1.0"}
 {"series_id":"model-beit-3.model_parameters.once.estimate.epoch-models","value":1900000000,"period_start":"2022-08-22","period_end":"2022-08-22","claim_id":"epoch-model-beit-3"}
 {"series_id":"model-beit-3.model_training_compute.once.estimate.epoch-models","value":70000000000000000000,"period_start":"2022-08-22","period_end":"2022-08-22","claim_id":"epoch-model-beit-3"}
 {"series_id":"model-bigssl.model_parameters.once.estimate.epoch-models","value":8000000000,"period_start":"2021-01-10","period_end":"2021-01-10","claim_id":"epoch-model-bigssl"}
+{"series_id":"model-bigssl.model_parameters.once.estimate.epoch-models","value":8000000000,"period_start":"2021-01-10","period_end":"2021-01-10","claim_id":"epoch-model-bigssl~2"}
 {"series_id":"model-blenderbot-3.model_parameters.once.estimate.epoch-models","value":175000000000,"period_start":"2022-08-10","period_end":"2022-08-10","claim_id":"epoch-model-blenderbot-3"}
 {"series_id":"model-blenderbot-3.model_training_compute.once.estimate.epoch-models","value":4.3e+23,"period_start":"2022-08-10","period_end":"2022-08-10","claim_id":"epoch-model-blenderbot-3"}
 {"series_id":"model-bloom-176b.model_parameters.once.estimate.epoch-models","value":176247271424,"period_start":"2022-07-11","period_end":"2022-07-11","claim_id":"epoch-model-bloom-176b"}
@@ -119,6 +125,8 @@
 {"series_id":"model-diffusion-renderer.model_parameters.once.estimate.epoch-models","value":1100000000,"period_start":"2025-03-22","period_end":"2025-03-22","claim_id":"epoch-model-diffusion-renderer"}
 {"series_id":"model-dinov2.model_parameters.once.estimate.epoch-models","value":1140000000,"period_start":"2023-04-14","period_end":"2023-04-14","claim_id":"epoch-model-dinov2"}
 {"series_id":"model-dinov2.model_training_compute.once.estimate.epoch-models","value":7.41851136e+21,"period_start":"2023-04-14","period_end":"2023-04-14","claim_id":"epoch-model-dinov2"}
+{"series_id":"model-ditto.model_parameters.once.estimate.epoch-models","value":750000000,"period_start":"2022-06-06","period_end":"2022-06-06","claim_id":"epoch-model-ditto"}
+{"series_id":"model-ditto.model_training_compute.once.estimate.epoch-models","value":3317760000000000000,"period_start":"2022-06-06","period_end":"2022-06-06","claim_id":"epoch-model-ditto"}
 {"series_id":"model-doubao-pro.model_parameters.once.estimate.epoch-models","value":500000000000,"period_start":"2024-10-28","period_end":"2024-10-28","claim_id":"epoch-model-doubao-pro"}
 {"series_id":"model-doubao-pro.model_training_compute.once.estimate.epoch-models","value":2.505e+25,"period_start":"2024-10-28","period_end":"2024-10-28","claim_id":"epoch-model-doubao-pro"}
 {"series_id":"model-dreamerv3.model_parameters.once.estimate.epoch-models","value":200000000,"period_start":"2023-01-10","period_end":"2023-01-10","claim_id":"epoch-model-dreamerv3"}
@@ -150,6 +158,7 @@
 {"series_id":"model-esm2-15b.model_training_compute.once.estimate.epoch-models","value":7.35000000001e+22,"period_start":"2022-07-21","period_end":"2022-07-21","claim_id":"epoch-model-esm2-15b"}
 {"series_id":"model-feedback-transformer.model_parameters.once.estimate.epoch-models","value":126000000,"period_start":"2020-02-21","period_end":"2020-02-21","claim_id":"epoch-model-feedback-transformer"}
 {"series_id":"model-feedback-transformer.model_training_compute.once.estimate.epoch-models","value":7690547000000000000,"period_start":"2020-02-21","period_end":"2020-02-21","claim_id":"epoch-model-feedback-transformer"}
+{"series_id":"model-ferret-13b.model_parameters.once.estimate.epoch-models","value":13000000000,"period_start":"2023-10-11","period_end":"2023-10-11","claim_id":"epoch-model-ferret-13b"}
 {"series_id":"model-ffn-swiglu.model_parameters.once.estimate.epoch-models","value":220000000,"period_start":"2020-02-14","period_end":"2020-02-14","claim_id":"epoch-model-ffn-swiglu"}
 {"series_id":"model-ffn-swiglu.model_training_compute.once.estimate.epoch-models","value":33687317000000000000,"period_start":"2020-02-14","period_end":"2020-02-14","claim_id":"epoch-model-ffn-swiglu"}
 {"series_id":"model-fgn.model_parameters.once.estimate.epoch-models","value":720000000,"period_start":"2025-06-12","period_end":"2025-06-12","claim_id":"epoch-model-fgn"}
@@ -226,6 +235,8 @@
 {"series_id":"model-grok-4-7.model_parameters.once.estimate.epoch-models","value":2100000000000,"period_start":"2026-09-21","period_end":"2026-09-21","claim_id":"epoch-model-grok-4.7"}
 {"series_id":"model-grok-4.model_parameters.once.estimate.epoch-models","value":3000000000000,"period_start":"2025-07-09","period_end":"2025-07-09","claim_id":"epoch-model-grok-4"}
 {"series_id":"model-grok-4.model_training_compute.once.estimate.epoch-models","value":3.00001e+26,"period_start":"2025-07-09","period_end":"2025-07-09","claim_id":"epoch-model-grok-4"}
+{"series_id":"model-grok-5.model_parameters.once.estimate.epoch-models","value":1800000000000,"period_start":"2026-12-31","period_end":"2026-12-31","claim_id":"epoch-model-grok-5"}
+{"series_id":"model-grok-5.model_training_compute.once.estimate.epoch-models","value":1.4e+26,"period_start":"2026-12-31","period_end":"2026-12-31","claim_id":"epoch-model-grok-5"}
 {"series_id":"model-gshard-dense.model_parameters.once.estimate.epoch-models","value":2300000000,"period_start":"2020-06-30","period_end":"2020-06-30","claim_id":"epoch-model-gshard-dense"}
 {"series_id":"model-gshard-dense.model_training_compute.once.estimate.epoch-models","value":4.765e+22,"period_start":"2020-06-30","period_end":"2020-06-30","claim_id":"epoch-model-gshard-dense"}
 {"series_id":"model-hubert.model_parameters.once.estimate.epoch-models","value":1000000000,"period_start":"2021-07-27","period_end":"2021-07-27","claim_id":"epoch-model-hubert"}
@@ -324,6 +335,8 @@
 {"series_id":"model-mistral-medium-3-5.model_parameters.once.estimate.epoch-models","value":128000000000,"period_start":"2026-04-29","period_end":"2026-04-29","claim_id":"epoch-model-mistral-medium-3.5"}
 {"series_id":"model-mixtral-8x7b.model_parameters.once.estimate.epoch-models","value":46700000000,"period_start":"2023-12-11","period_end":"2023-12-11","claim_id":"epoch-model-mixtral-8x7b"}
 {"series_id":"model-mixtral-8x7b.model_training_compute.once.estimate.epoch-models","value":7.74e+23,"period_start":"2023-12-11","period_end":"2023-12-11","claim_id":"epoch-model-mixtral-8x7b"}
+{"series_id":"model-mm1-30b.model_parameters.once.estimate.epoch-models","value":30000000000,"period_start":"2024-03-14","period_end":"2024-03-14","claim_id":"epoch-model-mm1-30b"}
+{"series_id":"model-mm1-30b.model_training_compute.once.estimate.epoch-models","value":4.86e+23,"period_start":"2024-03-14","period_end":"2024-03-14","claim_id":"epoch-model-mm1-30b"}
 {"series_id":"model-mogrifier-rlstm-wt2.model_parameters.once.estimate.epoch-models","value":35000000,"period_start":"2022-11-03","period_end":"2022-11-03","claim_id":"epoch-model-mogrifier-rlstm-wt2"}
 {"series_id":"model-mogrifier-rlstm-wt2.model_training_compute.once.estimate.epoch-models","value":140000000000000000,"period_start":"2022-11-03","period_end":"2022-11-03","claim_id":"epoch-model-mogrifier-rlstm-wt2"}
 {"series_id":"model-molmoact-2.model_parameters.once.estimate.epoch-models","value":5485309424,"period_start":"2026-04-05","period_end":"2026-04-05","claim_id":"epoch-model-molmoact-2"}
@@ -435,6 +448,7 @@
 {"series_id":"model-qwen4-35b-a3b.model_parameters.once.estimate.epoch-models","value":35000000000,"period_start":"2026-12-04","period_end":"2026-12-04","claim_id":"epoch-model-qwen4-35b-a3b"}
 {"series_id":"model-qwq-32b.model_parameters.once.estimate.epoch-models","value":32500000000,"period_start":"2025-03-06","period_end":"2025-03-06","claim_id":"epoch-model-qwq-32b"}
 {"series_id":"model-qwq-32b.model_training_compute.once.estimate.epoch-models","value":3.51e+24,"period_start":"2025-03-06","period_end":"2025-03-06","claim_id":"epoch-model-qwq-32b"}
+{"series_id":"model-realm.model_parameters.once.estimate.epoch-models","value":3000000000,"period_start":"2024-03-29","period_end":"2024-03-29","claim_id":"epoch-model-realm"}
 {"series_id":"model-retrieval-augmented-generator.model_parameters.once.estimate.epoch-models","value":626000000,"period_start":"2020-05-22","period_end":"2020-05-22","claim_id":"epoch-model-retrieval-augmented-generator"}
 {"series_id":"model-retro-7b.model_parameters.once.estimate.epoch-models","value":7500000000,"period_start":"2022-02-07","period_end":"2022-02-07","claim_id":"epoch-model-retro-7b"}
 {"series_id":"model-retro-7b.model_training_compute.once.estimate.epoch-models","value":1.68e+22,"period_start":"2022-02-07","period_end":"2022-02-07","claim_id":"epoch-model-retro-7b"}

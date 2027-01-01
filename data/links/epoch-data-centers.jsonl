@@ -65,6 +65,7 @@
 {"id":"nscale.owns.site-microsoft-narvik-norway","from":"nscale","kind":"owns","to":"site-microsoft-narvik-norway","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-microsoft-narvik-norway"]}
 {"id":"nscale.owns.site-nscale-keflavik","from":"nscale","kind":"owns","to":"site-nscale-keflavik","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-nscale-keflavik"]}
 {"id":"nscale.owns.site-start-campus-sines-data-campus","from":"nscale","kind":"owns","to":"site-start-campus-sines-data-campus","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-start-campus-sines-data-campus"]}
+{"id":"openai.owns.site-ports-pike-technology-campus","from":"openai","kind":"owns","to":"site-ports-pike-technology-campus","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-ports-pike-technology-campus"]}
 {"id":"oracle.owns.site-openai-stargate-abilene","from":"oracle","kind":"owns","to":"site-openai-stargate-abilene","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-openai-stargate-abilene"]}
 {"id":"oracle.owns.site-openai-stargate-michigan","from":"oracle","kind":"owns","to":"site-openai-stargate-michigan","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-openai-stargate-michigan"]}
 {"id":"oracle.owns.site-openai-stargate-new-mexico","from":"oracle","kind":"owns","to":"site-openai-stargate-new-mexico","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-openai-stargate-new-mexico"]}
@@ -79,8 +80,9 @@
 {"id":"site-anthropic-river-bend.hosts.anthropic","from":"site-anthropic-river-bend","kind":"hosts","to":"anthropic","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-anthropic-river-bend"]}
 {"id":"site-bridge-data-centres-my06.hosts.bytedance","from":"site-bridge-data-centres-my06","kind":"hosts","to":"bytedance","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-bridge-data-centres-my06"]}
 {"id":"site-colossus-1.hosts.anthropic","from":"site-colossus-1","kind":"hosts","to":"anthropic","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-colossus-1"]}
-{"id":"site-colossus-2.hosts.anthropic","from":"site-colossus-2","kind":"hosts","to":"anthropic","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-colossus-2"]}
-{"id":"site-colossus-2.hosts.xai","from":"site-colossus-2","kind":"hosts","to":"xai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-colossus-2"]}
+{"id":"site-colossus-2.hosts.anthropic","from":"site-colossus-2","kind":"hosts","to":"anthropic","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-colossus-2","epoch-site-colossus-2~2"]}
+{"id":"site-colossus-2.hosts.reflection","from":"site-colossus-2","kind":"hosts","to":"reflection","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-colossus-2~2"]}
+{"id":"site-colossus-2.hosts.xai","from":"site-colossus-2","kind":"hosts","to":"xai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-colossus-2","epoch-site-colossus-2~2"]}
 {"id":"site-core42-lake-mariner.hosts.g42","from":"site-core42-lake-mariner","kind":"hosts","to":"g42","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-core42-lake-mariner"]}
 {"id":"site-coreweave-denton-tx.hosts.openai","from":"site-coreweave-denton-tx","kind":"hosts","to":"openai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-coreweave-denton-tx"]}
 {"id":"site-crusoe-abilene-expansion.hosts.microsoft","from":"site-crusoe-abilene-expansion","kind":"hosts","to":"microsoft","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-crusoe-abilene-expansion"]}
@@ -118,12 +120,13 @@
 {"id":"site-openai-stargate-shackelford.hosts.openai","from":"site-openai-stargate-shackelford","kind":"hosts","to":"openai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-openai-stargate-shackelford"]}
 {"id":"site-openai-stargate-uae.hosts.openai","from":"site-openai-stargate-uae","kind":"hosts","to":"openai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-openai-stargate-uae"]}
 {"id":"site-openai-stargate-wisconsin.hosts.openai","from":"site-openai-stargate-wisconsin","kind":"hosts","to":"openai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-openai-stargate-wisconsin"]}
+{"id":"site-ports-pike-technology-campus.hosts.openai","from":"site-ports-pike-technology-campus","kind":"hosts","to":"openai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-ports-pike-technology-campus"]}
 {"id":"site-starbase.hosts.xai","from":"site-starbase","kind":"hosts","to":"xai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-starbase"]}
 {"id":"site-start-campus-sines-data-campus.hosts.microsoft","from":"site-start-campus-sines-data-campus","kind":"hosts","to":"microsoft","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-start-campus-sines-data-campus"]}
 {"id":"site-xai-qts-atlanta.hosts.xai","from":"site-xai-qts-atlanta","kind":"hosts","to":"xai","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-xai-qts-atlanta"]}
 {"id":"softbank.owns.site-openai-stargate-lordstown","from":"softbank","kind":"owns","to":"site-openai-stargate-lordstown","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-openai-stargate-lordstown"]}
 {"id":"softbank.owns.site-openai-stargate-milam","from":"softbank","kind":"owns","to":"site-openai-stargate-milam","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-openai-stargate-milam"]}
 {"id":"xai.owns.site-colossus-1","from":"xai","kind":"owns","to":"site-colossus-1","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-colossus-1"]}
-{"id":"xai.owns.site-colossus-2","from":"xai","kind":"owns","to":"site-colossus-2","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-colossus-2"]}
+{"id":"xai.owns.site-colossus-2","from":"xai","kind":"owns","to":"site-colossus-2","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-colossus-2","epoch-site-colossus-2~2"]}
 {"id":"xai.owns.site-starbase","from":"xai","kind":"owns","to":"site-starbase","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-starbase"]}
 {"id":"xai.owns.site-xai-qts-atlanta","from":"xai","kind":"owns","to":"site-xai-qts-atlanta","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-site-xai-qts-atlanta"]}

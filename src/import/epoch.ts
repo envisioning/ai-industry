@@ -7,6 +7,17 @@ type Rec = Record<string, string>;
 const load = async (file: string) => csv(await (await get(`https://epoch.ai/data/${file}.csv`)).text());
 const link = (s: string | undefined) => { try { return /^https?:/.test(s ?? "") ? new URL(s!.split(/\s/)[0]!).href : null; } catch { return null; } };
 const usd = (n: number) => `$${amount(n)}`;
+const short = (n: number) => {
+  const [size, word] = n >= 1e12 ? [1e12, "trillion"] as const : n >= 1e9 ? [1e9, "billion"] as const : [1e6, "million"] as const;
+  return `$${Number((n / size).toPrecision(3))} ${word}`;
+};
+/** A round as a headline. The exact amounts stay in its claim. */
+const roundTitle = (name: string, r: Rec) => {
+  const equity = num(r["Funding (equity)"]), debt = num(r["Funding (debt)"]), valuation = num(r["Valuation (post-money)"]);
+  const sum = [equity && `${short(equity)}${debt ? " in equity" : ""}`, debt && `${short(debt)} in debt`].filter(Boolean).join(" and ");
+  const what = r.Type === "Secondary" ? `${name} share sale${sum && ` of ${sum}`}` : sum ? `${name} raises ${sum}` : `${name} closes a funding round`;
+  return valuation ? `${what}, valued at ${short(valuation)}` : what;
+};
 
 const [revenue, usage, staff, funding, compute, hardware, chipTypes, sales, owners, sites, timeline, notable, frontier] = await Promise.all([
   "ai_companies_revenue_reports", "ai_companies_usage_reports", "ai_companies_staff_reports", "ai_companies_funding_rounds",
@@ -111,7 +122,7 @@ const back = (end: string, months: number) => {
     if (!pts.length) { out.add("a round without an amount"); continue; }
     const claim = claimOf("funding", r, "reported", `${org.name}, ${r.Type === "Secondary" ? "share sale" : "funding round"} closed on ${date}: ${says.join(", ")}.`);
     put(b, claim, pts);
-    b.events.push({ id: claim.id, kind: r.Type === "Other" ? "deal" : "funding", date, title: claim.says, entity_ids: [org.id], claim_ids: [claim.id] });
+    b.events.push({ id: claim.id, kind: r.Type === "Other" ? "deal" : "funding", date, title: roundTitle(org.name, r), entity_ids: [org.id], claim_ids: [claim.id] });
   }
   for (const r of compute) {
     const org = usable(r, r.Date), n = num(r.Amount), months = { Year: 12, "Half-year": 6, Quarter: 3 }[r["Period type"]!];

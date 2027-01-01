@@ -68,6 +68,13 @@
 {"id":"anthropic.makes.model-claude-sonnet-4","from":"anthropic","kind":"makes","to":"model-claude-sonnet-4","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-claude-sonnet-4"]}
 {"id":"anthropic.makes.model-claude-sonnet-4-5","from":"anthropic","kind":"makes","to":"model-claude-sonnet-4-5","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-claude-sonnet-4.5"]}
 {"id":"anthropic.makes.model-claude-sonnet-5-5","from":"anthropic","kind":"makes","to":"model-claude-sonnet-5-5","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-claude-sonnet-5.5"]}
+{"id":"apple.makes.model-afm-on-device","from":"apple","kind":"makes","to":"model-afm-on-device","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-afm-on-device"]}
+{"id":"apple.makes.model-afm-server","from":"apple","kind":"makes","to":"model-afm-server","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-afm-server"]}
+{"id":"apple.makes.model-bigssl","from":"apple","kind":"makes","to":"model-bigssl","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-bigssl~2"]}
+{"id":"apple.makes.model-ditto","from":"apple","kind":"makes","to":"model-ditto","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-ditto"]}
+{"id":"apple.makes.model-ferret-13b","from":"apple","kind":"makes","to":"model-ferret-13b","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-ferret-13b"]}
+{"id":"apple.makes.model-mm1-30b","from":"apple","kind":"makes","to":"model-mm1-30b","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-mm1-30b"]}
+{"id":"apple.makes.model-realm","from":"apple","kind":"makes","to":"model-realm","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-realm"]}
 {"id":"baidu.makes.model-ernie-3-0","from":"baidu","kind":"makes","to":"model-ernie-3-0","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-ernie-3.0"]}
 {"id":"baidu.makes.model-ernie-3-0-titan","from":"baidu","kind":"makes","to":"model-ernie-3-0-titan","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-ernie-3.0-titan"]}
 {"id":"baidu.makes.model-ernie-3-5","from":"baidu","kind":"makes","to":"model-ernie-3-5","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-ernie-3.5"]}
@@ -91,6 +98,7 @@
 {"id":"bytedance.makes.model-seedance-2-0","from":"bytedance","kind":"makes","to":"model-seedance-2-0","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-seedance-2.0"]}
 {"id":"bytedance.makes.model-seededit","from":"bytedance","kind":"makes","to":"model-seededit","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-seededit"]}
 {"id":"bytedance.makes.model-seedrealtime","from":"bytedance","kind":"makes","to":"model-seedrealtime","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-seedrealtime"]}
+{"id":"cognition.makes.model-swe-1-6","from":"cognition","kind":"makes","to":"model-swe-1-6","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-swe-1.6"]}
 {"id":"cohere.makes.model-aya","from":"cohere","kind":"makes","to":"model-aya","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-aya"]}
 {"id":"cohere.makes.model-cohere-command-a","from":"cohere","kind":"makes","to":"model-cohere-command-a","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-cohere-command-a"]}
 {"id":"cohere.makes.model-cohere-embed","from":"cohere","kind":"makes","to":"model-cohere-embed","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-cohere-embed"]}
@@ -178,7 +186,7 @@
 {"id":"google.makes.model-audiolm","from":"google","kind":"makes","to":"model-audiolm","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-audiolm"]}
 {"id":"google.makes.model-basic-l","from":"google","kind":"makes","to":"model-basic-l","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-basic-l"]}
 {"id":"google.makes.model-basic-l-plus-lion","from":"google","kind":"makes","to":"model-basic-l-plus-lion","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-basic-l-plus-lion"]}
-{"id":"google.makes.model-bigssl","from":"google","kind":"makes","to":"model-bigssl","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-bigssl"]}
+{"id":"google.makes.model-bigssl","from":"google","kind":"makes","to":"model-bigssl","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-bigssl","epoch-model-bigssl~2"]}
 {"id":"google.makes.model-byt5-xxl","from":"google","kind":"makes","to":"model-byt5-xxl","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-byt5-xxl"]}
 {"id":"google.makes.model-coatnet","from":"google","kind":"makes","to":"model-coatnet","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-coatnet"]}
 {"id":"google.makes.model-coca","from":"google","kind":"makes","to":"model-coca","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-coca"]}
@@ -451,6 +459,7 @@
 {"id":"openai.makes.model-sora-turbo","from":"openai","kind":"makes","to":"model-sora-turbo","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-sora-turbo"]}
 {"id":"openai.makes.model-statement-curriculum-learning","from":"openai","kind":"makes","to":"model-statement-curriculum-learning","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-statement-curriculum-learning"]}
 {"id":"openai.makes.model-whisper","from":"openai","kind":"makes","to":"model-whisper","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-whisper"]}
+{"id":"reflection.makes.model-beam-1-0","from":"reflection","kind":"makes","to":"model-beam-1-0","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-beam-1.0"]}
 {"id":"samsung-electronics.makes.model-fusion-in-encoder","from":"samsung-electronics","kind":"makes","to":"model-fusion-in-encoder","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-fusion-in-encoder"]}
 {"id":"tencent.makes.model-hunyuan-large","from":"tencent","kind":"makes","to":"model-hunyuan-large","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-hunyuan-large"]}
 {"id":"tencent.makes.model-hunyuan-turbo","from":"tencent","kind":"makes","to":"model-hunyuan-turbo","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-hunyuan-turbo"]}
@@ -469,6 +478,7 @@
 {"id":"xai.makes.model-grok-4-20","from":"xai","kind":"makes","to":"model-grok-4-20","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-grok-4.20"]}
 {"id":"xai.makes.model-grok-4-7","from":"xai","kind":"makes","to":"model-grok-4-7","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-grok-4.7"]}
 {"id":"xai.makes.model-grok-4-heavy","from":"xai","kind":"makes","to":"model-grok-4-heavy","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-grok-4-heavy"]}
+{"id":"xai.makes.model-grok-5","from":"xai","kind":"makes","to":"model-grok-5","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-grok-5"]}
 {"id":"xai.makes.model-grok-voice-3-0","from":"xai","kind":"makes","to":"model-grok-voice-3-0","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-grok-voice-3.0"]}
 {"id":"zhipu.makes.model-chatglm3-6b","from":"zhipu","kind":"makes","to":"model-chatglm3-6b","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-chatglm3-6b"]}
 {"id":"zhipu.makes.model-cogagent","from":"zhipu","kind":"makes","to":"model-cogagent","valid_from":null,"valid_to":null,"amount":null,"claim_ids":["epoch-model-cogagent"]}

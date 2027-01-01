@@ -86,6 +86,7 @@
 {"id":"site-openai-stargate-uae","kind":"site","name":"OpenAI Stargate UAE","names":[],"country":"AE","layer":"compute","ids":{},"status":"active"}
 {"id":"site-openai-stargate-wisconsin","kind":"site","name":"OpenAI Stargate Wisconsin","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
 {"id":"site-oracle-batam","kind":"site","name":"Oracle Batam","names":[],"country":"ID","layer":"compute","ids":{},"status":"active"}
+{"id":"site-ports-pike-technology-campus","kind":"site","name":"PORTS-Pike Technology Campus","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
 {"id":"site-qts-cedar-rapids","kind":"site","name":"QTS Cedar Rapids","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
 {"id":"site-qts-eagle-mountain","kind":"site","name":"QTS Eagle Mountain","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
 {"id":"site-qts-richmond-1","kind":"site","name":"QTS Richmond 1","names":[],"country":"US","layer":"compute","ids":{},"status":"active"}
