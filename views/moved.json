@@ -1,0 +1,1712 @@
+{
+  "as_of": "2026-12-29",
+  "movers": [
+    {
+      "series_ids": [
+        "oracle.revenue.quarter.filed"
+      ],
+      "entity_id": "oracle",
+      "entity_name": "Oracle",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 16058000000,
+        "period_start": "2025-09-01",
+        "period_end": "2025-11-30"
+      },
+      "after": {
+        "value": 22089000000,
+        "period_start": "2026-09-01",
+        "period_end": "2026-11-30"
+      },
+      "change": 0.3756,
+      "unusual": 5.26,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "broadcom.revenue.quarter.filed"
+      ],
+      "entity_id": "broadcom",
+      "entity_name": "Broadcom",
+      "layer": "chips",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 15952000000,
+        "period_start": "2025-05-05",
+        "period_end": "2025-08-03"
+      },
+      "after": {
+        "value": 29591000000,
+        "period_start": "2026-05-04",
+        "period_end": "2026-08-02"
+      },
+      "change": 0.855,
+      "unusual": 4.49,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "micron.revenue.quarter.filed"
+      ],
+      "entity_id": "micron",
+      "entity_name": "Micron",
+      "layer": "chips",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 13643000000,
+        "period_start": "2025-08-29",
+        "period_end": "2025-11-27"
+      },
+      "after": {
+        "value": 63613000000,
+        "period_start": "2026-09-04",
+        "period_end": "2026-12-03"
+      },
+      "change": 3.6627,
+      "unusual": 3.75,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "intel.revenue.quarter.filed"
+      ],
+      "entity_id": "intel",
+      "entity_name": "Intel",
+      "layer": "chips",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 13653000000,
+        "period_start": "2025-06-29",
+        "period_end": "2025-09-27"
+      },
+      "after": {
+        "value": 16513000000,
+        "period_start": "2026-06-28",
+        "period_end": "2026-09-26"
+      },
+      "change": 0.2095,
+      "unusual": 2.24,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "microsoft.capex.quarter.filed"
+      ],
+      "entity_id": "microsoft",
+      "entity_name": "Microsoft",
+      "layer": "compute",
+      "metric": "capex",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 19394000000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 39367000000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 1.0299,
+      "unusual": 1.69,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "applied-materials.revenue.quarter.filed"
+      ],
+      "entity_id": "applied-materials",
+      "entity_name": "Applied Materials",
+      "layer": "machines",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 7302000000,
+        "period_start": "2025-04-28",
+        "period_end": "2025-07-27"
+      },
+      "after": {
+        "value": 9115000000,
+        "period_start": "2026-04-27",
+        "period_end": "2026-07-26"
+      },
+      "change": 0.2483,
+      "unusual": 1.55,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "alphabet.revenue.quarter.filed"
+      ],
+      "entity_id": "alphabet",
+      "entity_name": "Alphabet",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 102346000000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 127577000000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 0.2465,
+      "unusual": 1.49,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "lam-research.revenue.quarter.filed"
+      ],
+      "entity_id": "lam-research",
+      "entity_name": "Lam Research",
+      "layer": "machines",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 5324173000,
+        "period_start": "2025-06-30",
+        "period_end": "2025-09-28"
+      },
+      "after": {
+        "value": 8219418000,
+        "period_start": "2026-06-29",
+        "period_end": "2026-09-27"
+      },
+      "change": 0.5438,
+      "unusual": 1.41,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "model-gemini-2-5-flash-lite.openrouter-tokens.google-gemini-2.5-flash-lite",
+        "model-gemini-3-1-flash-lite.openrouter-tokens.google-gemini-3.1-flash-lite-20260507",
+        "model-gemini-3-7-flash.openrouter-tokens.google-gemini-3.7-flash-20260813",
+        "model-gemini-3-8-flash.openrouter-tokens.google-gemini-3.8-flash-20260902",
+        "model-gemini-3-flash-preview.openrouter-tokens.google-gemini-3-flash-preview-20251217",
+        "model-gemini-4-argon.openrouter-tokens.google-gemini-4-argon-20261013",
+        "model-gemini-4-carbon.openrouter-tokens.google-gemini-4-carbon-20261110",
+        "model-gemini-4-hydrogen.openrouter-tokens.google-gemini-4-hydrogen-20261112",
+        "model-gemini-4-neon.openrouter-tokens.google-gemini-4-neon-20261118",
+        "model-gemini-decision-1.openrouter-tokens.google-gemini-decision-1-20261111",
+        "model-gemini-helium.openrouter-tokens.google-gemini-helium-20261218",
+        "model-gemma-4-26b-a4b-it.openrouter-tokens.google-gemma-4-26b-a4b-it-20260403",
+        "model-gemma-4-31b-it.openrouter-tokens.google-gemma-4-31b-it-20260402"
+      ],
+      "entity_id": "google",
+      "entity_name": "Google",
+      "layer": "compute",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.027869,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.030311,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": 0.0876,
+      "unusual": 1.24,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "microsoft.revenue.quarter.filed"
+      ],
+      "entity_id": "microsoft",
+      "entity_name": "Microsoft",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 77673000000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 92279000000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 0.188,
+      "unusual": 1.24,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "model-claude-4-5-sonnet.openrouter-tokens.anthropic-claude-4.5-sonnet-20250929",
+        "model-claude-4-8-opus.openrouter-tokens.anthropic-claude-4.8-opus-20260528",
+        "model-claude-fable-5-2.openrouter-tokens.anthropic-claude-fable-5.2-20261109",
+        "model-claude-haiku-5-5.openrouter-tokens.anthropic-claude-haiku-5.5-20261007",
+        "model-claude-opus-5-5.openrouter-tokens.anthropic-claude-opus-5.5-20260921",
+        "model-claude-opus-5-6.openrouter-tokens.anthropic-claude-opus-5.6-20261221",
+        "model-claude-opus-5.openrouter-tokens.anthropic-claude-opus-5-20260723",
+        "model-claude-sonnet-5-5.openrouter-tokens.anthropic-claude-sonnet-5.5-20260928",
+        "model-claude-sonnet-5-6.openrouter-tokens.anthropic-claude-sonnet-5.6-20261221",
+        "model-claude-sonnet-5.openrouter-tokens.anthropic-claude-sonnet-5-20260630"
+      ],
+      "entity_id": "anthropic",
+      "entity_name": "Anthropic",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.055633,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.064006,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": 0.1505,
+      "unusual": 1.22,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "model-nemotron-3-5-lightning.openrouter-tokens.nvidia-nemotron-3.5-lightning-20260807-free",
+        "model-nemotron-3-5-super-vl.openrouter-tokens.nvidia-nemotron-3.5-super-vl-20261015",
+        "model-nemotron-3-5-super-vl.openrouter-tokens.nvidia-nemotron-3.5-super-vl-20261015-free",
+        "model-nemotron-3-ultra-550b-a55b.openrouter-tokens.nvidia-nemotron-3-ultra-550b-a55b-20260604-free"
+      ],
+      "entity_id": "nvidia",
+      "entity_name": "Nvidia",
+      "layer": "chips",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.033437,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.023507,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": -0.297,
+      "unusual": 1.2,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "amazon.capex.quarter.filed"
+      ],
+      "entity_id": "amazon",
+      "entity_name": "Amazon",
+      "layer": "compute",
+      "metric": "capex",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 35095000000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 77259000000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 1.2014,
+      "unusual": 1.1,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "model-minimax-m3-1-flash.openrouter-tokens.minimax-minimax-m3.1-flash-20261019",
+        "model-minimax-m3.openrouter-tokens.minimax-minimax-m3-20260531",
+        "model-minimax-m4.openrouter-tokens.minimax-minimax-m4-20261203"
+      ],
+      "entity_id": "minimax",
+      "entity_name": "MiniMax",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.021385,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.021669,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": 0.0133,
+      "unusual": 0.93,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "model-deepseek-v4-1-flash.openrouter-tokens.deepseek-deepseek-v4.1-flash-20260910",
+        "model-deepseek-v4-1-flash.openrouter-tokens.deepseek-deepseek-v4.1-flash-20261017",
+        "model-deepseek-v4-1-flash.openrouter-tokens.deepseek-deepseek-v4.1-flash-20261214",
+        "model-deepseek-v4-flash.openrouter-tokens.deepseek-deepseek-v4-flash-20260423",
+        "model-deepseek-v4-flash.openrouter-tokens.deepseek-deepseek-v4-flash-20260731",
+        "model-deepseek-v4-pro.openrouter-tokens.deepseek-deepseek-v4-pro-20260423",
+        "model-deepseek-v4-pro.openrouter-tokens.deepseek-deepseek-v4-pro-20260813"
+      ],
+      "entity_id": "deepseek",
+      "entity_name": "DeepSeek",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.391308,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.532562,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": 0.361,
+      "unusual": 0.83,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "nvidia.revenue.quarter.filed"
+      ],
+      "entity_id": "nvidia",
+      "entity_name": "Nvidia",
+      "layer": "chips",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 57006000000,
+        "period_start": "2025-07-28",
+        "period_end": "2025-10-26"
+      },
+      "after": {
+        "value": 115844000000,
+        "period_start": "2026-07-27",
+        "period_end": "2026-10-25"
+      },
+      "change": 1.0321,
+      "unusual": 0.82,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "kla.revenue.quarter.filed"
+      ],
+      "entity_id": "kla",
+      "entity_name": "KLA",
+      "layer": "machines",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 3209696000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 4136015000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 0.2886,
+      "unusual": 0.62,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "model-glm-5-2.openrouter-tokens.z-ai-glm-5.2-20260616",
+        "model-glm-5-3-flash.openrouter-tokens.z-ai-glm-5.3-flash-20260826",
+        "model-glm-5-3.openrouter-tokens.z-ai-glm-5.3-20260816",
+        "model-glm-5-3.openrouter-tokens.z-ai-glm-5.3-20260816-free",
+        "model-glm-5-4.openrouter-tokens.z-ai-glm-5.4-20261202"
+      ],
+      "entity_id": "zhipu",
+      "entity_name": "Z.ai",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.073351,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.060496,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": -0.1753,
+      "unusual": 0.44,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "meta.revenue.quarter.filed"
+      ],
+      "entity_id": "meta",
+      "entity_name": "Meta",
+      "layer": "labs",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 51242000000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 64601000000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 0.2607,
+      "unusual": 0.43,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "amazon.revenue.quarter.filed"
+      ],
+      "entity_id": "amazon",
+      "entity_name": "Amazon",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 180169000000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 201944000000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 0.1209,
+      "unusual": 0.41,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "amd.revenue.quarter.filed"
+      ],
+      "entity_id": "amd",
+      "entity_name": "AMD",
+      "layer": "chips",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 9246000000,
+        "period_start": "2025-06-29",
+        "period_end": "2025-09-27"
+      },
+      "after": {
+        "value": 13377000000,
+        "period_start": "2026-06-28",
+        "period_end": "2026-09-26"
+      },
+      "change": 0.4468,
+      "unusual": 0.31,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "model-mimo-v2-6-flash.openrouter-tokens.xiaomi-mimo-v2.6-flash-20260921",
+        "model-mimo-v2-6-pro.openrouter-tokens.xiaomi-mimo-v2.6-pro-20260921"
+      ],
+      "entity_id": "xiaomi",
+      "entity_name": "Xiaomi",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.017807,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.01049,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": -0.4109,
+      "unusual": 0.27,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "model-kimi-k3-1-pro.openrouter-tokens.moonshotai-kimi-k3.1-pro-20261023",
+        "model-kimi-k3-2-flash.openrouter-tokens.moonshotai-kimi-k3.2-flash-20261221",
+        "model-kimi-k3.openrouter-tokens.moonshotai-kimi-k3-20260715"
+      ],
+      "entity_id": "moonshot",
+      "entity_name": "Moonshot AI",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.022897,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.025854,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": 0.1291,
+      "unusual": 0.23,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "model-gpt-5-6-luna.openrouter-tokens.openai-gpt-5.6-luna-20260709",
+        "model-gpt-5-6-sol.openrouter-tokens.openai-gpt-5.6-sol-20260709",
+        "model-gpt-6-1-sol.openrouter-tokens.openai-gpt-6.1-sol-20260929",
+        "model-gpt-6-1-terra.openrouter-tokens.openai-gpt-6.1-terra-20261026",
+        "model-gpt-6-2-astra.openrouter-tokens.openai-gpt-6.2-astra-20261117",
+        "model-gpt-6-2-sol.openrouter-tokens.openai-gpt-6.2-sol-20261117",
+        "model-gpt-6-3-astra.openrouter-tokens.openai-gpt-6.3-astra-20261211",
+        "model-gpt-6-astra.openrouter-tokens.openai-gpt-6-astra-20260903",
+        "model-gpt-6-luna-pro.openrouter-tokens.openai-gpt-6-luna-pro-20260922",
+        "model-gpt-6-luna.openrouter-tokens.openai-gpt-6-luna-20260922",
+        "model-gpt-6-sol.openrouter-tokens.openai-gpt-6-sol-20260922",
+        "model-gpt-oss-120b.openrouter-tokens.openai-gpt-oss-120b"
+      ],
+      "entity_id": "openai",
+      "entity_name": "OpenAI",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.0652,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.060134,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": -0.0777,
+      "unusual": 0.23,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "model-qwen3-6-35b-a3b.openrouter-tokens.qwen-qwen3.6-35b-a3b-20260415",
+        "model-qwen3-7-flash.openrouter-tokens.qwen-qwen3.7-flash-20260727",
+        "model-qwen3-8-27b.openrouter-tokens.qwen-qwen3.8-27b-20260814",
+        "model-qwen3-8-flash.openrouter-tokens.qwen-qwen3.8-flash-20260826",
+        "model-qwen3-embedding-8b.openrouter-tokens.qwen-qwen3-embedding-8b",
+        "model-qwen4-35b-a3b.openrouter-tokens.qwen-qwen4-35b-a3b-20261203",
+        "model-qwen4-max.openrouter-tokens.qwen-qwen4-max-20261115"
+      ],
+      "entity_id": "alibaba",
+      "entity_name": "Alibaba",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.010431,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.010018,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": -0.0396,
+      "unusual": 0.02,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    }
+  ],
+  "new": [
+    {
+      "series_ids": [
+        "ase.revenue.month.filed"
+      ],
+      "entity_id": "ase",
+      "entity_name": "ASE Technology Holding",
+      "layer": "chips",
+      "metric": "revenue",
+      "unit": "TWD",
+      "basis": "filed",
+      "before": {
+        "value": 58819584000,
+        "period_start": "2025-11-01",
+        "period_end": "2025-11-30"
+      },
+      "after": {
+        "value": 95029729000,
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30"
+      },
+      "change": 0.6156,
+      "unusual": null,
+      "note": null,
+      "source_id": "twse-monthly-revenue",
+      "source_name": "Taiwan open data: monthly revenue of listed companies",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "credit": "Taiwan Stock Exchange Corporation, monthly revenue of listed companies (data.gov.tw dataset 18420), released under the Open Government Data License, version 1.0: https://data.gov.tw/license."
+    },
+    {
+      "series_ids": [
+        "coreweave.revenue.quarter.filed"
+      ],
+      "entity_id": "coreweave",
+      "entity_name": "CoreWeave",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 1365000000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 3661000000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 1.6821,
+      "unusual": null,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "delta-electronics.revenue.month.filed"
+      ],
+      "entity_id": "delta-electronics",
+      "entity_name": "Delta Electronics",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "TWD",
+      "basis": "filed",
+      "before": {
+        "value": 50543404000,
+        "period_start": "2025-11-01",
+        "period_end": "2025-11-30"
+      },
+      "after": {
+        "value": 71958955000,
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30"
+      },
+      "change": 0.4237,
+      "unusual": null,
+      "note": null,
+      "source_id": "twse-monthly-revenue",
+      "source_name": "Taiwan open data: monthly revenue of listed companies",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "credit": "Taiwan Stock Exchange Corporation, monthly revenue of listed companies (data.gov.tw dataset 18420), released under the Open Government Data License, version 1.0: https://data.gov.tw/license."
+    },
+    {
+      "series_ids": [
+        "foxconn.revenue.month.filed"
+      ],
+      "entity_id": "foxconn",
+      "entity_name": "Foxconn",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "TWD",
+      "basis": "filed",
+      "before": {
+        "value": 844275843000,
+        "period_start": "2025-11-01",
+        "period_end": "2025-11-30"
+      },
+      "after": {
+        "value": 1260797140000,
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30"
+      },
+      "change": 0.4933,
+      "unusual": null,
+      "note": null,
+      "source_id": "twse-monthly-revenue",
+      "source_name": "Taiwan open data: monthly revenue of listed companies",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "credit": "Taiwan Stock Exchange Corporation, monthly revenue of listed companies (data.gov.tw dataset 18420), released under the Open Government Data License, version 1.0: https://data.gov.tw/license."
+    },
+    {
+      "series_ids": [
+        "kla.capex.quarter.filed"
+      ],
+      "entity_id": "kla",
+      "entity_name": "KLA",
+      "layer": "machines",
+      "metric": "capex",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 95894000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 194756000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 1.031,
+      "unusual": null,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "lam-research.capex.quarter.filed"
+      ],
+      "entity_id": "lam-research",
+      "entity_name": "Lam Research",
+      "layer": "machines",
+      "metric": "capex",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 185121000,
+        "period_start": "2025-06-30",
+        "period_end": "2025-09-28"
+      },
+      "after": {
+        "value": 257697000,
+        "period_start": "2026-06-29",
+        "period_end": "2026-09-27"
+      },
+      "change": 0.392,
+      "unusual": null,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "mediatek.revenue.month.filed"
+      ],
+      "entity_id": "mediatek",
+      "entity_name": "MediaTek",
+      "layer": "chips",
+      "metric": "revenue",
+      "unit": "TWD",
+      "basis": "filed",
+      "before": {
+        "value": 46895680000,
+        "period_start": "2025-11-01",
+        "period_end": "2025-11-30"
+      },
+      "after": {
+        "value": 71505078000,
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30"
+      },
+      "change": 0.5248,
+      "unusual": null,
+      "note": null,
+      "source_id": "twse-monthly-revenue",
+      "source_name": "Taiwan open data: monthly revenue of listed companies",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "credit": "Taiwan Stock Exchange Corporation, monthly revenue of listed companies (data.gov.tw dataset 18420), released under the Open Government Data License, version 1.0: https://data.gov.tw/license."
+    },
+    {
+      "series_ids": [
+        "model-muse-ember-1-1.openrouter-tokens.meta-muse-ember-1.1-20261208",
+        "model-muse-ember-1-1.openrouter-tokens.meta-muse-ember-1.1-20261208-free",
+        "model-muse-ember.openrouter-tokens.meta-muse-ember-20261109",
+        "model-muse-glimmer-1-5.openrouter-tokens.meta-muse-glimmer-1.5-20261218",
+        "model-muse-spark-1-3-contributor.openrouter-tokens.meta-muse-spark-1.3-contributor-20260902"
+      ],
+      "entity_id": "meta",
+      "entity_name": "Meta",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.015715,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.043048,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": 1.7393,
+      "unusual": null,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "micron.capex.quarter.filed"
+      ],
+      "entity_id": "micron",
+      "entity_name": "Micron",
+      "layer": "chips",
+      "metric": "capex",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 5389000000,
+        "period_start": "2025-08-29",
+        "period_end": "2025-11-27"
+      },
+      "after": {
+        "value": 13210000000,
+        "period_start": "2026-09-04",
+        "period_end": "2026-12-03"
+      },
+      "change": 1.4513,
+      "unusual": null,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "oracle.capex.quarter.filed"
+      ],
+      "entity_id": "oracle",
+      "entity_name": "Oracle",
+      "layer": "compute",
+      "metric": "capex",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 8502000000,
+        "period_start": "2025-06-01",
+        "period_end": "2025-08-31"
+      },
+      "after": {
+        "value": 28499000000,
+        "period_start": "2026-06-01",
+        "period_end": "2026-08-31"
+      },
+      "change": 2.352,
+      "unusual": null,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "quanta.revenue.month.filed"
+      ],
+      "entity_id": "quanta",
+      "entity_name": "Quanta Computer",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "TWD",
+      "basis": "filed",
+      "before": {
+        "value": 192946811000,
+        "period_start": "2025-11-01",
+        "period_end": "2025-11-30"
+      },
+      "after": {
+        "value": 370243708000,
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30"
+      },
+      "change": 0.9189,
+      "unusual": null,
+      "note": null,
+      "source_id": "twse-monthly-revenue",
+      "source_name": "Taiwan open data: monthly revenue of listed companies",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "credit": "Taiwan Stock Exchange Corporation, monthly revenue of listed companies (data.gov.tw dataset 18420), released under the Open Government Data License, version 1.0: https://data.gov.tw/license."
+    },
+    {
+      "series_ids": [
+        "spacex.revenue.quarter.filed"
+      ],
+      "entity_id": "spacex",
+      "entity_name": "SpaceX",
+      "layer": "labs",
+      "metric": "revenue",
+      "unit": "USD",
+      "basis": "filed",
+      "before": {
+        "value": 5576000000,
+        "period_start": "2025-07-01",
+        "period_end": "2025-09-30"
+      },
+      "after": {
+        "value": 14575000000,
+        "period_start": "2026-07-01",
+        "period_end": "2026-09-30"
+      },
+      "change": 1.6139,
+      "unusual": null,
+      "note": null,
+      "source_id": "sec-edgar",
+      "source_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/",
+      "credit": "Source: US Securities and Exchange Commission, EDGAR."
+    },
+    {
+      "series_ids": [
+        "model-hy3.openrouter-tokens.tencent-hy3-20260706",
+        "model-hy4-1-flash.openrouter-tokens.tencent-hy4.1-flash-20261224",
+        "model-hy4-flash.openrouter-tokens.tencent-hy4-flash-20261116",
+        "model-hy4-preview.openrouter-tokens.tencent-hy4-preview-20260827",
+        "model-hy4.openrouter-tokens.tencent-hy4-20261104"
+      ],
+      "entity_id": "tencent",
+      "entity_name": "Tencent",
+      "layer": "labs",
+      "metric": "openrouter_token_share",
+      "unit": "share",
+      "basis": "measured",
+      "before": {
+        "value": 0.191836,
+        "period_start": "2026-10-31",
+        "period_end": "2026-11-29"
+      },
+      "after": {
+        "value": 0.04785,
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-29"
+      },
+      "change": -0.7506,
+      "unusual": null,
+      "note": "Share of the tokens of the models on the daily top-50 list of OpenRouter, one service and not the whole market. Days with this maker on the list: 30 of 30 before, 30 of 30 after. Other days are unknown and not counted.",
+      "source_id": "openrouter-rankings",
+      "source_name": "OpenRouter rankings",
+      "url": "https://openrouter.ai/rankings",
+      "credit": "Source: OpenRouter (openrouter.ai/rankings), as of the date on each row."
+    },
+    {
+      "series_ids": [
+        "tsmc.revenue.month.filed"
+      ],
+      "entity_id": "tsmc",
+      "entity_name": "TSMC",
+      "layer": "chips",
+      "metric": "revenue",
+      "unit": "TWD",
+      "basis": "filed",
+      "before": {
+        "value": 343613802000,
+        "period_start": "2025-11-01",
+        "period_end": "2025-11-30"
+      },
+      "after": {
+        "value": 561906541000,
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30"
+      },
+      "change": 0.6353,
+      "unusual": null,
+      "note": null,
+      "source_id": "twse-monthly-revenue",
+      "source_name": "Taiwan open data: monthly revenue of listed companies",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "credit": "Taiwan Stock Exchange Corporation, monthly revenue of listed companies (data.gov.tw dataset 18420), released under the Open Government Data License, version 1.0: https://data.gov.tw/license."
+    },
+    {
+      "series_ids": [
+        "wistron.revenue.month.filed"
+      ],
+      "entity_id": "wistron",
+      "entity_name": "Wistron",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "TWD",
+      "basis": "filed",
+      "before": {
+        "value": 280624451000,
+        "period_start": "2025-11-01",
+        "period_end": "2025-11-30"
+      },
+      "after": {
+        "value": 560866508000,
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30"
+      },
+      "change": 0.9986,
+      "unusual": null,
+      "note": null,
+      "source_id": "twse-monthly-revenue",
+      "source_name": "Taiwan open data: monthly revenue of listed companies",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "credit": "Taiwan Stock Exchange Corporation, monthly revenue of listed companies (data.gov.tw dataset 18420), released under the Open Government Data License, version 1.0: https://data.gov.tw/license."
+    },
+    {
+      "series_ids": [
+        "wiwynn.revenue.month.filed"
+      ],
+      "entity_id": "wiwynn",
+      "entity_name": "Wiwynn",
+      "layer": "compute",
+      "metric": "revenue",
+      "unit": "TWD",
+      "basis": "filed",
+      "before": {
+        "value": 96885487000,
+        "period_start": "2025-11-01",
+        "period_end": "2025-11-30"
+      },
+      "after": {
+        "value": 171565687000,
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30"
+      },
+      "change": 0.7708,
+      "unusual": null,
+      "note": null,
+      "source_id": "twse-monthly-revenue",
+      "source_name": "Taiwan open data: monthly revenue of listed companies",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "credit": "Taiwan Stock Exchange Corporation, monthly revenue of listed companies (data.gov.tw dataset 18420), released under the Open Government Data License, version 1.0: https://data.gov.tw/license."
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-17",
+      "kind": "release",
+      "title": "Mistral AI and Nvidia releases Mistral 5 Flash Preview",
+      "entities": [
+        {
+          "id": "mistral",
+          "name": "Mistral AI"
+        },
+        {
+          "id": "nvidia",
+          "name": "Nvidia"
+        },
+        {
+          "id": "model-mistral-5-flash-preview",
+          "name": "Mistral 5 Flash Preview"
+        }
+      ],
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "release",
+      "title": "Mistral AI and Nvidia releases Mistral 5 Nano Preview",
+      "entities": [
+        {
+          "id": "mistral",
+          "name": "Mistral AI"
+        },
+        {
+          "id": "nvidia",
+          "name": "Nvidia"
+        },
+        {
+          "id": "model-mistral-5-nano-preview",
+          "name": "Mistral 5 Nano Preview"
+        }
+      ],
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "launch",
+      "title": "Apple Intelligence launches in mainland China with Qwen",
+      "entities": [
+        {
+          "id": "apple",
+          "name": "Apple"
+        },
+        {
+          "id": "alibaba",
+          "name": "Alibaba"
+        },
+        {
+          "id": "qwen",
+          "name": "Qwen"
+        }
+      ],
+      "url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/",
+      "source_name": "TechNode"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "release",
+      "title": "OpenAI releases GPT-6.3 Astra",
+      "entities": [
+        {
+          "id": "openai",
+          "name": "OpenAI"
+        },
+        {
+          "id": "model-gpt-6-3-astra",
+          "name": "GPT-6.3 Astra"
+        }
+      ],
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "launch",
+      "title": "Muse reaches the European Union",
+      "entities": [
+        {
+          "id": "muse",
+          "name": "Muse"
+        }
+      ],
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "source_name": "Meta Newsroom"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "release",
+      "title": "Alibaba releases Qwen4-35B-A3B",
+      "entities": [
+        {
+          "id": "alibaba",
+          "name": "Alibaba"
+        },
+        {
+          "id": "model-qwen4-35b-a3b",
+          "name": "Qwen4-35B-A3B"
+        }
+      ],
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "release",
+      "title": "Amazon releases Amazon Ergo",
+      "entities": [
+        {
+          "id": "amazon",
+          "name": "Amazon"
+        },
+        {
+          "id": "model-amazon-ergo",
+          "name": "Amazon Ergo"
+        }
+      ],
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "launch",
+      "title": "Muse reaches the United Kingdom",
+      "entities": [
+        {
+          "id": "muse",
+          "name": "Muse"
+        }
+      ],
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "source_name": "Meta Newsroom"
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "funding",
+      "title": "Anthropic, funding round closed on 2026-11-19: equity $91,578,162,382, valuation after the round $1,500,000,000,000.",
+      "entities": [
+        {
+          "id": "anthropic",
+          "name": "Anthropic"
+        }
+      ],
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "source_name": "Epoch AI: Data on AI companies"
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "rule",
+      "title": "The US formally rescinds the AI Diffusion Rule",
+      "entities": [
+        {
+          "id": "us-ai-diffusion-rule",
+          "name": "US AI Diffusion Rule"
+        },
+        {
+          "id": "bis",
+          "name": "Bureau of Industry and Security"
+        }
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "source_name": "Federal Register"
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "rule",
+      "title": "US rule on remote access to advanced chips takes effect",
+      "entities": [
+        {
+          "id": "us-remote-access-rule",
+          "name": "US rule on remote access to advanced chips"
+        },
+        {
+          "id": "bis",
+          "name": "Bureau of Industry and Security"
+        }
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "source_name": "Federal Register"
+    },
+    {
+      "date": "2026-11-18",
+      "kind": "release",
+      "title": "Google DeepMind releases Gemini 4 Neon",
+      "entities": [
+        {
+          "id": "google-deepmind",
+          "name": "Google DeepMind"
+        },
+        {
+          "id": "model-gemini-4-neon",
+          "name": "Gemini 4 Neon"
+        }
+      ],
+      "url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-17",
+      "kind": "release",
+      "title": "OpenAI releases GPT-6.2 Astra",
+      "entities": [
+        {
+          "id": "openai",
+          "name": "OpenAI"
+        },
+        {
+          "id": "model-gpt-6-2-astra",
+          "name": "GPT-6.2 Astra"
+        }
+      ],
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-17",
+      "kind": "release",
+      "title": "OpenAI releases GPT-6.2 Sol",
+      "entities": [
+        {
+          "id": "openai",
+          "name": "OpenAI"
+        },
+        {
+          "id": "model-gpt-6-2-sol",
+          "name": "GPT-6.2 Sol"
+        }
+      ],
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "release",
+      "title": "Alibaba releases Qwen4-Max",
+      "entities": [
+        {
+          "id": "alibaba",
+          "name": "Alibaba"
+        },
+        {
+          "id": "model-qwen4-max",
+          "name": "Qwen4-Max"
+        }
+      ],
+      "url": "https://www.qwencloud.com/models/qwen4-max",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-12",
+      "kind": "funding",
+      "title": "OpenAI, funding round closed on 2026-11-12: equity $15,000,000,000, valuation after the round $1,250,000,000,000.",
+      "entities": [
+        {
+          "id": "openai",
+          "name": "OpenAI"
+        }
+      ],
+      "url": "https://www.cnbc.com/video/2026/11/12/openai-raises-15b-at-a-1-point-25t-valuation-what-it-means-for-the-ipo.html",
+      "source_name": "Epoch AI: Data on AI companies"
+    },
+    {
+      "date": "2026-11-12",
+      "kind": "release",
+      "title": "Google DeepMind releases Gemini 4 Hydrogen",
+      "entities": [
+        {
+          "id": "google-deepmind",
+          "name": "Google DeepMind"
+        },
+        {
+          "id": "model-gemini-4-hydrogen",
+          "name": "Gemini 4 Hydrogen"
+        }
+      ],
+      "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-10",
+      "kind": "release",
+      "title": "Google DeepMind releases Gemini 4 Carbon",
+      "entities": [
+        {
+          "id": "google-deepmind",
+          "name": "Google DeepMind"
+        },
+        {
+          "id": "model-gemini-4-carbon",
+          "name": "Gemini 4 Carbon"
+        }
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-09",
+      "kind": "release",
+      "title": "Anthropic releases Claude Fable 5.2",
+      "entities": [
+        {
+          "id": "anthropic",
+          "name": "Anthropic"
+        },
+        {
+          "id": "model-claude-fable-5-2",
+          "name": "Claude Fable 5.2"
+        }
+      ],
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-09",
+      "kind": "release",
+      "title": "Anthropic releases Claude Mythos 5.2",
+      "entities": [
+        {
+          "id": "anthropic",
+          "name": "Anthropic"
+        },
+        {
+          "id": "model-claude-mythos-5-2",
+          "name": "Claude Mythos 5.2"
+        }
+      ],
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-11-09",
+      "kind": "release",
+      "title": "Meta releases Muse Ember",
+      "entities": [
+        {
+          "id": "meta",
+          "name": "Meta"
+        },
+        {
+          "id": "model-muse-ember",
+          "name": "Muse Ember"
+        }
+      ],
+      "url": "https://research.meta.ai/blog/muse-ember",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-10-22",
+      "kind": "funding",
+      "title": "DeepSeek, funding round closed on 2026-10-22: equity $15,900,000,000, valuation after the round $90,000,000,000.",
+      "entities": [
+        {
+          "id": "deepseek",
+          "name": "DeepSeek"
+        }
+      ],
+      "url": "https://www.wsj.com/tech/ai/chinese-ai-startup-deekseek-raises-15-billion-ahead-of-potential-ipo-f7fe3a49",
+      "source_name": "Epoch AI: Data on AI companies"
+    },
+    {
+      "date": "2026-10-15",
+      "kind": "release",
+      "title": "Microsoft releases MAI-Base-2",
+      "entities": [
+        {
+          "id": "microsoft",
+          "name": "Microsoft"
+        },
+        {
+          "id": "model-mai-base-2",
+          "name": "MAI-Base-2"
+        }
+      ],
+      "url": "https://microsoft.ai/pdf/Frontier-Pre-training-at-Microsoft-AI.pdf?v=2",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-10-13",
+      "kind": "release",
+      "title": "Google DeepMind releases Gemini 4 Argon",
+      "entities": [
+        {
+          "id": "google-deepmind",
+          "name": "Google DeepMind"
+        },
+        {
+          "id": "model-gemini-4-argon",
+          "name": "Gemini 4 Argon"
+        }
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-10-12",
+      "kind": "release",
+      "title": "Meta releases Muse Wonder Full",
+      "entities": [
+        {
+          "id": "meta",
+          "name": "Meta"
+        },
+        {
+          "id": "model-muse-wonder-full",
+          "name": "Muse Wonder Full"
+        }
+      ],
+      "url": "https://research.meta.ai/blog/muse-wonder",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-10-12",
+      "kind": "release",
+      "title": "Meta releases Muse Wonder",
+      "entities": [
+        {
+          "id": "meta",
+          "name": "Meta"
+        },
+        {
+          "id": "model-muse-wonder",
+          "name": "Muse Wonder"
+        }
+      ],
+      "url": "https://research.meta.ai/blog/muse-wonder",
+      "source_name": "Epoch AI: Data on AI models"
+    },
+    {
+      "date": "2026-10-06",
+      "kind": "funding",
+      "title": "Moonshot AI, funding round closed on 2026-10-06: valuation after the round $50,000,000,000.",
+      "entities": [
+        {
+          "id": "moonshot",
+          "name": "Moonshot AI"
+        }
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-10-06/moonshot-said-to-eye-early-2027-ipo-after-value-hits-50-billion",
+      "source_name": "Epoch AI: Data on AI companies"
+    },
+    {
+      "date": "2026-10-06",
+      "kind": "release",
+      "title": "Mistral AI releases Mistral Large 4",
+      "entities": [
+        {
+          "id": "mistral",
+          "name": "Mistral AI"
+        },
+        {
+          "id": "model-mistral-large-4",
+          "name": "Mistral Large 4"
+        }
+      ],
+      "url": "https://mistral.ai/news/mistral-large-4/",
+      "source_name": "Epoch AI: Data on AI models"
+    }
+  ],
+  "other_releases": [
+    {
+      "entity_id": "deepseek",
+      "name": "DeepSeek",
+      "count": 1
+    },
+    {
+      "entity_id": "google-deepmind",
+      "name": "Google DeepMind",
+      "count": 1
+    },
+    {
+      "entity_id": "tencent",
+      "name": "Tencent",
+      "count": 1
+    },
+    {
+      "entity_id": "xai",
+      "name": "SpaceXSI",
+      "count": 1
+    },
+    {
+      "entity_id": "zhipu",
+      "name": "Z.ai",
+      "count": 1
+    }
+  ]
+}

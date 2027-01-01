@@ -1,6 +1,7 @@
 import { byText, parts, readMetrics, readPart, readSources, sortKey, TABLE_NAMES, today } from "./store.ts";
 import { attribution } from "./attribution.ts";
-import { readFileSync } from "node:fs";
+import { moved, MOVED_FILE } from "./moved.ts";
+import { existsSync, readFileSync } from "node:fs";
 import type { Row, Table } from "./schema.ts";
 
 const problems: string[] = [];
@@ -91,6 +92,8 @@ for (const p of all.points) {
 }
 
 if (readFileSync(new URL("../ATTRIBUTION.md", import.meta.url), "utf8") !== attribution()) bad("ATTRIBUTION.md is stale: run pnpm attribution");
+// Only over sound tables: the view follows the ids that the checks above prove.
+if (!problems.length && (!existsSync(MOVED_FILE) || readFileSync(MOVED_FILE, "utf8") !== moved().text)) bad("views/moved.json is stale: run pnpm moved --write");
 
 for (const t of TABLE_NAMES) console.log(`${t.padEnd(9)} ${t === "entities" ? entities.size : all[t].length}`);
 if (problems.length) {

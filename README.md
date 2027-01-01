@@ -67,6 +67,10 @@ Some things to know before you compare:
 
 The record holds no share prices, and names people only in their public roles.
 
+## What moved
+
+`views/moved.json` lists the series that moved unusually against their own past, and the events of the 90 days before its `as_of` date. It holds OpenRouter token shares by maker (the last 30 days against the 30 before), and filed revenue and capital spending against the same period a year earlier. A series with fewer than eight earlier changes is in `new`, without a rank. `pnpm -s moved` prints the file and `pnpm moved --write` writes it.
+
 ## Reuse it
 
 The data is licensed under [CC BY 4.0](LICENSE-DATA). Credit "Envisioning, envisioning.com" and keep the credit lines in [ATTRIBUTION.md](ATTRIBUTION.md) for the sources whose rows you use. The code is under the [MIT license](LICENSE).

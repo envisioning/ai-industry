@@ -16,6 +16,7 @@
     "quotes": "node src/quotes.ts",
     "trace": "node src/trace.ts",
     "grid": "node src/grid.ts",
+    "moved": "node src/moved.ts",
     "import:epoch": "node src/import/epoch.ts",
     "import:sec": "node src/import/sec.ts",
     "import:twse": "node src/import/twse.ts",

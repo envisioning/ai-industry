@@ -24,6 +24,7 @@ A public dataset. Everything here is read by people and machines we do not know.
 
 - `pnpm check`: types, schema, references, attribution. This is the gate for every change.
 - `pnpm quotes`: checks the hand-made claims against their pages. Run it after a change to `core`.
+- `pnpm moved --write`: rebuilds `views/moved.json` after a change to `data` or `sources.json`. `pnpm check` fails while it is stale.
 - `pnpm trace <from> <to>`: shows the shortest supply chains between two ids, and their claims.
 - `pnpm terms`: looks for the licence sentence of each source.
 - `pnpm attribution`: writes `ATTRIBUTION.md` after a change to `sources.json`.
