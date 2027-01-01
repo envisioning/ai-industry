@@ -9,7 +9,7 @@ const bad = (s: string) => { problems.push(s); };
 const sources = new Map(readSources().map((s) => [s.id, s]));
 const metrics = new Set(readMetrics().map((m) => m.id));
 const all: { [T in Table]: (Row<T> & { part: string })[] } = {
-  entities: [], links: [], events: [], series: [], points: [], claims: [],
+  entities: [], links: [], events: [], series: [], points: [], powers: [], claims: [],
 };
 for (const t of TABLE_NAMES) {
   for (const part of parts(t)) {
@@ -32,13 +32,13 @@ for (const e of all.entities) {
   if (seen && seen.kind !== e.kind) bad(`entity ${e.id} is both ${seen.kind} and ${e.kind}`);
   entities.set(e.id, e);
 }
-const unique = <T extends "events" | "series" | "claims">(t: T) => {
+const unique = <T extends "events" | "series" | "powers" | "claims">(t: T) => {
   const m = new Map<string, Row<T>>();
   for (const r of all[t]) { if (m.has(r.id)) bad(`${t}: ${r.id} exists twice`); m.set(r.id, r as Row<T>); }
   return m;
 };
 const claims = unique("claims"), series = unique("series");
-unique("events"); // Several sources may prove the same link, so a link id can appear in more than one part.
+unique("events"); unique("powers"); // Several sources may prove the same link, so a link id can appear in more than one part.
 
 const needEntity = (id: string, by: string) => { if (!entities.has(id)) bad(`${by}: no entity ${id}`); };
 const needClaims = (ids: string[], by: string) => { for (const id of ids) if (!claims.has(id)) bad(`${by}: no claim ${id}`); };
@@ -55,6 +55,13 @@ for (const l of all.links) {
   needEntity(l.from, `link ${l.id}`); needEntity(l.to, `link ${l.id}`); needClaims(l.claim_ids, `link ${l.id}`);
   if (l.from === l.to) bad(`link ${l.id} ties an entity to itself`);
   if (l.valid_from && l.valid_to && l.valid_from > l.valid_to) bad(`link ${l.id} ends before it starts`);
+}
+for (const p of all.powers) {
+  const at = `power ${p.id}`, kind = entities.get(p.product)?.kind;
+  if (kind !== "product") bad(`${at}: ${p.product} is ${kind ? `a ${kind}, not a product` : "missing"}`);
+  needClaims(p.claim_ids, at);
+  if (p.valid_from && p.valid_to && p.valid_from > p.valid_to) bad(`${at} ends before it starts`);
+  if (p.valid_to && p.status !== "ended") bad(`${at} has an end day but is not ended`);
 }
 for (const e of all.events) {
   for (const id of e.entity_ids) needEntity(id, `event ${e.id}`);

@@ -14,6 +14,20 @@
     "quotes_by": "hand"
   },
   {
+    "id": "anthropic",
+    "name": "Anthropic and Claude",
+    "url": "https://claude.com/resources",
+    "terms_url": "https://www.anthropic.com/legal/consumer-terms",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2027-01-01",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
+  },
+  {
     "id": "arena-leaderboard",
     "name": "Arena leaderboard dataset",
     "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -224,6 +238,20 @@
     "quotes_by": "script"
   },
   {
+    "id": "microsoft-support",
+    "name": "Microsoft Support and regional news",
+    "url": "https://support.microsoft.com/",
+    "terms_url": "https://www.microsoft.com/en-us/legal/terms-of-use",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2027-01-01",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
+  },
+  {
     "id": "mistral",
     "name": "Mistral news",
     "url": "https://mistral.ai/news/",
@@ -236,6 +264,20 @@
     "terms_quote": null,
     "terms_changed_at": null,
     "quotes_by": "script"
+  },
+  {
+    "id": "nbd",
+    "name": "National Business Daily",
+    "url": "https://www.nbd.com.cn/",
+    "terms_url": "https://www.nbd.com.cn/copyright/",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact in our own words, with a link. No quote: the terms forbid it without permission.",
+    "checked_at": "2027-01-01",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
   },
   {
     "id": "nvidia",
@@ -308,6 +350,20 @@
     "quotes_by": "script"
   },
   {
+    "id": "technode",
+    "name": "TechNode",
+    "url": "https://technode.com/",
+    "terms_url": "https://technode.com/",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2027-01-01",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
+  },
+  {
     "id": "the-next-web",
     "name": "The Next Web",
     "url": "https://thenextweb.com/",
@@ -376,5 +432,19 @@
     "terms_quote": "All data in Wikidata has a CC0 license",
     "terms_changed_at": null,
     "quotes_by": "script"
+  },
+  {
+    "id": "windows-central",
+    "name": "Windows Central",
+    "url": "https://www.windowscentral.com/",
+    "terms_url": "https://futureplc.com/terms-conditions/",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2027-01-01",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
   }
 ]

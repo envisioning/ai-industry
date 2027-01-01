@@ -22,6 +22,7 @@ When you reuse the record, credit "Envisioning, envisioning.com" and keep the cr
 ## Pages we link to, one fact at a time
 
 - **[About Amazon](https://www.aboutamazon.com/news)** (`amazon`), All rights reserved ([terms](https://aws.amazon.com/terms/), read 2026-12-30). Fact and one quote, with a link.
+- **[Anthropic and Claude](https://claude.com/resources)** (`anthropic`), All rights reserved ([terms](https://www.anthropic.com/legal/consumer-terms), read 2027-01-01). Fact and one quote, with a link.
 - **[ASML annual report and stories](https://www.asml.com/en/investors/annual-report/2025)** (`asml`), All rights reserved ([terms](https://www.asml.com/en/terms-of-use), read 2026-12-30). Fact and one quote, with a link.
 - **[Cyberspace Administration of China](http://www.cac.gov.cn)** (`cac`), No reuse terms found ([terms](http://www.cac.gov.cn), read 2026-12-30). Fact and one quote, with a link.
 - **[CoreWeave newsroom](https://www.coreweave.com/news)** (`coreweave`), All rights reserved ([terms](https://docs.coreweave.com/policies/terms-of-service), read 2026-12-30). Fact and one quote, with a link.
@@ -29,12 +30,16 @@ When you reuse the record, credit "Envisioning, envisioning.com" and keep the cr
 - **[Google blog, Google Cloud press and model cards](https://blog.google/)** (`google`), All rights reserved ([terms](https://policies.google.com/terms), read 2026-12-30). Fact and one quote, with a link.
 - **[Meta Newsroom](https://about.fb.com/news/)** (`meta-newsroom`), All rights reserved ([terms](https://www.facebook.com/legal/terms), read 2026-12-30). Fact and one quote, with a link.
 - **[Microsoft blogs](https://blogs.microsoft.com/)** (`microsoft`), All rights reserved ([terms](https://www.microsoft.com/en-us/legal/terms-of-use), read 2026-12-30). Fact and one quote, with a link.
+- **[Microsoft Support and regional news](https://support.microsoft.com/)** (`microsoft-support`), All rights reserved ([terms](https://www.microsoft.com/en-us/legal/terms-of-use), read 2027-01-01). Fact and one quote, with a link.
 - **[Mistral news](https://mistral.ai/news/)** (`mistral`), All rights reserved ([terms](https://legal.mistral.ai/terms), read 2026-12-30). Fact and one quote, with a link.
+- **[National Business Daily](https://www.nbd.com.cn/)** (`nbd`), All rights reserved ([terms](https://www.nbd.com.cn/copyright/), read 2027-01-01). Fact in our own words, with a link. No quote: the terms forbid it without permission.
 - **[Nvidia annual report](https://investor.nvidia.com/financial-info/annual-reports-and-proxies/default.aspx)** (`nvidia`), All rights reserved ([terms](https://www.nvidia.com/en-us/about-nvidia/terms-of-service/), read 2026-12-30). Fact and one quote, with a link.
 - **[OpenAI](https://openai.com/news/)** (`openai`), All rights reserved ([terms](https://openai.com/policies/terms-of-use/), read 2026-12-30). Fact and one quote, with a link.
 - **[Semiconductor Digest](https://www.semiconductor-digest.com/)** (`semiconductor-digest`), All rights reserved ([terms](https://www.semiconductor-digest.com/terms-conditions/), read 2026-12-30). Fact and one quote, with a link.
+- **[TechNode](https://technode.com/)** (`technode`), All rights reserved ([terms](https://technode.com/), read 2027-01-01). Fact and one quote, with a link.
 - **[The Next Web](https://thenextweb.com/)** (`the-next-web`), All rights reserved ([terms](https://thenextweb.com/legal), read 2026-12-30). Fact and one quote, with a link.
 - **[The Register](https://www.theregister.com/)** (`the-register`), All rights reserved ([terms](https://www.theregister.com/Profile/terms_and_conditions_of_use/), read 2026-12-30). Fact and one quote, with a link.
 - **[Tom's Hardware](https://www.tomshardware.com/)** (`toms-hardware`), All rights reserved ([terms](https://futureplc.com/terms-conditions/), read 2026-12-30). Fact and one quote, with a link.
+- **[Windows Central](https://www.windowscentral.com/)** (`windows-central`), All rights reserved ([terms](https://futureplc.com/terms-conditions/), read 2027-01-01). Fact and one quote, with a link.
 
 We change the form of the data, not the figures: we map names to our ids, turn units into base units (thousands into single units), and join the files. Where we leave rows out, the importer says why.

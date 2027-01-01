@@ -13,6 +13,8 @@ A public dataset. Everything here is read by people and machines we do not know.
 - When a site refuses the script, stop. Never disguise it. Use a copy the company hosts elsewhere, or leave the link out.
 - A link says no more than its page. When the page covers only part of an entity or an older year, set `scope`. A plan is not a `runs_on`. Check who speaks a quote: a partner in a press release is not the company.
 - When no public page states a link, leave it out. Never infer one.
+- `powers` holds only products that act for one person, in that person's own accounts, and finish a task without a prompt at each step. No coding agents, no company agents.
+- A power needs a page that names it. Never conclude one power from another. When a maker withdraws a power, set `status` to `ended`, with `valid_to` only when a source gives the day. A change of permission is a new row.
 - People only in their public roles. No share prices.
 - One id per model across sources: `modelId` in `src/names.ts`. The label a source used stays in the series `variant`.
 - When parts disagree on a name, prefer core, then Epoch, then Arena, then OpenRouter.

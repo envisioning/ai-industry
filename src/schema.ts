@@ -93,10 +93,40 @@ export const Source = z.strictObject({
   quotes_by: z.enum(["script", "hand"]).default("script"),
 });
 
+// What a personal agent can do in the accounts of one person.
+export const POWERS = [
+  "read_mail",   // Reads the person's mail.
+  "send_mail",   // Sends mail or messages as the person.
+  "book",        // Books travel, a table or an appointment.
+  "pay",         // Completes a purchase.
+  "use_screen",  // Clicks and types in websites or apps.
+  "background",  // Keeps working while the person is away.
+] as const;
+export const PERMISSIONS = [
+  "asks",        // Asks for approval every time.
+  "can_skip",    // Does not always ask: the person can allow it ahead, or the source says it may act without asking.
+  "granted",     // The person connects the account or starts the task. The source names no other approval.
+  "not_stated",  // The source names the power, but not the permission.
+] as const;
+
+export const Power = z.strictObject({
+  id, product: id,
+  // The name the maker gives to the agent inside the product.
+  variant: z.string().min(1),
+  power: z.enum(POWERS), permission: z.enum(PERMISSIONS),
+  // Where the source says it worked at the start. Null when the source names no country.
+  countries: z.array(z.string().regex(/^[A-Z]{2}$/)).min(1).nullable(),
+  // The first day a source shows it. Null when no source gives a day.
+  valid_from: day.nullable(), valid_to: day.nullable(),
+  // Ended with an empty valid_to: the source says it is gone, but not since when.
+  status: z.enum(["active", "ended"]),
+  claim_ids: z.array(id).min(1),
+});
+
 export const Metric = z.strictObject({ id: z.string(), name: z.string(), means: z.string() });
 
 export const TABLES = {
-  entities: Entity, links: Link, events: Event, series: Series, points: Point, claims: Claim,
+  entities: Entity, links: Link, events: Event, series: Series, points: Point, powers: Power, claims: Claim,
 } as const;
 export type Table = keyof typeof TABLES;
 export type Row<T extends Table> = z.infer<(typeof TABLES)[T]>;
