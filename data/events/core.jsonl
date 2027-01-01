@@ -1,9 +1,18 @@
+{"id":"amd-meta-deal","kind":"deal","date":"2026-02-24","title":"AMD and Meta agree on up to 6 gigawatts of GPUs","entity_ids":["amd","meta"],"claim_ids":["amd-meta-2026-02"]}
+{"id":"apple-intelligence-china","kind":"launch","date":"2026-12-15","title":"Apple Intelligence launches in mainland China with Qwen","entity_ids":["apple","alibaba","qwen"],"claim_ids":["apple-intelligence-qwen"]}
 {"id":"cn-genai-measures-in-force","kind":"rule","date":"2023-08-15","title":"China's interim measures for generative AI services take effect","entity_ids":["cn-genai-measures","cac"],"claim_ids":["cn-genai-measures-in-force"]}
+{"id":"coreweave-meta-deal-2026-04","kind":"deal","date":"2026-04-09","title":"CoreWeave agrees to supply Meta for about $21 billion through 2032","entity_ids":["coreweave","meta"],"claim_ids":["coreweave-meta-2026-04"]}
 {"id":"eu-ai-act-applies","kind":"rule","date":"2026-08-02","title":"The EU AI Act becomes applicable, with exceptions","entity_ids":["eu-ai-act","european-commission"],"claim_ids":["eu-ai-act-in-force"]}
 {"id":"eu-ai-act-in-force","kind":"rule","date":"2024-08-01","title":"The EU AI Act enters into force","entity_ids":["eu-ai-act","european-commission"],"claim_ids":["eu-ai-act-in-force"]}
+{"id":"meta-broadcom-deal","kind":"deal","date":"2026-04-14","title":"Meta and Broadcom announce joint work on MTIA chips","entity_ids":["meta","broadcom"],"claim_ids":["meta-broadcom-mtia"]}
+{"id":"meta-nvidia-deal-2026-02","kind":"deal","date":"2026-02-17","title":"Meta and Nvidia announce a long-term partnership","entity_ids":["meta","nvidia"],"claim_ids":["meta-nvidia-2026-02"]}
 {"id":"muse-launch-eu","kind":"launch","date":"2026-12-07","title":"Muse reaches the European Union","entity_ids":["muse"],"claim_ids":["agent-muse-eu"]}
 {"id":"muse-launch-uk","kind":"launch","date":"2026-11-23","title":"Muse reaches the United Kingdom","entity_ids":["muse"],"claim_ids":["agent-muse-uk"]}
 {"id":"muse-launch-us","kind":"launch","date":"2026-09-08","title":"Muse starts in the United States","entity_ids":["muse"],"claim_ids":["agent-muse-us"]}
+{"id":"nebius-meta-deal-2025-11","kind":"deal","date":"2025-11-11","title":"Nebius agrees to supply Meta for about $3 billion","entity_ids":["nebius","meta"],"claim_ids":["nebius-meta-2025-11"]}
+{"id":"nebius-meta-deal-2026-03","kind":"deal","date":"2026-03-16","title":"Nebius agrees to supply Meta with $12 billion of computing","entity_ids":["nebius","meta"],"claim_ids":["nebius-meta-2026-03"]}
+{"id":"nebius-microsoft-deal","kind":"deal","date":"2025-09-08","title":"Nebius agrees to supply Microsoft from New Jersey","entity_ids":["nebius","microsoft"],"claim_ids":["nebius-microsoft-2025-09"]}
+{"id":"nvidia-nebius-investment-2026","kind":"funding","date":"2026-03-11","title":"Nvidia announces a $2 billion investment in Nebius","entity_ids":["nvidia","nebius"],"claim_ids":["nvidia-nebius-2026-03"]}
 {"id":"us-ai-diffusion-rule-in-force","kind":"rule","date":"2025-01-13","title":"US AI Diffusion Rule takes effect","entity_ids":["us-ai-diffusion-rule","bis"],"claim_ids":["us-ai-diffusion-rule-published"]}
 {"id":"us-ai-diffusion-rule-rescinded","kind":"rule","date":"2026-11-19","title":"The US formally rescinds the AI Diffusion Rule","entity_ids":["us-ai-diffusion-rule","bis"],"claim_ids":["us-ai-diffusion-rule-rescinded"]}
 {"id":"us-chip-licence-policy-2026-in-force","kind":"rule","date":"2026-01-15","title":"US licence review policy for advanced chips, January 2026 takes effect","entity_ids":["us-chip-licence-policy-2026","bis"],"claim_ids":["us-chip-licence-policy-2026-published"]}

@@ -1,5 +1,19 @@
 [
   {
+    "id": "alibaba",
+    "name": "Alibaba Group investor relations",
+    "url": "https://www.alibabagroup.com/en-US/investor-relations",
+    "terms_url": "https://www.alibabagroup.com/en-US/terms-of-use",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2027-01-01",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
+  },
+  {
     "id": "amazon",
     "name": "About Amazon",
     "url": "https://www.aboutamazon.com/news",
@@ -9,6 +23,20 @@
     "attribution": "Fact and one quote, with a link.",
     "checked_at": "2026-12-30",
     "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
+  },
+  {
+    "id": "amd",
+    "name": "AMD investor relations",
+    "url": "https://ir.amd.com/",
+    "terms_url": "https://www.amd.com/en/legal/copyright.html",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2027-01-01",
+    "read": "search",
     "terms_quote": null,
     "terms_changed_at": null,
     "quotes_by": "hand"
@@ -54,6 +82,20 @@
     "terms_quote": null,
     "terms_changed_at": null,
     "quotes_by": "script"
+  },
+  {
+    "id": "bytedance-seed",
+    "name": "ByteDance Seed",
+    "url": "https://seed.bytedance.com/en/",
+    "terms_url": "https://seed.bytedance.com/en/disclaimer",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2027-01-01",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
   },
   {
     "id": "cac",
@@ -210,6 +252,20 @@
     "quotes_by": "script"
   },
   {
+    "id": "meta-engineering",
+    "name": "Meta engineering and AI blogs",
+    "url": "https://engineering.fb.com/",
+    "terms_url": "https://www.facebook.com/legal/terms",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2027-01-01",
+    "read": "search",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "hand"
+  },
+  {
     "id": "meta-newsroom",
     "name": "Meta Newsroom",
     "url": "https://about.fb.com/news/",
@@ -278,6 +334,20 @@
     "terms_quote": null,
     "terms_changed_at": null,
     "quotes_by": "hand"
+  },
+  {
+    "id": "nebius",
+    "name": "Nebius newsroom",
+    "url": "https://nebius.com/newsroom",
+    "terms_url": "https://docs.nebius.com/legal/terms-of-use",
+    "licence": "All rights reserved",
+    "mode": "cite_only",
+    "attribution": "Fact and one quote, with a link.",
+    "checked_at": "2027-01-01",
+    "read": "page",
+    "terms_quote": null,
+    "terms_changed_at": null,
+    "quotes_by": "script"
   },
   {
     "id": "nvidia",
